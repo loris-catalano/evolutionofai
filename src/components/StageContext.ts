@@ -10,6 +10,8 @@ export interface StageState {
 
 export interface StageApi {
   scrollToTrackX(x: number, opts?: { immediate?: boolean; center?: boolean }): void;
+  /** Scroll by a raw pixel delta, no easing. Used by minimap dragging. */
+  scrollBy(dx: number): void;
   getViewport(): { left: number; width: number; center: number };
   subscribe(cb: (s: StageState) => void): () => void;
   refresh(): void;

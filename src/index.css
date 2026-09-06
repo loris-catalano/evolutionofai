@@ -784,8 +784,11 @@ button {
 }
 .minimap-hint {
   position: absolute;
-  right: 10px;
-  top: 4px;
+  right: 8px;
+  top: 3px;
+  background: rgba(11, 12, 16, 0.75);
+  padding: 1px 4px;
+  border-radius: 3px;
   font-family: var(--font-mono);
   font-size: 9.5px;
   letter-spacing: 0.1em;
@@ -858,13 +861,11 @@ button {
 }
 .dialog::before {
   content: '';
-  position: sticky;
-  display: block;
+  position: absolute;
   top: 0;
   left: 0;
   right: 0;
   height: 3px;
-  margin: -28px -30px 25px;
   background: var(--mc);
   border-radius: 16px 16px 0 0;
 }
@@ -1005,7 +1006,7 @@ button {
 }
 .dialog-close {
   position: absolute;
-  top: 16px;
+  top: 14px;
   right: 14px;
   width: 34px;
   height: 34px;

@@ -5,6 +5,7 @@ import clsx from 'clsx';
 import { CATEGORY_META, ORG_META, type Category, type Org } from '../lib/types';
 import { ZOOM_LEVELS } from '../lib/layout';
 import { usePastHero } from '../hooks/usePastHero';
+import { useStage } from './StageContext';
 
 interface Props {
   categories: Set<Category>;
@@ -27,6 +28,7 @@ const CATS = (Object.keys(CATEGORY_META) as Category[]).sort((a, b) => CATEGORY_
 const ZOOM_LABEL = ['Key events', 'All events', 'Detail', 'Fine', 'Max'];
 
 export function FilterBar(p: Props) {
+  const stage = useStage();
   const pastHero = usePastHero(p.heroWidth);
 
   const orgList = [...p.orgCounts.entries()].sort((a, b) => b[1] - a[1]);
@@ -55,9 +57,9 @@ export function FilterBar(p: Props) {
 
   return (
     <div className={clsx('filters', pastHero && 'past-hero')} data-no-drag>
-      <span className="brand" aria-hidden>
+      <button className="brand" onClick={() => stage.scrollToTrackX(0, { center: false })} aria-label="Back to the start">
         Evolution of <em>AI</em>
-      </span>
+      </button>
 
       <ToggleGroup.Root
         type="multiple"

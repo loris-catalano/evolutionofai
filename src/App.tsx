@@ -34,6 +34,29 @@ function useViewportWidth() {
   return w;
 }
 
+/** The Claude burst mark, drawn as twelve tapering rays. */
+function ClaudeMark({ size = 15 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-label="Claude" role="img">
+      {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle, i) => {
+        const long = i % 2 === 0;
+        return (
+          <rect
+            key={angle}
+            x={11.05}
+            y={long ? 1.5 : 4.2}
+            width={1.9}
+            height={long ? 10.5 : 7.8}
+            rx={0.95}
+            fill="currentColor"
+            transform={`rotate(${angle} 12 12)`}
+          />
+        );
+      })}
+    </svg>
+  );
+}
+
 function KeysHint({ heroWidth }: { heroWidth: number }) {
   const past = usePastHero(heroWidth, 0.35);
   return (
@@ -97,6 +120,10 @@ export default function App() {
     return m;
   }, []);
 
+  // Only an explicit narrowing counts as filtering; the zoom-driven importance
+  // threshold does not, or the minimap would never show its full density.
+  const isFiltered = query.trim() !== '' || categories.size < ALL_CATEGORIES.size || orgs.size > 0;
+
   const trackWidth = heroWidth + scale.width + endPad;
 
   // Re-measure the pinned scroll distance whenever the track changes, and keep
@@ -141,7 +168,6 @@ export default function App() {
       setList(null);
       setActive(e);
       goToEvent(e);
-      history.replaceState(null, '', `#${e.id}`);
     },
     [goToEvent],
   );
@@ -149,7 +175,6 @@ export default function App() {
   const closeDialog = useCallback(() => {
     setActive(null);
     setList(null);
-    history.replaceState(null, '', location.pathname + location.search);
   }, []);
 
   const onSelect = useCallback(
@@ -158,11 +183,10 @@ export default function App() {
         openEvent(p.events[0]);
         return;
       }
-      const mid = p.events[Math.floor(p.events.length / 2)];
-      if (zoomIdx < ZOOM_LEVELS.length - 1) changeZoom(zoomIdx + 1, toDate(mid.date));
-      else setList(p.events);
+      setActive(null);
+      setList(p.events);
     },
-    [openEvent, zoomIdx, changeZoom],
+    [openEvent],
   );
 
   // Deep link: #event-id
@@ -277,7 +301,13 @@ export default function App() {
                 </svg>
               </button>
             </div>
-            <Minimap scale={scale} heroWidth={heroWidth} countsByYear={countsByYear} />
+            <Minimap
+              scale={scale}
+              heroWidth={heroWidth}
+              countsByYear={countsByYear}
+              visible={visible}
+              isFiltered={isFiltered}
+            />
           </>
         }
       >
@@ -299,8 +329,12 @@ export default function App() {
               <em>continued</em>
             </h2>
             <p>The pace is not slowing. New models, papers and policy moves are added here as they land.</p>
-            <p>Every event links to its primary sources: announcements, papers, model cards and press coverage.</p>
             <span className="stamp">Last updated {fmtDate(LAST_UPDATED)} · {EVENTS.length} events</span>
+            <a className="credit" href="https://www.linkedin.com/in/loris-catalano" target="_blank" rel="noopener noreferrer">
+              Made with
+              <ClaudeMark />
+              by <b>Loris Catalano</b>
+            </a>
           </div>
         </div>
       </Stage>

@@ -28,8 +28,11 @@ npm run dev
 - Mouse wheel / trackpad (vertical or horizontal), click-and-drag, arrow keys
 - `←` `→` jump between markers, `+` `−` zoom, `Enter` opens the marker under the centre,
   `Home` / `End` jump to either end
-- Minimap at the bottom is clickable; the window shows the current viewport
-- Deep links: `/#event-id` opens an event directly (the id is set in the URL when a dialog opens)
+- Minimap at the bottom is click- and drag-scrubbable and tracks the viewport live; while a
+  filter or search is active it shows one tick per match instead of yearly density
+- Clicking the "Evolution of AI" wordmark returns to the hero
+- Clusters (a numbered marker) open a list of the events they hold
+- Deep links: `/#event-id` opens that event on load; every ordinary reload starts at the hero
 - `prefers-reduced-motion` disables smoothing, springs and the hero animation
 
 ## Filters and zoom

@@ -43,19 +43,22 @@ export function EventDialog({ event, list, onClose, onPick, prev, next, reducedM
               <motion.div className="dialog-overlay" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }} />
             </Dialog.Overlay>
             <Dialog.Content asChild aria-describedby={undefined}>
-              <motion.div
-                className="dialog"
-                style={{ ['--mc' as string]: color }}
-                data-lenis-prevent
-                initial={{ opacity: 0, y: reducedMotion ? 0 : 18, x: '-50%', scale: reducedMotion ? 1 : 0.98 }}
-                animate={{ opacity: 1, y: 0, x: '-50%', scale: 1 }}
-                exit={{ opacity: 0, y: reducedMotion ? 0 : 10, x: '-50%', scale: reducedMotion ? 1 : 0.98 }}
-                transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
+              <div
+                className="dialog-shell"
                 onKeyDown={(e) => {
                   if (e.key === 'ArrowRight' && next) onPick(next);
                   if (e.key === 'ArrowLeft' && prev) onPick(prev);
                 }}
               >
+                <motion.div
+                  className="dialog"
+                  style={{ ['--mc' as string]: color }}
+                  data-lenis-prevent
+                  initial={{ opacity: 0, y: reducedMotion ? 0 : 18, scale: reducedMotion ? 1 : 0.98 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, y: reducedMotion ? 0 : 10, scale: reducedMotion ? 1 : 0.98 }}
+                  transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
+                >
                 <Dialog.Close asChild>
                   <button className="dialog-close" aria-label="Close">
                     <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden>
@@ -144,7 +147,8 @@ export function EventDialog({ event, list, onClose, onPick, prev, next, reducedM
                     </ul>
                   </>
                 )}
-              </motion.div>
+                </motion.div>
+              </div>
             </Dialog.Content>
           </Dialog.Portal>
         )}

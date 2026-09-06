@@ -100,6 +100,7 @@ export function Stage({ trackWidth, reducedMotion, apiRef, overlay, children }: 
         const st = stRef.current;
         if (!st) return;
         const { immediate = false, center = true } = opts;
+        lenisRef.current?.resize();
         const vw = window.innerWidth;
         const targetLeft = center ? x - vw / 2 : x;
         const p = gsap.utils.clamp(0, 1, targetLeft / dist());
@@ -120,7 +121,13 @@ export function Stage({ trackWidth, reducedMotion, apiRef, overlay, children }: 
       },
       refresh() {
         ScrollTrigger.refresh();
+        lenisRef.current?.resize();
         emit();
+      },
+      scrollBy(dx) {
+        const lenis = lenisRef.current;
+        if (lenis) lenis.scrollTo(lenis.targetScroll + dx, { immediate: true, force: true });
+        else window.scrollTo(0, window.scrollY + dx);
       },
     }),
     [dist, emit],
