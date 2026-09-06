@@ -1,0 +1,250 @@
+import type { TimelineEvent } from '../lib/types';
+
+export const events2018to2022: TimelineEvent[] = [
+  {
+    id: 'gpt-1-2018',
+    date: '2018-06-11',
+    title: 'GPT-1',
+    short: 'Generative pre-training on unlabelled text',
+    category: 'research',
+    org: 'openai',
+    importance: 2,
+    tags: ['GPT', 'pre-training'],
+    details:
+      '"Improving Language Understanding by Generative Pre-Training" shows that a 117M-parameter Transformer decoder pre-trained on BookCorpus, then fine-tuned, beats task-specific architectures on most benchmarks. The recipe is pre-train, then adapt.',
+    facts: [{ label: 'Parameters', value: '117M' }],
+    sources: [
+      { label: 'OpenAI: Improving language understanding', url: 'https://openai.com/index/language-unsupervised/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'bert-2018',
+    date: '2018-10-11',
+    title: 'BERT',
+    short: 'Bidirectional pre-training takes over NLP',
+    category: 'open',
+    org: 'google',
+    importance: 2,
+    tags: ['NLP', 'open weights'],
+    details:
+      'Google releases BERT with weights, obtaining new state of the art on eleven NLP tasks. Within a year it is running inside Google Search and has spawned a zoo of fine-tuned descendants.',
+    facts: [{ label: 'Parameters', value: '110M / 340M' }],
+    sources: [
+      { label: 'arXiv 1810.04805', url: 'https://arxiv.org/abs/1810.04805', kind: 'paper' },
+      { label: 'GitHub', url: 'https://github.com/google-research/bert', kind: 'code' },
+    ],
+  },
+  {
+    id: 'gpt-2-2019',
+    date: '2019-02-14',
+    title: 'GPT-2 and the "too dangerous to release" debate',
+    short: '1.5B parameters, staged release',
+    category: 'closed',
+    org: 'openai',
+    importance: 3,
+    tags: ['GPT', 'safety', 'release policy'],
+    details:
+      'OpenAI announces GPT-2, a 1.5B-parameter model that writes coherent multi-paragraph text, and withholds the full weights over misuse concerns. The staged release (full weights in November 2019) starts the industry\'s open-versus-closed argument.',
+    facts: [
+      { label: 'Parameters', value: '1.5B' },
+      { label: 'Full weights', value: 'Nov 5, 2019' },
+    ],
+    sources: [
+      { label: 'OpenAI: Better language models', url: 'https://openai.com/index/better-language-models/', kind: 'official' },
+      { label: 'GPT-2: 1.5B release', url: 'https://openai.com/index/gpt-2-1-5b-release/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'scaling-laws-2020',
+    date: '2020-01-23',
+    title: 'Scaling laws for neural language models',
+    short: 'Loss falls predictably with compute, data, parameters',
+    category: 'research',
+    org: 'openai',
+    importance: 3,
+    tags: ['scaling'],
+    details:
+      'Kaplan, McCandlish et al. show smooth power-law relationships between model performance and scale across seven orders of magnitude. The paper turns "make it bigger" from a hunch into a plan and justifies GPT-3.',
+    sources: [{ label: 'arXiv 2001.08361', url: 'https://arxiv.org/abs/2001.08361', kind: 'paper' }],
+  },
+  {
+    id: 'gpt-3-2020',
+    date: '2020-05-28',
+    title: 'GPT-3',
+    short: '175B parameters, few-shot learning',
+    category: 'closed',
+    org: 'openai',
+    importance: 3,
+    tags: ['GPT', 'few-shot'],
+    details:
+      '"Language Models are Few-Shot Learners" describes a 175B-parameter model that performs tasks from instructions in the prompt alone. Access is only through a paid API, the model becomes OpenAI\'s first product, and a wave of startups builds on top of it.',
+    facts: [
+      { label: 'Parameters', value: '175B' },
+      { label: 'Training tokens', value: '~300B' },
+      { label: 'API beta', value: 'Jun 11, 2020' },
+    ],
+    sources: [
+      { label: 'arXiv 2005.14165', url: 'https://arxiv.org/abs/2005.14165', kind: 'paper' },
+      { label: 'OpenAI API announcement', url: 'https://openai.com/index/openai-api/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'alphafold2-2020',
+    date: '2020-11-30',
+    title: 'AlphaFold 2 solves protein structure prediction',
+    short: 'CASP14: a 50-year grand challenge cracked',
+    category: 'research',
+    org: 'google',
+    importance: 3,
+    tags: ['science', 'biology'],
+    details:
+      'DeepMind\'s AlphaFold 2 achieves median accuracy comparable to experimental methods at the CASP14 assessment. In 2021 the code and a database of 200M+ predicted structures are released, and in 2024 Hassabis and Jumper receive the Nobel Prize in Chemistry.',
+    sources: [
+      { label: 'DeepMind blog', url: 'https://deepmind.google/discover/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/', kind: 'official' },
+      { label: 'Nature paper (2021)', url: 'https://www.nature.com/articles/s41586-021-03819-2', kind: 'paper' },
+    ],
+  },
+  {
+    id: 'dalle-clip-2021',
+    date: '2021-01-05',
+    title: 'DALL·E and CLIP',
+    short: 'Text-to-image and contrastive vision-language',
+    category: 'research',
+    org: 'openai',
+    importance: 2,
+    tags: ['multimodal', 'image generation'],
+    details:
+      'OpenAI shows a 12B-parameter GPT-3 variant that draws images from captions ("an armchair in the shape of an avocado") and open-sources CLIP, the model that later guides Stable Diffusion, Midjourney and countless image systems.',
+    sources: [
+      { label: 'DALL·E', url: 'https://openai.com/index/dall-e/', kind: 'official' },
+      { label: 'CLIP', url: 'https://openai.com/index/clip/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'anthropic-founded-2021',
+    date: '2021-05-28',
+    title: 'Anthropic founded',
+    short: 'Amodei siblings leave OpenAI, raise $124M',
+    category: 'industry',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['labs', 'safety'],
+    details:
+      'Dario and Daniela Amodei, with a group of former OpenAI researchers, launch Anthropic as a public benefit corporation focused on AI safety. Their first paper on "constitutional AI" and the Claude models follow in 2022–23.',
+    sources: [
+      { label: 'Anthropic announcement', url: 'https://www.anthropic.com/news/anthropic-raises-124m-to-build-more-steerable-interpretable-ai-systems', kind: 'official' },
+      { label: 'X: @AnthropicAI', url: 'https://x.com/AnthropicAI', kind: 'x' },
+    ],
+  },
+  {
+    id: 'codex-copilot-2021',
+    date: '2021-06-29',
+    title: 'GitHub Copilot and OpenAI Codex',
+    short: 'AI pair programming goes mainstream',
+    category: 'industry',
+    org: 'openai',
+    importance: 2,
+    tags: ['coding'],
+    details:
+      'GitHub previews Copilot, powered by OpenAI\'s Codex model fine-tuned on public code. It is the first mass-market LLM developer tool, and the ancestor of Claude Code, Cursor and Codex CLI.',
+    sources: [
+      { label: 'GitHub blog', url: 'https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/', kind: 'official' },
+      { label: 'OpenAI Codex', url: 'https://openai.com/index/openai-codex/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'chinchilla-2022',
+    date: '2022-03-29',
+    title: 'Chinchilla: compute-optimal training',
+    short: 'Models were undertrained; scale data with parameters',
+    category: 'research',
+    org: 'google',
+    importance: 2,
+    tags: ['scaling'],
+    details:
+      'DeepMind shows a 70B model trained on 1.4T tokens beats the 280B Gopher and 175B GPT-3. The result resets how labs allocate compute and explains why later models train on far more tokens per parameter.',
+    sources: [{ label: 'arXiv 2203.15556', url: 'https://arxiv.org/abs/2203.15556', kind: 'paper' }],
+  },
+  {
+    id: 'palm-2022',
+    date: '2022-04-04',
+    title: 'PaLM 540B',
+    short: 'Google\'s Pathways model shows emergent abilities',
+    category: 'closed',
+    org: 'google',
+    importance: 1,
+    tags: ['scaling'],
+    details:
+      'Google trains a 540B-parameter dense model on 6,144 TPU v4 chips and reports breakthrough performance on reasoning with chain-of-thought prompting, along with explaining jokes.',
+    sources: [
+      { label: 'Google Research blog', url: 'https://research.google/blog/pathways-language-model-palm-scaling-to-540-billion-parameters-for-breakthrough-performance/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'dalle2-2022',
+    date: '2022-04-06',
+    title: 'DALL·E 2',
+    short: 'Photorealistic diffusion, waitlist mania',
+    category: 'closed',
+    org: 'openai',
+    importance: 2,
+    tags: ['image generation'],
+    details:
+      'A diffusion model conditioned on CLIP embeddings produces images with four times the resolution of DALL·E. The waitlist, the surreal outputs and inpainting demos make generative AI visible to the public months before ChatGPT.',
+    sources: [{ label: 'OpenAI: DALL·E 2', url: 'https://openai.com/index/dall-e-2/', kind: 'official' }],
+  },
+  {
+    id: 'midjourney-2022',
+    date: '2022-07-12',
+    title: 'Midjourney opens its beta',
+    short: 'Image generation inside Discord',
+    category: 'industry',
+    org: 'midjourney',
+    importance: 1,
+    tags: ['image generation'],
+    details:
+      'David Holz\'s self-funded lab opens a public beta via Discord. Its painterly style wins the Colorado State Fair art competition a month later and it becomes one of the most profitable small AI companies.',
+    sources: [
+      { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Midjourney', kind: 'wiki' },
+      { label: 'X: @midjourney', url: 'https://x.com/midjourney', kind: 'x' },
+    ],
+  },
+  {
+    id: 'stable-diffusion-2022',
+    date: '2022-08-22',
+    title: 'Stable Diffusion released with open weights',
+    short: 'Text-to-image on a consumer GPU',
+    category: 'open',
+    org: 'stability',
+    importance: 3,
+    tags: ['image generation', 'open weights'],
+    details:
+      'Stability AI, CompVis (LMU Munich) and Runway release Stable Diffusion under a permissive licence. Running on an 8 GB GPU, it unleashes an ecosystem of fine-tunes, UIs and controversies over training data.',
+    sources: [
+      { label: 'Stability AI announcement', url: 'https://stability.ai/news/stable-diffusion-public-release', kind: 'official' },
+      { label: 'Latent diffusion paper', url: 'https://arxiv.org/abs/2112.10752', kind: 'paper' },
+      { label: 'GitHub', url: 'https://github.com/CompVis/stable-diffusion', kind: 'code' },
+    ],
+  },
+  {
+    id: 'chatgpt-2022',
+    date: '2022-11-30',
+    title: 'ChatGPT launches',
+    short: '1 million users in 5 days, 100M in 2 months',
+    category: 'industry',
+    org: 'openai',
+    importance: 3,
+    tags: ['chatbots', 'products'],
+    details:
+      'OpenAI releases a chat interface on top of GPT-3.5, tuned with reinforcement learning from human feedback, as a "low-key research preview." It becomes the fastest-growing consumer application in history and sets off the generative AI boom.',
+    facts: [
+      { label: '1M users', value: '5 days' },
+      { label: '100M users', value: 'Jan 2023' },
+    ],
+    sources: [
+      { label: 'OpenAI: Introducing ChatGPT', url: 'https://openai.com/index/chatgpt/', kind: 'official' },
+      { label: 'X: @sama', url: 'https://x.com/sama', kind: 'x' },
+      { label: 'Reuters: 100M users', url: 'https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/', kind: 'press' },
+    ],
+  },
+];
