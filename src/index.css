@@ -852,22 +852,23 @@ button {
   max-height: 100%;
   overflow-y: auto;
   overscroll-behavior: contain;
-  background: var(--bg-2);
-  border: 1px solid var(--grid-2);
+  --mc: var(--ink-2);
+  /* Muted tones are lifted a step because the card ground is no longer
+     near-black; this keeps every label at or above 4.5:1 on all five tints. */
+  --ink-2: #c6c1b5;
+  --ink-3: #a29d93;
+  --card-sunk: color-mix(in oklab, var(--mc) 10%, #07080c);
+  --card-edge: color-mix(in oklab, var(--mc) 20%, transparent);
+  background:
+    linear-gradient(
+      165deg,
+      color-mix(in oklab, var(--mc) 20%, var(--bg-2)) 0%,
+      color-mix(in oklab, var(--mc) 9%, var(--bg-2)) 60%
+    );
+  border: 1px solid color-mix(in oklab, var(--mc) 32%, var(--grid-2));
   border-radius: 16px;
   padding: 28px 30px 26px;
-  --mc: var(--ink);
   box-shadow: 0 40px 100px rgba(0, 0, 0, 0.6);
-}
-.dialog::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: var(--mc);
-  border-radius: 16px 16px 0 0;
 }
 .dialog-head {
   display: flex;
@@ -881,7 +882,7 @@ button {
   margin-bottom: 14px;
 }
 .dialog-head b {
-  color: var(--mc);
+  color: color-mix(in oklab, var(--mc) 78%, var(--ink));
   font-weight: 500;
 }
 .dialog-head .date {
@@ -916,7 +917,8 @@ button {
   list-style: none;
 }
 .facts li {
-  background: var(--bg-3);
+  background: var(--card-sunk);
+  border: 1px solid var(--card-edge);
   border-radius: 10px;
   padding: 10px 12px;
 }
@@ -946,14 +948,14 @@ button {
   font-size: 10.5px;
   letter-spacing: 0.06em;
   color: var(--ink-2);
-  border: 1px solid var(--grid-2);
+  border: 1px solid color-mix(in oklab, var(--mc) 30%, var(--grid-2));
   border-radius: 999px;
   padding: 3px 9px;
 }
 .sources {
   margin: 22px 0 0;
   padding: 18px 0 0;
-  border-top: 1px solid var(--grid);
+  border-top: 1px solid color-mix(in oklab, var(--mc) 22%, var(--grid));
 }
 .sources h3 {
   margin: 0 0 10px;
@@ -978,14 +980,15 @@ button {
   gap: 10px;
   padding: 9px 12px;
   border-radius: 10px;
-  background: var(--bg-3);
+  background: var(--card-sunk);
+  border: 1px solid var(--card-edge);
   text-decoration: none;
   font-size: 13.5px;
   color: var(--ink);
   transition: background 140ms;
 }
 .sources a:hover {
-  background: var(--grid);
+  background: color-mix(in oklab, var(--mc) 24%, var(--bg));
 }
 .sources .kind {
   font-family: var(--font-mono);
@@ -1017,7 +1020,7 @@ button {
   border: 1px solid transparent;
 }
 .dialog-close:hover {
-  border-color: var(--grid-2);
+  border-color: color-mix(in oklab, var(--mc) 40%, var(--grid-2));
   color: var(--ink);
 }
 .dialog-nav {
@@ -1061,10 +1064,11 @@ button {
   align-items: baseline;
   padding: 10px 12px;
   border-radius: 10px;
-  background: var(--bg-3);
+  background: var(--card-sunk);
+  border: 1px solid var(--card-edge);
 }
 .cluster-list button:hover {
-  background: var(--grid);
+  background: color-mix(in oklab, var(--mc) 24%, var(--bg));
 }
 .cluster-list .d {
   font-family: var(--font-mono);
