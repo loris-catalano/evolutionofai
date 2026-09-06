@@ -418,6 +418,27 @@ button {
 .marker.i3 .marker-btn:focus-visible .marker-dot {
   transform: rotate(45deg) scale(1.25);
 }
+.marker-dot--stack {
+  width: auto;
+  height: auto;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--mc);
+  display: block;
+  line-height: 0;
+  filter: drop-shadow(0 0 0 var(--bg));
+}
+.marker.is-stack .marker-btn {
+  width: 44px;
+}
+.marker.is-stack .marker-btn:hover .marker-dot,
+.marker.is-stack .marker-btn:focus-visible .marker-dot {
+  transform: scale(1.18);
+}
+.marker.is-stack.is-active .marker-dot--stack {
+  color: var(--ink);
+}
 .marker.is-cluster .marker-dot {
   width: 24px;
   height: 24px;
@@ -439,37 +460,61 @@ button {
 
 .marker-label {
   position: absolute;
+  pointer-events: none;
+  width: max-content;
+  max-width: 200px;
+  white-space: normal;
+}
+.marker-label.at-right {
   left: 14px;
   top: 0;
   transform: translateY(-50%);
-  white-space: normal;
-  width: max-content;
-  pointer-events: none;
-  max-width: 200px;
 }
-.marker.i3 .marker-label {
-  max-width: 240px;
-}
-.marker.i1 .marker-label {
-  white-space: nowrap;
-  max-width: 180px;
-}
-.marker.slot-1 .marker-label {
-  top: auto;
-  transform: none;
-  bottom: 30px;
+.marker-label.at-above {
   left: -6px;
+  bottom: 30px;
 }
-.marker.slot-1.i3 .marker-label {
+.marker-label.at-below {
+  left: -6px;
+  top: 30px;
+}
+/* right-aligned variants, for labels that have to sit left of their marker */
+.marker-label.flip {
+  text-align: right;
+}
+.marker-label.at-right.flip {
+  left: auto;
+  right: 14px;
+}
+.marker-label.at-above.flip,
+.marker-label.at-below.flip {
+  left: auto;
+  right: -6px;
+}
+.marker.is-stack .marker-label.at-right.flip {
+  right: 22px;
+}
+.marker.i3 .marker-label.at-above {
   bottom: 32px;
 }
-.marker.slot-2 .marker-label {
-  top: 30px;
-  transform: none;
-  left: -6px;
-}
-.marker.slot-2.i3 .marker-label {
+.marker.i3 .marker-label.at-below {
   top: 32px;
+}
+.marker.is-stack .marker-label.at-right {
+  left: 22px;
+}
+.marker.is-stack .marker-label.at-above {
+  bottom: 26px;
+}
+.marker.is-stack .marker-label.at-below {
+  top: 26px;
+}
+.marker-label.i3 {
+  max-width: 240px;
+}
+.marker-label.i1 {
+  white-space: nowrap;
+  max-width: 180px;
 }
 .marker-label .t {
   display: block;
@@ -482,11 +527,11 @@ button {
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.marker.i3 .marker-label .t {
+.marker-label.i3 .t {
   font-size: 24px;
   font-weight: 700;
 }
-.marker.i1 .marker-label .t {
+.marker-label.i1 .t {
   font-size: 15px;
   font-weight: 500;
   color: var(--ink-2);
@@ -505,16 +550,27 @@ button {
   color: var(--mc);
   margin-right: 8px;
 }
-.marker.i1 .marker-label .d {
+.marker-label.flip .d b {
+  margin: 0 0 0 8px;
+  order: 2;
+}
+.marker-label.flip .d {
+  display: flex;
+  justify-content: flex-end;
+}
+.marker-label.i1 .d {
   display: none;
 }
-.marker.i1 .marker-btn:hover + .marker-label .d,
-.marker.i1 .marker-btn:focus-visible + .marker-label .d {
+.marker:hover .marker-label.i1 .d,
+.marker:focus-within .marker-label.i1 .d {
   display: block;
 }
 
 .marker.is-active .marker-dot {
   box-shadow: 0 0 0 3px var(--bg), 0 0 0 6px var(--mc);
+}
+.marker.is-active .marker-dot--stack {
+  box-shadow: none;
 }
 
 /* ---------- filters ---------- */
@@ -1243,13 +1299,13 @@ button {
   .marker-label {
     max-width: 150px;
   }
-  .marker.i3 .marker-label {
+  .marker-label.i3 {
     max-width: 170px;
   }
-  .marker.i3 .marker-label .t {
+  .marker-label.i3 .t {
     font-size: 20px;
   }
-  .marker.i2 .marker-label .t {
+  .marker-label.i2 .t {
     font-size: 17px;
   }
   .axis-year .num {

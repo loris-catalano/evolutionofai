@@ -146,15 +146,32 @@ export function axisSegments(years: YearBand[], minLabelWidth = 34): AxisSegment
   return out;
 }
 
-export function monthTicks(years: YearBand[], minMonthWidth = 56): { x: number; label: string; year: number; month: number }[] {
+/**
+ * Month gridlines for the axis.
+ *
+ * These must come from the same `scale.x()` markers are placed with, not from
+ * dividing a year's band into twelfths: the current year's band is clamped to
+ * end near "today" rather than the following January (see `buildDensityScale`),
+ * so its months are not evenly spaced across its rendered width, and a naive
+ * 1/12 division would put every one of its month labels to the left of where
+ * events for that month actually render.
+ */
+export function monthTicks(densityScale: DensityScale, minMonthWidth = 56): { x: number; label: string; year: number; month: number }[] {
   const ticks: { x: number; label: string; year: number; month: number }[] = [];
   const names = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  for (const y of years) {
-    const w = y.x1 - y.x0;
-    if (w / 12 < minMonthWidth) continue;
+  const endMs = densityScale.end.getTime();
+  for (const y of densityScale.years) {
+    const yearTicks: { x: number; label: string; year: number; month: number }[] = [];
     for (let m = 1; m < 12; m++) {
-      ticks.push({ x: y.x0 + (w * m) / 12, label: names[m], year: y.year, month: m });
+      const t = Date.UTC(y.year, m, 1);
+      if (t > endMs) break; // months past the clamped end of the final year don't render
+      yearTicks.push({ x: densityScale.x(new Date(t)), label: names[m], year: y.year, month: m });
     }
+    // months are evenly spaced in time but not always in px (the final year's
+    // band can be compressed), so check the real gap rather than assume one
+    if (yearTicks.length > 1 && yearTicks[1].x - yearTicks[0].x < minMonthWidth) continue;
+    if (yearTicks.length === 1 && y.x1 - y.x0 < minMonthWidth) continue;
+    ticks.push(...yearTicks);
   }
   return ticks;
 }

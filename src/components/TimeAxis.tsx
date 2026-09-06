@@ -11,7 +11,7 @@ interface Props {
 
 export function TimeAxis({ scale, countsByYear, offset }: Props) {
   const segments = useMemo(() => axisSegments(scale.years), [scale]);
-  const months = useMemo(() => monthTicks(scale.years), [scale]);
+  const months = useMemo(() => monthTicks(scale), [scale]);
   const stage = useStage();
   const axisRef = useRef<HTMLDivElement>(null);
 

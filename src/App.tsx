@@ -102,7 +102,7 @@ export default function App() {
 
   const minImportance = query.trim() ? 1 : importanceForZoom(zoom, showAll);
   const visible = useMemo(() => applyFilters(EVENTS, { categories, orgs, minImportance, query }), [categories, orgs, minImportance, query]);
-  const placed = useMemo(() => placeEvents(visible, scale, 30, isNarrow ? 130 : 190), [visible, scale, isNarrow]);
+  const placed = useMemo(() => placeEvents(visible, scale, isNarrow ? 140 : 190), [visible, scale, isNarrow]);
   const placedSorted = useMemo(() => [...placed].sort((a, b) => a.x - b.x), [placed]);
 
   const countsByYear = useMemo(() => {
