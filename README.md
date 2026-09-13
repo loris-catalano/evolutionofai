@@ -72,5 +72,17 @@ by `src/data/index.ts`. Add an object of type `TimelineEvent` (see `src/lib/type
 Then bump `LAST_UPDATED` in `src/data/index.ts`. New organisations need an entry in
 `ORG_META`; new categories need an entry in `CATEGORY_META` (which also defines the lane).
 
+What qualifies, and at which importance, is decided by [`docs/curation.md`](docs/curation.md).
+`npm run validate` checks ids, dates, orgs and sources; `--max-new <n>`, `--check-links`
+and `--recent <days>` compare against a git ref (see the header of
+`scripts/validate-events.mjs`).
+
+## Daily update routine
+
+A Claude Code cloud routine runs [`docs/routine-prompt.md`](docs/routine-prompt.md) once a
+day: it searches the news of the last few days, applies the curation guide (at most three
+new events), runs build, lint and validation, and pushes straight to `main`. Edit that file
+to change its behaviour; the routine itself only points at it.
+
 Source `kind` values: `official`, `paper`, `x`, `press`, `wiki`, `code`. Links marked `x`
 currently point to the announcing account; swap them for the specific post URL when you have it.
