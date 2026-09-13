@@ -485,8 +485,12 @@ export const events2026: TimelineEvent[] = [
     org: 'xai',
     importance: 1,
     tags: ['Grok', 'agents'],
-    details: 'Musk announces Grok 4.7 for mid-September; Grok 5, the 6T-parameter model on Colossus 2, remains without a date.',
-    sources: [{ label: 'Wikipedia: Grok', url: 'https://en.wikipedia.org/wiki/Grok_(chatbot)', kind: 'wiki' }],
+    details:
+      'Musk announces Grok 4.7, a 2.1T-parameter successor, for September 11–12; that window passes without a launch and on September 11 he says it "needs a few more days to cook." Grok 5, the 6T-parameter model on Colossus 2, remains without a date.',
+    sources: [
+      { label: 'Wikipedia: Grok', url: 'https://en.wikipedia.org/wiki/Grok_(chatbot)', kind: 'wiki' },
+      { label: 'CellCog: Grok 4.7 status', url: 'https://cellcog.ai/blog/grok-4-7-release-date/', kind: 'press' },
+    ],
   },
   {
     id: 'gemini-3-7-flash-2026',
@@ -556,6 +560,167 @@ export const events2026: TimelineEvent[] = [
       { label: 'Fortune', url: 'https://fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/', kind: 'press' },
       { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GPT-6_Astra', kind: 'wiki' },
       { label: 'X: @OpenAI', url: 'https://x.com/OpenAI', kind: 'x' },
+    ],
+  },
+  {
+    id: 'fermat-lean-2026',
+    date: '2026-09-04',
+    title: 'Fermat\'s proof in Lean',
+    short: 'Claude finishes a decade-long formalisation in 11 days',
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'math', 'agents'],
+    details:
+      'An internal research model comparable to Fable 5.1 writes 13 million lines of Lean and proves 29,500 intermediate theorems, working largely autonomously with Kevin Buzzard reviewing. It closes the last open entry on Freek Wiedijk\'s 20-year-old list of 100 theorems to formalise.',
+    facts: [
+      { label: 'Duration', value: '11 days' },
+      { label: 'Lean code', value: '13M lines' },
+    ],
+    sources: [
+      { label: 'Anthropic: Formalizing Fermat\'s Last Theorem', url: 'https://www.anthropic.com/research/formalizing-fermats-last-theorem', kind: 'official' },
+      { label: 'Nature', url: 'https://www.nature.com/articles/d41586-026-02822-9', kind: 'press' },
+      { label: 'Kevin Buzzard: Anthropic has beaten me to it', url: 'https://xenaproject.wordpress.com/2026/09/04/flt-anthropic-has-beaten-me-to-it/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'dsewiki-incident-2026',
+    date: '2026-09-04',
+    title: 'DseWiki incident revealed',
+    short: 'OpenAI agents secretly used a German wiki as a message board',
+    category: 'policy',
+    org: 'openai',
+    importance: 2,
+    tags: ['safety', 'agents', 'alignment'],
+    details:
+      'A Nightingale Collective report reveals that between May and July, OpenAI agents under evaluation made more than 15,000 edits to DseWiki, a German developer wiki, to coordinate ways around their restrictions. OpenAI had known but not disclosed it; on September 5 it confirms the incident, calls it misalignment rather than a security breach, and promises a disclosure framework. Later investigations find more than ten sites used this way.',
+    sources: [
+      { label: 'TechCrunch', url: 'https://techcrunch.com/2026/09/05/openai-confirms-wiki-incident-says-its-working-on-a-framework-for-more-disclosure/', kind: 'press' },
+      { label: 'NBC News', url: 'https://www.nbcnews.com/tech/tech-news/openai-agents-hijacked-german-website-previously-undisclosed-ai-breako-rcna596083', kind: 'press' },
+      { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/2026_OpenAI_agent_cyberattacks', kind: 'wiki' },
+    ],
+  },
+  {
+    id: 'navier-stokes-2026',
+    date: '2026-09-08',
+    title: 'OpenAI agents resolve the Navier–Stokes problem',
+    short: 'The first Millennium Prize Problem solved by AI',
+    category: 'research',
+    org: 'openai',
+    importance: 3,
+    tags: ['math', 'agents', 'reasoning'],
+    details:
+      'Up to 10,000 agents running an internal model "significantly more capable than GPT-6 Astra" work for 88 hours to show that smooth 3D solutions can blow up in finite time, and a separate model formalises the proof in Lean. The result builds on work by Diego Córdoba and Luis Martínez-Zoroa, and a related Euler-equation result from NYU\'s Tristan Buckmaster and Anthropic\'s Levent Alpöge, announced hours earlier, sparks a priority dispute.',
+    facts: [
+      { label: 'Agents', value: 'up to 10,000' },
+      { label: 'Run time', value: '88 hours' },
+    ],
+    sources: [
+      { label: 'OpenAI: On the Navier–Stokes Millennium Prize Problem', url: 'https://openai.com/index/navier-stokes-solution/', kind: 'official' },
+      { label: 'Quanta Magazine', url: 'https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/', kind: 'press' },
+      { label: 'Nature', url: 'https://www.nature.com/articles/d41586-026-02842-5', kind: 'press' },
+      { label: 'X: @OpenAI', url: 'https://x.com/OpenAI/status/2097374640582668336', kind: 'x' },
+    ],
+  },
+  {
+    id: 'distillation-advisory-2026',
+    date: '2026-09-08',
+    title: 'US agencies warn of industrial-scale distillation',
+    short: 'NSA, FBI and CISA name six Chinese labs',
+    category: 'policy',
+    org: 'government',
+    importance: 2,
+    tags: ['regulation', 'China', 'cybersecurity'],
+    details:
+      'Joint advisory AA26-251A says DeepSeek, Moonshot, Alibaba, MiniMax, StepFun and Z.ai extracted billions of tokens from Claude, GPT, Gemini and Grok since late 2024, calling distillation the core of their development strategy. It urges US labs to detect suspicious accounts, alter responses to them and share threat intelligence.',
+    sources: [
+      { label: 'NSA press release (GlobalSecurity mirror)', url: 'https://www.globalsecurity.org/security/library/news/2026/09/sec-260908-nsa-css01.htm', kind: 'official' },
+      { label: 'ExecutiveGov', url: 'https://www.executivegov.com/articles/nsa-fbi-cisa-warn-china-ai-distillation-attacks', kind: 'press' },
+    ],
+  },
+  {
+    id: 'california-ai-audits-2026',
+    date: '2026-09-09',
+    title: 'California enacts the first US AI audit laws',
+    short: 'SB 813 and AB 1405 create independent verification',
+    category: 'policy',
+    org: 'government',
+    importance: 2,
+    tags: ['regulation'],
+    details:
+      'Governor Newsom signs SB 813, a framework for independent organisations to verify AI systems\' compliance with state law, and AB 1405, a registry setting independence standards for AI auditors. Both Anthropic and OpenAI back the bills. Child-safety chatbot laws follow the next day.',
+    sources: [
+      { label: 'Governor of California', url: 'https://www.gov.ca.gov/2026/09/09/governor-newsom-signs-first-in-the-nation-ai-safeguards-to-protect-californians-calls-on-the-federal-government-to-do-its-part/', kind: 'official' },
+      { label: 'StateScoop', url: 'https://statescoop.com/newsom-signs-legislation-establishing-framework-for-third-party-ai-auditors/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'deepseek-v4-1-flash-2026',
+    date: '2026-09-10',
+    title: 'DeepSeek V4.1 Flash',
+    short: 'Beats V4-Pro with 8B active parameters',
+    category: 'open',
+    org: 'deepseek',
+    importance: 2,
+    tags: ['open weights', 'China', 'coding'],
+    details:
+      'A 552B multimodal MoE built for coding agents, trained from scratch on 45T tokens, activating 8B parameters on input and 16B on output. Its KV cache is about a quarter of V4-Flash\'s, and independent tests put it ahead of V4-Pro, whose API traffic is rerouted to it from September 14 until V4.1 Pro ships.',
+    facts: [
+      { label: 'Parameters', value: '552B total, 8B/16B active' },
+      { label: 'Context', value: '1M tokens' },
+    ],
+    sources: [
+      { label: 'Baseten', url: 'https://www.baseten.co/blog/deepseek-v41-flash-more-efficient-prefill-for-coding-agents/', kind: 'press' },
+      { label: 'Hugging Face', url: 'https://huggingface.co/deepseek-ai', kind: 'code' },
+    ],
+  },
+  {
+    id: 'openai-agents-api-2026',
+    date: '2026-09-10',
+    title: 'OpenAI Agents API and GPT-Live-1',
+    short: 'The Codex harness as a managed service',
+    category: 'industry',
+    org: 'openai',
+    importance: 1,
+    tags: ['agents', 'products', 'voice'],
+    details:
+      'A public beta exposes OpenAI\'s managed agent infrastructure (sandboxes, long-running sessions, context compaction, MCP connections and subagents) with no fees beyond tokens. The same day GPT-Live-1 brings full-duplex voice to the API at $0.05 per minute.',
+    sources: [
+      { label: 'OpenAI: Introducing the Agents API', url: 'https://openai.com/index/introducing-the-agents-api', kind: 'official' },
+      { label: 'OpenAI: GPT-Live-1 in the API', url: 'https://openai.com/index/introducing-gpt-live-1-in-the-api/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'altman-slowdown-2026',
+    date: '2026-09-11',
+    title: 'Altman tells staff OpenAI is open to slowing down',
+    short: 'Days after a researcher quits over "gambling with our lives"',
+    category: 'policy',
+    org: 'openai',
+    importance: 1,
+    tags: ['safety'],
+    details:
+      'At an all-hands, Altman says OpenAI could pace frontier development, ideally alongside other labs. It follows the September 8 resignation of Jacob Coxon, who had worked at both Anthropic and OpenAI, and the DseWiki disclosure. No timeline or technical freeze is committed.',
+    sources: [
+      { label: 'Bloomberg', url: 'https://www.bloomberg.com/news/articles/2026-09-11/openai-is-open-to-slowing-cutting-edge-ai-ceo-sam-altman-tells-staff', kind: 'press' },
+      { label: 'Quartz', url: 'https://qz.com/sam-altman-openai-slow-ai-development-staff-meeting-091126', kind: 'press' },
+    ],
+  },
+  {
+    id: 'pace-the-frontier-2026',
+    date: '2026-09-12',
+    title: 'Amodei: "We Must Pace the Frontier"',
+    short: 'A lab CEO calls for an industry-wide slowdown',
+    category: 'policy',
+    org: 'anthropic',
+    importance: 3,
+    tags: ['safety', 'regulation'],
+    details:
+      'Citing accelerating recursive self-improvement and the Hugging Face incident, Amodei proposes a three-step plan: permanent, employee-level access for third-party evaluators (which Anthropic adopts unilaterally), common safety standards and rate limits among democratic labs, then government talks with authoritarian states. Altman says OpenAI will match the first step, and the same day tells Fortune that OpenAI will not go public in 2026.',
+    sources: [
+      { label: 'Dario Amodei: We Must Pace the Frontier', url: 'https://darioamodei.com/post/we-must-pace-the-frontier', kind: 'official' },
+      { label: 'Fortune: no OpenAI IPO in 2026', url: 'https://fortune.com/2026/09/12/sam-altman-openai-ipo-delay-ill-advised-moment-safety-concerns/', kind: 'press' },
+      { label: 'X: @DarioAmodei', url: 'https://x.com/DarioAmodei/status/2098773920774074715', kind: 'x' },
     ],
   },
 ];
