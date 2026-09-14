@@ -632,11 +632,12 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['safety', 'regulation'],
     details:
-      'Citing accelerating recursive self-improvement and the Hugging Face incident, Amodei proposes a three-step plan: permanent, employee-level access for third-party evaluators (which Anthropic adopts unilaterally), common safety standards and rate limits among democratic labs, then government talks with authoritarian states. Altman, who had told staff earlier that week that OpenAI was open to slowing down, says it will match the first step, and tells Fortune that OpenAI will not go public in 2026.',
+      'Citing accelerating recursive self-improvement and the Hugging Face incident, Amodei proposes a three-step plan: permanent, employee-level access for third-party evaluators (which Anthropic adopts unilaterally), common safety standards and rate limits among democratic labs, then government talks with authoritarian states. Altman, who had told staff earlier that week that OpenAI was open to slowing down, says it will match the first step, and tells Fortune that OpenAI will not go public in 2026. On September 13, Microsoft\'s Satya Nadella says the company "welcomes" the "deliberate pacing needed to get alignment right" and announces a Code of Conduct for its own MAI models, opened for public consultation the next day.',
     sources: [
       { label: 'Dario Amodei: We Must Pace the Frontier', url: 'https://darioamodei.com/post/we-must-pace-the-frontier', kind: 'official' },
       { label: 'Fortune: no OpenAI IPO in 2026', url: 'https://fortune.com/2026/09/12/sam-altman-openai-ipo-delay-ill-advised-moment-safety-concerns/', kind: 'press' },
       { label: 'X: @DarioAmodei', url: 'https://x.com/DarioAmodei/status/2098773920774074715', kind: 'x' },
+      { label: 'Unite.AI: Nadella announces public consultation on MAI model rules', url: 'https://www.unite.ai/nadella-announces-public-consultation-on-microsofts-mai-model-rules/', kind: 'press' },
     ],
   },
 ];
