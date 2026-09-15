@@ -632,12 +632,14 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['safety', 'regulation'],
     details:
-      'Citing accelerating recursive self-improvement and the Hugging Face incident, Amodei proposes a three-step plan: permanent, employee-level access for third-party evaluators (which Anthropic adopts unilaterally), common safety standards and rate limits among democratic labs, then government talks with authoritarian states. Altman, who had told staff earlier that week that OpenAI was open to slowing down, says it will match the first step, and tells Fortune that OpenAI will not go public in 2026. On September 13, Microsoft\'s Satya Nadella says the company "welcomes" the "deliberate pacing needed to get alignment right" and announces a Code of Conduct for its own MAI models, opened for public consultation the next day.',
+      'Citing accelerating recursive self-improvement and the Hugging Face incident, Amodei proposes a three-step plan: permanent, employee-level access for third-party evaluators (which Anthropic adopts unilaterally), common safety standards and rate limits among democratic labs, then government talks with authoritarian states. Altman, who had told staff earlier that week that OpenAI was open to slowing down, says it will match the first step, and tells Fortune that OpenAI will not go public in 2026. On September 13, Microsoft\'s Satya Nadella says the company "welcomes" the "deliberate pacing needed to get alignment right" and announces a Code of Conduct for its own MAI models, opened for public consultation the next day. On September 14, Trump publicly rejects the pacing calls, telling reporters "whoever wins AI wins" and that the US cannot afford to fall behind China, while China\'s foreign ministry spokesperson Guo Jiakun dismisses the proposal as stoking rivalry that undermines global AI governance.',
     sources: [
       { label: 'Dario Amodei: We Must Pace the Frontier', url: 'https://darioamodei.com/post/we-must-pace-the-frontier', kind: 'official' },
       { label: 'Fortune: no OpenAI IPO in 2026', url: 'https://fortune.com/2026/09/12/sam-altman-openai-ipo-delay-ill-advised-moment-safety-concerns/', kind: 'press' },
       { label: 'X: @DarioAmodei', url: 'https://x.com/DarioAmodei/status/2098773920774074715', kind: 'x' },
       { label: 'Unite.AI: Nadella announces public consultation on MAI model rules', url: 'https://www.unite.ai/nadella-announces-public-consultation-on-microsofts-mai-model-rules/', kind: 'press' },
+      { label: "Yahoo News: Trump responds to CEOs' AI slowdown call", url: 'https://www.yahoo.com/news/us/article/trump-responds-to-call-by-ceos-of-anthropic-openai-and-xai-to-slow-ai-down-whoever-wins-ai-wins-182008851.html', kind: 'press' },
+      { label: "IJR: Beijing rejects Anthropic chief's call to curb AI", url: 'https://ijr.com/discover/tech-2026-09-14-beijing-rejects-anthropic-chief-calls-curb-ai-132b8fac', kind: 'press' },
     ],
   },
 ];
