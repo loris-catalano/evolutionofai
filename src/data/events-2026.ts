@@ -11,10 +11,11 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['partnerships'],
     details:
-      'Apple and Google announce a multi-year agreement to base Apple Foundation Models on Gemini. The rebuilt Siri, delayed since WWDC 2024, ships later in 2026.',
+      'Apple and Google announce a multi-year agreement to base Apple Foundation Models on Gemini. The rebuilt Siri, delayed since WWDC 2024, ships later in 2026. Siri AI reaches general release in English with iOS 27 on September 14, built on a custom 1.2-trillion-parameter Gemini model routed through Apple\'s Private Cloud Compute so queries reach Google de-identified.',
     sources: [
       { label: 'CNBC', url: 'https://www.cnbc.com/2026/01/12/apple-google-ai-siri-gemini.html', kind: 'press' },
       { label: 'TechCrunch', url: 'https://techcrunch.com/2026/01/12/googles-gemini-to-power-apples-ai-features-like-siri/', kind: 'press' },
+      { label: 'Apple Newsroom: major software updates now available', url: 'https://www.apple.com/newsroom/2026/09/major-updates-for-apples-software-platforms-are-now-available/', kind: 'official' },
     ],
   },
   {
@@ -535,10 +536,11 @@ export const events2026: TimelineEvent[] = [
     org: 'google',
     importance: 2,
     tags: ['Gemini', 'cybersecurity'],
-    details: 'Priced at $0.75/$3.75 until year end. The closed Cyber variant reports >70% on internal vulnerability-detection benchmarks across 20 languages.',
+    details: 'Priced at $0.75/$3.75 until year end. The closed Cyber variant reports >70% on internal vulnerability-detection benchmarks across 20 languages. Google follows on September 15 with Gemini 3.8 Live and 3.8 Live Extended Thinking, conversational models for real-time voice agents that top Artificial Analysis\' Speech-to-Speech Quality Index at 82.6%.',
     sources: [
       { label: 'The Register', url: 'https://www.theregister.com/ai-and-ml/2026/09/02/with-gemini-38-flash-google-reminds-everyone-its-still-in-the-race/5294049', kind: 'press' },
       { label: '9to5Google', url: 'https://9to5google.com/2026/09/02/gemini-3-8-flash-launch/', kind: 'press' },
+      { label: 'Google: Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/', kind: 'official' },
     ],
   },
   {
@@ -640,6 +642,22 @@ export const events2026: TimelineEvent[] = [
       { label: 'Unite.AI: Nadella announces public consultation on MAI model rules', url: 'https://www.unite.ai/nadella-announces-public-consultation-on-microsofts-mai-model-rules/', kind: 'press' },
       { label: "Yahoo News: Trump responds to CEOs' AI slowdown call", url: 'https://www.yahoo.com/news/us/article/trump-responds-to-call-by-ceos-of-anthropic-openai-and-xai-to-slow-ai-down-whoever-wins-ai-wins-182008851.html', kind: 'press' },
       { label: "IJR: Beijing rejects Anthropic chief's call to curb AI", url: 'https://ijr.com/discover/tech-2026-09-14-beijing-rejects-anthropic-chief-calls-curb-ai-132b8fac', kind: 'press' },
+    ],
+  },
+  {
+    id: 'anthropic-compute-517b-2026',
+    date: '2026-09-13',
+    title: "Anthropic's $517B compute build-out",
+    short: 'A pacing call in one hand, a record compute ceiling in the other',
+    category: 'industry',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'compute'],
+    details:
+      'Reporting reveals Anthropic signed up to $517B in compute agreements over the past 11 months, covering 14.8GW of capacity across Google, AWS, SpaceX, Microsoft and Nscale, nearly triple the $180B disclosed months earlier. The ceiling, an upper bound for acquisition over the next decade rather than committed cash today, lands the same week Amodei publishes his call to pace the frontier.',
+    sources: [
+      { label: '24/7 Wall St.: Anthropic locks down $517 billion in compute', url: 'https://247wallst.com/investing/2026/09/13/anthropic-locks-down-517-billion-in-compute-ahead-of-ipo-and-its-still-not-enough/', kind: 'press' },
+      { label: 'Data Center Dynamics: Anthropic signed $517bn in compute agreements', url: 'https://www.datacenterdynamics.com/en/news/anthropic-signed-517bn-in-compute-agreements-in-past-11-months/', kind: 'press' },
     ],
   },
 ];
