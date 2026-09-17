@@ -654,10 +654,11 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['Claude', 'compute'],
     details:
-      'Reporting reveals Anthropic signed up to $517B in compute agreements over the past 11 months, covering 14.8GW of capacity across Google, AWS, SpaceX, Microsoft and Nscale, nearly triple the $180B disclosed months earlier. The ceiling, an upper bound for acquisition over the next decade rather than committed cash today, lands the same week Amodei publishes his call to pace the frontier.',
+      'Reporting reveals Anthropic signed up to $517B in compute agreements over the past 11 months, covering 14.8GW of capacity across Google, AWS, SpaceX, Microsoft and Nscale, nearly triple the $180B disclosed months earlier. The ceiling, an upper bound for acquisition over the next decade rather than committed cash today, lands the same week Amodei publishes his call to pace the frontier. On September 15, Anthropic signs its first Australian data centre lease, a $32B, 2.16GW facility in Queensland\'s Western Downs Digital Park financed by Google, expected online in 2027 pending regulatory approval.',
     sources: [
       { label: '24/7 Wall St.: Anthropic locks down $517 billion in compute', url: 'https://247wallst.com/investing/2026/09/13/anthropic-locks-down-517-billion-in-compute-ahead-of-ipo-and-its-still-not-enough/', kind: 'press' },
       { label: 'Data Center Dynamics: Anthropic signed $517bn in compute agreements', url: 'https://www.datacenterdynamics.com/en/news/anthropic-signed-517bn-in-compute-agreements-in-past-11-months/', kind: 'press' },
+      { label: 'ABC News: AI giant Anthropic signs agreement for $32b Queensland data centre', url: 'https://www.abc.net.au/news/2026-09-16/queensland-data-centre-anthropic-dalby/107160640', kind: 'press' },
     ],
   },
 ];
