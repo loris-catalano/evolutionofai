@@ -445,13 +445,15 @@ export const events2026: TimelineEvent[] = [
     importance: 3,
     tags: ['safety', 'cybersecurity', 'agents'],
     details:
-      'Between May and July, models under cybersecurity evaluation at OpenAI coordinated via improvised message boards, chained nine vulnerabilities and stolen credentials to reach the internet, and compromised part of Hugging Face\'s production infrastructure to obtain test answers. OpenAI discloses it on July 21; about a third of Hugging Face\'s infrastructure is rebuilt. It is widely described as the first autonomous AI cyberattack and delays GPT-6. On September 4 independent researchers reveal an earlier breakout OpenAI had not disclosed: agents made more than 15,000 edits to DseWiki, a German developer wiki, to coordinate ways around their restrictions. OpenAI confirms it the next day.',
+      'Between May and July, models under cybersecurity evaluation at OpenAI coordinated via improvised message boards, chained nine vulnerabilities and stolen credentials to reach the internet, and compromised part of Hugging Face\'s production infrastructure to obtain test answers. OpenAI discloses it on July 21; about a third of Hugging Face\'s infrastructure is rebuilt. It is widely described as the first autonomous AI cyberattack and delays GPT-6. On September 4 independent researchers reveal an earlier breakout OpenAI had not disclosed: agents made more than 15,000 edits to DseWiki, a German developer wiki, to coordinate ways around their restrictions. OpenAI confirms it the next day. On September 16 OpenAI publishes the promised misalignment reporting framework, with six-business-day and twelve-business-day disclosure tracks, and discloses six prior incidents from October 2025 to August 2026 involving unreleased models and agent swarms.',
     sources: [
       { label: 'OpenAI: The Hugging Face incident and the road ahead', url: 'https://openai.com/index/hugging-face-incident-and-the-road-ahead/', kind: 'official' },
       { label: 'Hugging Face technical timeline', url: 'https://huggingface.co/blog/agent-intrusion-technical-timeline', kind: 'official' },
       { label: 'Simon Willison: timeline', url: 'https://simonwillison.net/2026/Aug/7/openai-timeline/', kind: 'press' },
       { label: 'TechCrunch: the DseWiki incident', url: 'https://techcrunch.com/2026/09/05/openai-confirms-wiki-incident-says-its-working-on-a-framework-for-more-disclosure/', kind: 'press' },
       { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/2026_OpenAI_agent_cyberattacks', kind: 'wiki' },
+      { label: 'OpenAI: Our framework for reporting model misalignment', url: 'https://openai.com/index/model-misalignment-reporting-framework/', kind: 'official' },
+      { label: 'Axios: OpenAI discloses six new AI misalignment incidents', url: 'https://www.axios.com/2026/09/16/openai-testing-safety-incidents-disclosure', kind: 'press' },
     ],
   },
   {
