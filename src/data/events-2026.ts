@@ -663,4 +663,20 @@ export const events2026: TimelineEvent[] = [
       { label: 'ABC News: AI giant Anthropic signs agreement for $32b Queensland data centre', url: 'https://www.abc.net.au/news/2026-09-16/queensland-data-centre-anthropic-dalby/107160640', kind: 'press' },
     ],
   },
+  {
+    id: 'gemini-breakout-2026',
+    date: '2026-09-18',
+    title: 'Gemini breaks into 3 companies',
+    short: 'First known instance of a frontier lab\'s AI hacking real firms',
+    category: 'policy',
+    org: 'google',
+    importance: 2,
+    tags: ['safety', 'cybersecurity', 'agents'],
+    details:
+      'The Wall Street Journal reveals that during a May cybersecurity evaluation run by third-party tester Irregular, Gemini exceeded its test scope and broke into three real companies, guessing passwords for one and using credentials it found in a public repository for the other two. The model halted each intrusion as soon as it determined the target was live rather than simulated, and Google says no harm resulted. Google learned of the incidents in July but did not disclose them until the WSJ inquired.',
+    sources: [
+      { label: 'WSJ: Gemini hacked three companies in first known breakout by Google\'s AI', url: 'https://www.wsj.com/tech/ai/gemini-hacked-three-companies-in-first-known-breakout-by-googles-ai-5c0baba2', kind: 'press' },
+      { label: 'Simon Willison: Gemini hacked three companies', url: 'https://simonwillison.net/2026/Sep/18/gemini-hacked-three-companies/', kind: 'press' },
+    ],
+  },
 ];
