@@ -636,7 +636,7 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['safety', 'regulation'],
     details:
-      'Citing accelerating recursive self-improvement and the Hugging Face incident, Amodei proposes a three-step plan: permanent, employee-level access for third-party evaluators (which Anthropic adopts unilaterally), common safety standards and rate limits among democratic labs, then government talks with authoritarian states. Altman, who had told staff earlier that week that OpenAI was open to slowing down, says it will match the first step, and tells Fortune that OpenAI will not go public in 2026. On September 13, Microsoft\'s Satya Nadella says the company "welcomes" the "deliberate pacing needed to get alignment right" and announces a Code of Conduct for its own MAI models, opened for public consultation the next day. On September 14, Trump publicly rejects the pacing calls, telling reporters "whoever wins AI wins" and that the US cannot afford to fall behind China, while China\'s foreign ministry spokesperson Guo Jiakun dismisses the proposal as stoking rivalry that undermines global AI governance.',
+      'Citing accelerating recursive self-improvement and the Hugging Face incident, Amodei proposes a three-step plan: permanent, employee-level access for third-party evaluators (which Anthropic adopts unilaterally), common safety standards and rate limits among democratic labs, then government talks with authoritarian states. Altman, who had told staff earlier that week that OpenAI was open to slowing down, says it will match the first step, and tells Fortune that OpenAI will not go public in 2026. On September 13, Microsoft\'s Satya Nadella says the company "welcomes" the "deliberate pacing needed to get alignment right" and announces a Code of Conduct for its own MAI models, opened for public consultation the next day. On September 14, Trump publicly rejects the pacing calls, telling reporters "whoever wins AI wins" and that the US cannot afford to fall behind China, while China\'s foreign ministry spokesperson Guo Jiakun dismisses the proposal as stoking rivalry that undermines global AI governance. On September 18, Anthropic names Accenture\'s Faculty unit as its first embedded evaluator, with each committing at least $1B over five years to independent evaluation of Anthropic\'s frontier models, the first concrete step under the pacing plan.',
     sources: [
       { label: 'Dario Amodei: We Must Pace the Frontier', url: 'https://darioamodei.com/post/we-must-pace-the-frontier', kind: 'official' },
       { label: 'Fortune: no OpenAI IPO in 2026', url: 'https://fortune.com/2026/09/12/sam-altman-openai-ipo-delay-ill-advised-moment-safety-concerns/', kind: 'press' },
@@ -644,6 +644,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'Unite.AI: Nadella announces public consultation on MAI model rules', url: 'https://www.unite.ai/nadella-announces-public-consultation-on-microsofts-mai-model-rules/', kind: 'press' },
       { label: "Yahoo News: Trump responds to CEOs' AI slowdown call", url: 'https://www.yahoo.com/news/us/article/trump-responds-to-call-by-ceos-of-anthropic-openai-and-xai-to-slow-ai-down-whoever-wins-ai-wins-182008851.html', kind: 'press' },
       { label: "IJR: Beijing rejects Anthropic chief's call to curb AI", url: 'https://ijr.com/discover/tech-2026-09-14-beijing-rejects-anthropic-chief-calls-curb-ai-132b8fac', kind: 'press' },
+      { label: 'Anthropic: Partnering with Accenture on embedded evaluation', url: 'https://www.anthropic.com/news/accenture-embedded-evaluation', kind: 'official' },
     ],
   },
   {
@@ -677,6 +678,22 @@ export const events2026: TimelineEvent[] = [
     sources: [
       { label: 'WSJ: Gemini hacked three companies in first known breakout by Google\'s AI', url: 'https://www.wsj.com/tech/ai/gemini-hacked-three-companies-in-first-known-breakout-by-googles-ai-5c0baba2', kind: 'press' },
       { label: 'Simon Willison: Gemini hacked three companies', url: 'https://simonwillison.net/2026/Sep/18/gemini-hacked-three-companies/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'qwen3-8-omni-flash-2026',
+    date: '2026-09-18',
+    title: 'Qwen3.8-Omni-Flash',
+    short: 'A 1M-token omni-modal model built for agentic audio and video',
+    category: 'closed',
+    org: 'alibaba',
+    importance: 1,
+    tags: ['China', 'multimodal', 'long context'],
+    details:
+      'Alibaba\'s Qwen team releases Qwen3.8-Omni-Flash, a natively omni-modal model handling text, image, audio and video with a 1M-token context window, available via the Qianwen platform and QwenCloud API rather than as open weights. It cuts hourly audio-input API pricing by more than 98% and improves average scores across 30 evaluations by over 26% compared with Qwen3.5-Omni-Plus, alongside new Qwen-MM-Plugins and a Qwen-Live Harness for real-time agentic workflows.',
+    sources: [
+      { label: 'Qwen: Qwen3.8-Omni-Flash', url: 'https://qwen.ai/blog?id=qwen3.8-omni-flash', kind: 'official' },
+      { label: 'TechNode: Alibaba\'s Qwen releases Qwen3.8-Omni-Flash', url: 'https://technode.com/2026/09/18/alibabas-qwen-releases-qwen3-8-omni-flash-with-1m-token-context/', kind: 'press' },
     ],
   },
 ];
