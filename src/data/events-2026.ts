@@ -600,10 +600,11 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['regulation'],
     details:
-      'Governor Newsom signs SB 813, a framework for independent organisations to verify AI systems\' compliance with state law, and AB 1405, a registry setting independence standards for AI auditors. Both Anthropic and OpenAI back the bills. Child-safety chatbot laws follow the next day.',
+      'Governor Newsom signs SB 813, a framework for independent organisations to verify AI systems\' compliance with state law, and AB 1405, a registry setting independence standards for AI auditors. Both Anthropic and OpenAI back the bills. Child-safety chatbot laws follow the next day. On September 18, Newsom issues executive order N-9-26 directing state agencies to accelerate the audit framework\'s rollout and advance a verified "kill switch" for frontier models, with recommendations due November 16.',
     sources: [
       { label: 'Governor of California', url: 'https://www.gov.ca.gov/2026/09/09/governor-newsom-signs-first-in-the-nation-ai-safeguards-to-protect-californians-calls-on-the-federal-government-to-do-its-part/', kind: 'official' },
       { label: 'StateScoop', url: 'https://statescoop.com/newsom-signs-legislation-establishing-framework-for-third-party-ai-auditors/', kind: 'press' },
+      { label: 'Governor of California: Executive order to advance an AI kill switch', url: 'https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-executive-order-to-accelerate-independent-oversight-and-advance-the-creation-of-an-ai-kill-switch/', kind: 'official' },
     ],
   },
   {
