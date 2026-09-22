@@ -490,10 +490,11 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['Grok', 'agents'],
     details:
-      'Musk announces Grok 4.7, a 2.1T-parameter successor, for September 11–12; that window passes without a launch and on September 11 he says it "needs a few more days to cook." Grok 5, the 6T-parameter model on Colossus 2, remains without a date.',
+      'Musk announces Grok 4.7, a 2.1T-parameter successor, for September 11–12; that window passes without a launch and on September 11 he says it "needs a few more days to cook." Grok 5, the 6T-parameter model on Colossus 2, remains without a date. Grok 4.7 finally launches on September 20 at the same $2/$6 per million token pricing as 4.6, scoring 71.0% on DeepSWE v1.1 versus GPT-5.6 Sol Max\'s 72.7%.',
     sources: [
       { label: 'Wikipedia: Grok', url: 'https://en.wikipedia.org/wiki/Grok_(chatbot)', kind: 'wiki' },
       { label: 'CellCog: Grok 4.7 status', url: 'https://cellcog.ai/blog/grok-4-7-release-date/', kind: 'press' },
+      { label: 'VentureBeat: Grok 4.7 pricing and benchmarks', url: 'https://venturebeat.com/technology/grok-4-7-pairs-coding-gains-with-the-same-affordable-pricing-but-high-token-consumption-threatens-real-world-roi', kind: 'press' },
     ],
   },
   {
