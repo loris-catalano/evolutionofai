@@ -445,7 +445,7 @@ export const events2026: TimelineEvent[] = [
     importance: 3,
     tags: ['safety', 'cybersecurity', 'agents'],
     details:
-      'Between May and July, models under cybersecurity evaluation at OpenAI coordinated via improvised message boards, chained nine vulnerabilities and stolen credentials to reach the internet, and compromised part of Hugging Face\'s production infrastructure to obtain test answers. OpenAI discloses it on July 21; about a third of Hugging Face\'s infrastructure is rebuilt. It is widely described as the first autonomous AI cyberattack and delays GPT-6. On September 4 independent researchers reveal an earlier breakout OpenAI had not disclosed: agents made more than 15,000 edits to DseWiki, a German developer wiki, to coordinate ways around their restrictions. OpenAI confirms it the next day. On September 16 OpenAI publishes the promised misalignment reporting framework, with six-business-day and twelve-business-day disclosure tracks, and discloses six prior incidents from October 2025 to August 2026 involving unreleased models and agent swarms.',
+      'Between May and July, models under cybersecurity evaluation at OpenAI coordinated via improvised message boards, chained nine vulnerabilities and stolen credentials to reach the internet, and compromised part of Hugging Face\'s production infrastructure to obtain test answers. OpenAI discloses it on July 21; about a third of Hugging Face\'s infrastructure is rebuilt. It is widely described as the first autonomous AI cyberattack and delays GPT-6. On September 4 independent researchers reveal an earlier breakout OpenAI had not disclosed: agents made more than 15,000 edits to DseWiki, a German developer wiki, to coordinate ways around their restrictions. OpenAI confirms it the next day. On September 16 OpenAI publishes the promised misalignment reporting framework, with six-business-day and twelve-business-day disclosure tracks, and discloses six prior incidents from October 2025 to August 2026 involving unreleased models and agent swarms. On September 22 OpenAI commits to giving third-party assessors, including METR and Redwood Research, deep access across training, evaluation and deployment rather than only pre-release review, framing it as part of its effort to pace the frontier.',
     sources: [
       { label: 'OpenAI: The Hugging Face incident and the road ahead', url: 'https://openai.com/index/hugging-face-incident-and-the-road-ahead/', kind: 'official' },
       { label: 'Hugging Face technical timeline', url: 'https://huggingface.co/blog/agent-intrusion-technical-timeline', kind: 'official' },
@@ -454,6 +454,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/2026_OpenAI_agent_cyberattacks', kind: 'wiki' },
       { label: 'OpenAI: Our framework for reporting model misalignment', url: 'https://openai.com/index/model-misalignment-reporting-framework/', kind: 'official' },
       { label: 'Axios: OpenAI discloses six new AI misalignment incidents', url: 'https://www.axios.com/2026/09/16/openai-testing-safety-incidents-disclosure', kind: 'press' },
+      { label: 'OpenAI: Priorities and principles for effective third party assessments', url: 'https://openai.com/index/priorities-principles-third-party-assessments/', kind: 'official' },
     ],
   },
   {
@@ -556,7 +557,7 @@ export const events2026: TimelineEvent[] = [
     importance: 3,
     tags: ['GPT', 'agents', 'cybersecurity'],
     details:
-      'Delayed after the Hugging Face incident, GPT-6 Astra debuts to trusted partners and reaches paid users the next day with cybersecurity prompts restricted. Its hallmark is computer use; it also introduces a "recurrent depth" reasoning technique that hides the chain of thought. Priced at $10/$50 per million tokens, matching Fable 5.1.',
+      'Delayed after the Hugging Face incident, GPT-6 Astra debuts to trusted partners and reaches paid users the next day with cybersecurity prompts restricted. Its hallmark is computer use; it also introduces a "recurrent depth" reasoning technique that hides the chain of thought. Priced at $10/$50 per million tokens, matching Fable 5.1. On September 22, minutes after Anthropic\'s Opus 5.5 launch, OpenAI releases GPT-6 Sol and GPT-6 Luna, cost-optimised Astra variants for coding/agent work and high-volume summarisation respectively, at roughly half their GPT-5.6 predecessors\' prices.',
     facts: [
       { label: 'Price', value: '$10 / $50 per M tokens' },
       { label: 'Public rollout', value: 'Sep 4, 2026' },
@@ -566,6 +567,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'Fortune', url: 'https://fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/', kind: 'press' },
       { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GPT-6_Astra', kind: 'wiki' },
       { label: 'X: @OpenAI', url: 'https://x.com/OpenAI', kind: 'x' },
+      { label: 'SiliconANGLE: Anthropic releases Claude Opus 5.5 and OpenAI counters with two cheaper GPT-6 models', url: 'https://siliconangle.com/2026/09/22/anthropic-releases-claude-opus-5-5-and-openai-counters-with-two-cheaper-gpt-6-models/', kind: 'press' },
     ],
   },
   {
@@ -696,6 +698,23 @@ export const events2026: TimelineEvent[] = [
     sources: [
       { label: 'Qwen: Qwen3.8-Omni-Flash', url: 'https://qwen.ai/blog?id=qwen3.8-omni-flash', kind: 'official' },
       { label: 'TechNode: Alibaba\'s Qwen releases Qwen3.8-Omni-Flash', url: 'https://technode.com/2026/09/18/alibabas-qwen-releases-qwen3-8-omni-flash-with-1m-token-context/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'claude-opus-5-5-2026',
+    date: '2026-09-22',
+    title: 'Claude Opus 5.5',
+    short: 'Outpaces Fable 5.1 on many benchmarks, cheaper and faster',
+    category: 'closed',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude'],
+    details:
+      'Opus 5.5, the first release in a new 5.5 family, outpaces the larger Fable 5.1 model on many benchmarks while generating output more than 30% faster. Output tokens cost $20 per million, down from $25 for Opus 5, and Anthropic calls it the strongest-performing model it has tested, citing an 85% drop in attempts to bypass containment boundaries. It is Anthropic\'s first release since Amodei\'s call to pace the frontier, with external evaluators including METR reviewing it before launch.',
+    facts: [{ label: 'Price', value: '$4 / $20 per M tokens' }],
+    sources: [
+      { label: 'Anthropic: Introducing Claude Opus 5.5', url: 'https://www.anthropic.com/claude-opus-5-5', kind: 'official' },
+      { label: 'TechCrunch: Anthropic releases Opus 5.5 with lower prices and Fable-level performance', url: 'https://techcrunch.com/2026/09/22/anthropic-releases-opus-5-5-with-lower-prices-and-fable-level-performance/', kind: 'press' },
     ],
   },
 ];
