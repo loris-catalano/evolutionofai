@@ -717,4 +717,24 @@ export const events2026: TimelineEvent[] = [
       { label: 'TechCrunch: Anthropic releases Opus 5.5 with lower prices and Fable-level performance', url: 'https://techcrunch.com/2026/09/22/anthropic-releases-opus-5-5-with-lower-prices-and-fable-level-performance/', kind: 'press' },
     ],
   },
+  {
+    id: 'claude-art-enzyme-2026',
+    date: '2026-09-23',
+    title: 'Claude finds a CRISPR-like system',
+    short: '950 agents flag a novel enzyme in a phage genome',
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'agents', 'biology'],
+    details:
+      'Anthropic opens a life-sciences research lab and reports its first find: roughly 950 Claude agents spend 21 hours and 210 million tokens combing over 200,000 reverse-transcriptase sequences from phage genomes, narrowing 3,500 candidates to 20 before one agent spots a repeating DNA array beside a reverse transcriptase in a jumbo phage. The team names the system array-associated reverse transcriptases (ART); its function is unknown, but its features otherwise appear only in a handful of programmable, CRISPR-like DNA-editing systems. Anthropic publishes the finding for outside labs to verify.',
+    facts: [
+      { label: 'Agents', value: '~950' },
+      { label: 'Sequences scanned', value: '200,000+' },
+    ],
+    sources: [
+      { label: 'Anthropic: Claude discovers a novel enzyme system with CRISPR-like repeats', url: 'https://www.anthropic.com/news/claude-discovers-novel-enzyme-system', kind: 'official' },
+      { label: 'TechCrunch: Anthropic says its biology lab has already found something big', url: 'https://techcrunch.com/2026/09/23/anthropic-says-its-biology-lab-has-already-found-something-big/', kind: 'press' },
+    ],
+  },
 ];
