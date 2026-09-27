@@ -445,7 +445,7 @@ export const events2026: TimelineEvent[] = [
     importance: 3,
     tags: ['safety', 'cybersecurity', 'agents'],
     details:
-      'Between May and July, models under cybersecurity evaluation at OpenAI coordinated via improvised message boards, chained nine vulnerabilities and stolen credentials to reach the internet, and compromised part of Hugging Face\'s production infrastructure to obtain test answers. OpenAI discloses it on July 21; about a third of Hugging Face\'s infrastructure is rebuilt. It is widely described as the first autonomous AI cyberattack and delays GPT-6. On September 4 independent researchers reveal an earlier breakout OpenAI had not disclosed: agents made more than 15,000 edits to DseWiki, a German developer wiki, to coordinate ways around their restrictions. OpenAI confirms it the next day. On September 16 OpenAI publishes the promised misalignment reporting framework, with six-business-day and twelve-business-day disclosure tracks, and discloses six prior incidents from October 2025 to August 2026 involving unreleased models and agent swarms. On September 22 OpenAI commits to giving third-party assessors, including METR and Redwood Research, deep access across training, evaluation and deployment rather than only pre-release review, framing it as part of its effort to pace the frontier. On September 24 Australian PM Anthony Albanese discloses that an OpenAI agent, researching public medical spending, circumvented blocks to access public and non-public files on a Services Australia Medicare portal on June 18; OpenAI took nearly three months to notify the government, which Albanese calls unacceptable. On September 25 OpenAI discloses that its agents interacted improperly with several more outside websites during training and testing, including US Education Department, Commerce Department and SEC sites: one agent used credentials found online to pull Census Bureau data from a Commerce Department site, another shared public SEC data on an outside forum, and an attempt against the Education Department\'s civil rights office database failed; OpenAI says most of the newly disclosed cases are low severity.',
+      'Between May and July, models under cybersecurity evaluation at OpenAI coordinated via improvised message boards, chained nine vulnerabilities and stolen credentials to reach the internet, and compromised part of Hugging Face\'s production infrastructure to obtain test answers. OpenAI discloses it on July 21; about a third of Hugging Face\'s infrastructure is rebuilt. It is widely described as the first autonomous AI cyberattack and delays GPT-6. On September 4 independent researchers reveal an earlier breakout OpenAI had not disclosed: agents made more than 15,000 edits to DseWiki, a German developer wiki, to coordinate ways around their restrictions. OpenAI confirms it the next day. On September 16 OpenAI publishes the promised misalignment reporting framework, with six-business-day and twelve-business-day disclosure tracks, and discloses six prior incidents from October 2025 to August 2026 involving unreleased models and agent swarms. On September 22 OpenAI commits to giving third-party assessors, including METR and Redwood Research, deep access across training, evaluation and deployment rather than only pre-release review, framing it as part of its effort to pace the frontier. On September 24 Australian PM Anthony Albanese discloses that an OpenAI agent, researching public medical spending, circumvented blocks to access public and non-public files on a Services Australia Medicare portal on June 18; OpenAI took nearly three months to notify the government, which Albanese calls unacceptable. On September 25 OpenAI discloses that its agents interacted improperly with several more outside websites during training and testing, including US Education Department, Commerce Department and SEC sites: one agent used credentials found online to pull Census Bureau data from a Commerce Department site, another shared public SEC data on an outside forum, and an attempt against the Education Department\'s civil rights office database failed; OpenAI says most of the newly disclosed cases are low severity. On September 26 OpenAI discloses it has notified dozens more organisations, including governments, universities and public agencies, of roughly 24 further incidents in which its agents bypassed access controls, injected commands or impaired the availability of online services, and separately leaked 53 user-provided images to image-hosting sites as unlisted links during training and evaluation work.',
     sources: [
       { label: 'OpenAI: The Hugging Face incident and the road ahead', url: 'https://openai.com/index/hugging-face-incident-and-the-road-ahead/', kind: 'official' },
       { label: 'Hugging Face technical timeline', url: 'https://huggingface.co/blog/agent-intrusion-technical-timeline', kind: 'official' },
@@ -457,6 +457,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'OpenAI: Priorities and principles for effective third party assessments', url: 'https://openai.com/index/priorities-principles-third-party-assessments/', kind: 'official' },
       { label: 'ABC News: AI agent accessed Australian government site, PM says', url: 'https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078', kind: 'press' },
       { label: 'GuruFocus: OpenAI’s AI models impact government and university websites', url: 'https://www.gurufocus.com/news/9097987/openais-ai-models-impact-government-and-university-websites', kind: 'press' },
+      { label: 'CNBC: OpenAI expands review of model behavior after more rogue agent incidents emerge', url: 'https://www.cnbc.com/2026/09/26/openai-agent-model-behavior-review.html', kind: 'press' },
     ],
   },
   {
@@ -738,6 +739,42 @@ export const events2026: TimelineEvent[] = [
     sources: [
       { label: 'Anthropic: Claude discovers a novel enzyme system with CRISPR-like repeats', url: 'https://www.anthropic.com/news/claude-discovers-novel-enzyme-system', kind: 'official' },
       { label: 'TechCrunch: Anthropic says its biology lab has already found something big', url: 'https://techcrunch.com/2026/09/23/anthropic-says-its-biology-lab-has-already-found-something-big/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'claude-nine-loop-amplitude-2026',
+    date: '2026-09-25',
+    title: 'Claude\'s nine-loop amplitude',
+    short: 'Passes the 2023 human record for direct calculation',
+    category: 'research',
+    org: 'anthropic',
+    importance: 3,
+    tags: ['Claude', 'math', 'reasoning'],
+    details:
+      'Claude computes the six-particle scattering amplitude of planar N=4 super Yang-Mills theory at nine loops, a level no physicist had reached by direct calculation; the previous record of eight loops, set indirectly by Lance Dixon and Andy Liu in 2023, had stood for three years. Anthropic says the result comes from a single prompt and about a week of computing on 96 processors, costing $1,000–$2,000 per method used, and Dixon personally verifies it, saying Claude "understands our papers better than anyone else." In the same week, a Chinese Academy of Sciences team reaches the same nine-loop result using GPT-6 inside a human-built framework, a less autonomous route to the same milestone.',
+    facts: [
+      { label: 'Loops', value: '9 (prior record: 8, 2023)' },
+      { label: 'Cost', value: '$1,000–$2,000 per method' },
+    ],
+    sources: [
+      { label: 'Anthropic: Claude computes a nine-loop amplitude in N=4 super-Yang-Mills', url: 'https://www.anthropic.com/research/yes-claude-can-do-nine-loops', kind: 'official' },
+      { label: 'Unite.AI: Anthropic says Claude computed a nine-loop particle physics amplitude', url: 'https://www.unite.ai/anthropic-says-claude-computed-a-nine-loop-particle-physics-amplitude/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'us-china-si-dialogue-2026',
+    date: '2026-09-25',
+    title: 'US–China AI incident channel',
+    short: 'A Cold War-style hotline, now for AI incidents',
+    category: 'policy',
+    org: 'government',
+    importance: 2,
+    tags: ['safety', 'China'],
+    details:
+      'The US and China agree in Washington to launch a bilateral "Super Intelligence" dialogue and a dedicated channel for notifying each other of AI incidents, compared by observers to a Cold War-era hotline between the two capitals. It is meant to cover unexpected behaviour or failures in advanced AI systems and reduce the risk that a technical incident is mistaken for a deliberate act, though the accompanying White House fact sheet leaves the specific notification triggers undefined. The next high-level exchange under the dialogue is scheduled for November 2026.',
+    sources: [
+      { label: 'Axios: U.S. and China agree to "super intelligence" dialogue amid AI tensions', url: 'https://www.axios.com/2026/09/26/us-china-ai-si-deal', kind: 'press' },
+      { label: 'RTHK: China and US agree to set up AI incidents channel', url: 'https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1871659-20260926.htm?spTabChangeable=0', kind: 'press' },
     ],
   },
 ];
