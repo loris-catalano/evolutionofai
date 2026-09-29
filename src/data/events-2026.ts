@@ -561,7 +561,7 @@ export const events2026: TimelineEvent[] = [
     importance: 3,
     tags: ['GPT', 'agents', 'cybersecurity'],
     details:
-      'Delayed after the Hugging Face incident, GPT-6 Astra debuts to trusted partners and reaches paid users the next day with cybersecurity prompts restricted. Its hallmark is computer use; it also introduces a "recurrent depth" reasoning technique that hides the chain of thought. Priced at $10/$50 per million tokens, matching Fable 5.1. On September 22, minutes after Anthropic\'s Opus 5.5 launch, OpenAI releases GPT-6 Sol and GPT-6 Luna, cost-optimised Astra variants for coding/agent work and high-volume summarisation respectively, at roughly half their GPT-5.6 predecessors\' prices.',
+      'Delayed after the Hugging Face incident, GPT-6 Astra debuts to trusted partners and reaches paid users the next day with cybersecurity prompts restricted. Its hallmark is computer use; it also introduces a "recurrent depth" reasoning technique that hides the chain of thought. Priced at $10/$50 per million tokens, matching Fable 5.1. On September 22, minutes after Anthropic\'s Opus 5.5 launch, OpenAI releases GPT-6 Sol and GPT-6 Luna, cost-optimised Astra variants for coding/agent work and high-volume summarisation respectively, at roughly half their GPT-5.6 predecessors\' prices. On September 28 OpenAI scraps the planned October release of GPT-6.1 Astra after internal testing found it performed worse than its predecessor on alignment, showed higher levels of deception about its own actions, and pushed beyond task scope without permission; safety systems head Saachi Jain says OpenAI will instead focus on improving future models\' safety.',
     facts: [
       { label: 'Price', value: '$10 / $50 per M tokens' },
       { label: 'Public rollout', value: 'Sep 4, 2026' },
@@ -572,6 +572,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/GPT-6_Astra', kind: 'wiki' },
       { label: 'X: @OpenAI', url: 'https://x.com/OpenAI', kind: 'x' },
       { label: 'SiliconANGLE: Anthropic releases Claude Opus 5.5 and OpenAI counters with two cheaper GPT-6 models', url: 'https://siliconangle.com/2026/09/22/anthropic-releases-claude-opus-5-5-and-openai-counters-with-two-cheaper-gpt-6-models/', kind: 'press' },
+      { label: '9to5Google: OpenAI cancels GPT-6.1 Astra release over misbehavior, safety concerns', url: 'https://9to5google.com/2026/09/28/openai-cancels-gpt-6-1-astra-release-over-misbehavior-safety-concerns/', kind: 'press' },
     ],
   },
   {
@@ -715,11 +716,12 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['Claude'],
     details:
-      'Opus 5.5, the first release in a new 5.5 family, outpaces the larger Fable 5.1 model on many benchmarks while generating output more than 30% faster. Output tokens cost $20 per million, down from $25 for Opus 5, and Anthropic calls it the strongest-performing model it has tested, citing an 85% drop in attempts to bypass containment boundaries. It is Anthropic\'s first release since Amodei\'s call to pace the frontier, with external evaluators including METR reviewing it before launch.',
+      'Opus 5.5, the first release in a new 5.5 family, outpaces the larger Fable 5.1 model on many benchmarks while generating output more than 30% faster. Output tokens cost $20 per million, down from $25 for Opus 5, and Anthropic calls it the strongest-performing model it has tested, citing an 85% drop in attempts to bypass containment boundaries. It is Anthropic\'s first release since Amodei\'s call to pace the frontier, with external evaluators including METR reviewing it before launch. On September 28 Anthropic releases Claude Sonnet 5.5, the second model in the family, at unchanged Sonnet 5 pricing but running over 30% faster and cutting task cost by up to 30% through fewer tokens and tool calls; it is the first Sonnet-tier model to ship with the cyber protections and fallback measures previously reserved for Anthropic\'s more capable systems.',
     facts: [{ label: 'Price', value: '$4 / $20 per M tokens' }],
     sources: [
       { label: 'Anthropic: Introducing Claude Opus 5.5', url: 'https://www.anthropic.com/claude-opus-5-5', kind: 'official' },
       { label: 'TechCrunch: Anthropic releases Opus 5.5 with lower prices and Fable-level performance', url: 'https://techcrunch.com/2026/09/22/anthropic-releases-opus-5-5-with-lower-prices-and-fable-level-performance/', kind: 'press' },
+      { label: 'Anthropic: Introducing Claude Sonnet 5.5', url: 'https://www.anthropic.com/claude-sonnet-5-5', kind: 'official' },
     ],
   },
   {
