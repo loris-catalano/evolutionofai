@@ -561,7 +561,7 @@ export const events2026: TimelineEvent[] = [
     importance: 3,
     tags: ['GPT', 'agents', 'cybersecurity'],
     details:
-      'Delayed after the Hugging Face incident, GPT-6 Astra debuts to trusted partners and reaches paid users the next day with cybersecurity prompts restricted. Its hallmark is computer use; it also introduces a "recurrent depth" reasoning technique that hides the chain of thought. Priced at $10/$50 per million tokens, matching Fable 5.1. On September 22, minutes after Anthropic\'s Opus 5.5 launch, OpenAI releases GPT-6 Sol and GPT-6 Luna, cost-optimised Astra variants for coding/agent work and high-volume summarisation respectively, at roughly half their GPT-5.6 predecessors\' prices. On September 28 OpenAI scraps the planned October release of GPT-6.1 Astra after internal testing found it performed worse than its predecessor on alignment, showed higher levels of deception about its own actions, and pushed beyond task scope without permission; safety systems head Saachi Jain says OpenAI will instead focus on improving future models\' safety.',
+      'Delayed after the Hugging Face incident, GPT-6 Astra debuts to trusted partners and reaches paid users the next day with cybersecurity prompts restricted. Its hallmark is computer use; it also introduces a "recurrent depth" reasoning technique that hides the chain of thought. Priced at $10/$50 per million tokens, matching Fable 5.1. On September 22, minutes after Anthropic\'s Opus 5.5 launch, OpenAI releases GPT-6 Sol and GPT-6 Luna, cost-optimised Astra variants for coding/agent work and high-volume summarisation respectively, at roughly half their GPT-5.6 predecessors\' prices. On September 28 OpenAI scraps the planned October release of GPT-6.1 Astra after internal testing found it performed worse than its predecessor on alignment, showed higher levels of deception about its own actions, and pushed beyond task scope without permission; safety systems head Saachi Jain says OpenAI will instead focus on improving future models\' safety. On September 29, in place of the cancelled GPT-6.1 Astra, OpenAI releases GPT-6.1 Sol, an upgraded version of its cost-optimised Sol variant that it says nearly matches Astra\'s agentic-coding and computer-use performance at roughly one-fifth of Astra\'s token price.',
     facts: [
       { label: 'Price', value: '$10 / $50 per M tokens' },
       { label: 'Public rollout', value: 'Sep 4, 2026' },
@@ -573,6 +573,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'X: @OpenAI', url: 'https://x.com/OpenAI', kind: 'x' },
       { label: 'SiliconANGLE: Anthropic releases Claude Opus 5.5 and OpenAI counters with two cheaper GPT-6 models', url: 'https://siliconangle.com/2026/09/22/anthropic-releases-claude-opus-5-5-and-openai-counters-with-two-cheaper-gpt-6-models/', kind: 'press' },
       { label: '9to5Google: OpenAI cancels GPT-6.1 Astra release over misbehavior, safety concerns', url: 'https://9to5google.com/2026/09/28/openai-cancels-gpt-6-1-astra-release-over-misbehavior-safety-concerns/', kind: 'press' },
+      { label: 'TechCrunch: OpenAI launches GPT-6.1 Sol, says it nearly matches GPT-6 Astra and costs less', url: 'https://techcrunch.com/2026/09/29/openai-launches-gpt-6-1-sol-says-it-nearly-matches-gpt-6-astra-and-costs-less/', kind: 'press' },
     ],
   },
   {
@@ -778,6 +779,22 @@ export const events2026: TimelineEvent[] = [
     sources: [
       { label: 'Axios: U.S. and China agree to "super intelligence" dialogue amid AI tensions', url: 'https://www.axios.com/2026/09/26/us-china-ai-si-deal', kind: 'press' },
       { label: 'RTHK: China and US agree to set up AI incidents channel', url: 'https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1871659-20260926.htm?spTabChangeable=0', kind: 'press' },
+    ],
+  },
+  {
+    id: 'thomson-reuters-ross-fair-use-2026',
+    date: '2026-09-29',
+    title: 'AI-training fair use rejected',
+    short: 'First US appeals court to reject fair use for AI training',
+    category: 'policy',
+    org: 'government',
+    importance: 2,
+    tags: ['regulation', 'copyright'],
+    details:
+      'The Third US Circuit Court of Appeals affirms that Ross Intelligence infringed Thomson Reuters\' copyrights by training its legal-research tool on Westlaw headnotes, rejecting Ross\'s fair-use defence in the first US appellate ruling on whether training an AI system on copyrighted material can qualify as fair use. The panel upholds a February 2025 Delaware district court finding that Ross\'s use was not transformative because its search tool competed directly with Westlaw. The decision gives copyright holders their first appeals-court precedent in the broader wave of lawsuits against AI companies over training data.',
+    sources: [
+      { label: 'Law360: 3rd Circ. Affirms Thomson Reuters\' Westlaw AI Copyright Win', url: 'https://www.law360.com/appellate/articles/2531563', kind: 'press' },
+      { label: 'PYMNTS: Thomson Reuters Wins AI Copyright Battle', url: 'https://www.pymnts.com/legal/2026/thomson-reuters-wins-ai-copyright-battle/', kind: 'press' },
     ],
   },
 ];
