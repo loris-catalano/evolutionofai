@@ -797,4 +797,59 @@ export const events2026: TimelineEvent[] = [
       { label: 'PYMNTS: Thomson Reuters Wins AI Copyright Battle', url: 'https://www.pymnts.com/legal/2026/thomson-reuters-wins-ai-copyright-battle/', kind: 'press' },
     ],
   },
+  {
+    id: 'white-house-si-accord-2026',
+    date: '2026-09-29',
+    title: 'White House Superintelligence pact',
+    short: 'Six frontier-lab CEOs and Trump sign a voluntary safety pledge',
+    category: 'policy',
+    org: 'government',
+    importance: 2,
+    tags: ['safety', 'regulation'],
+    details:
+      'Google\'s Sundar Pichai, Anthropic\'s Dario Amodei, Meta\'s Mark Zuckerberg, OpenAI\'s Greg Brockman, xAI\'s Elon Musk and Nvidia\'s Jensen Huang join President Trump at the White House to sign the Joint Commitment on Frontier SI Responsibilities, a one-page voluntary pact. The six commit to four layers of self-policing: internal controls, an internal review team, an outside auditor and a board oversight committee, with no penalties attached for falling short. Trump calls the pledge "morally binding" and separately moves to rename artificial intelligence "super intelligence" (SI) across US government communications.',
+    facts: [{ label: 'Signatories', value: '6 frontier labs + White House' }],
+    sources: [
+      { label: 'Nextgov/FCW: White House unveils \'super intelligence\' executive order and industry accord', url: 'https://www.nextgov.com/artificial-intelligence/2026/09/white-house-unveils-super-intelligence-executive-order-and-industry-accord/416325/', kind: 'press' },
+      { label: 'The Hill: Tech CEOs join Trump in self-policing pledge', url: 'https://thehill.com/homenews/administration/6118906-tech-ceos-sign-white-house-ai-accord/', kind: 'press' },
+      { label: 'CNBC: Trump\'s meeting with tech leaders leaves AI safety more unsettled than ever', url: 'https://www.cnbc.com/2026/09/30/after-trump-meeting-with-tech-leaders-ai-safety-in-more-chaotic-state.html', kind: 'press' },
+    ],
+  },
+  {
+    id: 'gemini-4-argon-2026',
+    date: '2026-09-30',
+    title: 'Gemini 4 Argon',
+    short: 'Google\'s frontier model for coding and cyber defence',
+    category: 'closed',
+    org: 'google',
+    importance: 2,
+    tags: ['Gemini', 'coding', 'cybersecurity'],
+    details:
+      'Google DeepMind launches Gemini 4 Argon, its first frontier model since Gemini 3, built for software engineering, enterprise knowledge work such as legal and financial drafting, and autonomous cybersecurity defence. The model raises the maximum output limit to 1 million tokens, up from 64,000, and launches at an introductory $2 per million input tokens and $10 per million output tokens. Google rolls it out first to vetted cyber defenders through its Fairwind programme, ahead of wider access for API customers and Gemini Ultra subscribers.',
+    facts: [
+      { label: 'Output limit', value: '1M tokens (from 64K)' },
+      { label: 'Price', value: '$2 / $10 per M tokens (intro)' },
+    ],
+    sources: [
+      { label: 'Google: Gemini 4 Argon — our next era of frontier intelligence', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/', kind: 'official' },
+      { label: 'Google DeepMind: Gemini 4 Argon cybersecurity defense', url: 'https://deepmind.google/models/gemini/cyber/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'no-robo-bosses-act-2026',
+    date: '2026-09-30',
+    title: 'California bans AI-only firing',
+    short: 'First-in-the-nation law bars solely algorithmic firing',
+    category: 'policy',
+    org: 'government',
+    importance: 1,
+    tags: ['regulation'],
+    details:
+      'Governor Gavin Newsom signs SB 947, the No Robo Bosses Act, making California the first US state to bar employers from relying solely on an automated system to fire or discipline a worker. Businesses that primarily use such a system for termination or discipline must have a human reviewer corroborate the decision using other evidence, and must tell the affected employee in writing that AI played a primary role, plus give them a human contact who can explain it. The law takes effect on 1 July 2027, after Newsom vetoed an earlier version of the bill in October 2025.',
+    facts: [{ label: 'Effective', value: '1 July 2027' }],
+    sources: [
+      { label: 'California State Senate: Legislature approves No Robo Bosses Act', url: 'https://sd05.senate.ca.gov/news/legislature-approves-no-robo-bosses-act-2026-ensure-human-oversight-ai-workplace', kind: 'official' },
+      { label: 'CNBC: California bans AI \'robo bosses\' in landmark state law', url: 'https://www.cnbc.com/2026/09/30/california-gavin-newsom-ai-ban.html', kind: 'press' },
+    ],
+  },
 ];
