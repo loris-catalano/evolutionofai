@@ -870,4 +870,37 @@ export const events2026: TimelineEvent[] = [
       { label: 'CNBC: California bans AI \'robo bosses\' in landmark state law', url: 'https://www.cnbc.com/2026/09/30/california-gavin-newsom-ai-ban.html', kind: 'press' },
     ],
   },
+  {
+    id: 'deepseek-huawei-tilelang-2026',
+    date: '2026-09-30',
+    title: 'DeepSeek TileLang for Ascend',
+    short: 'Open-source CUDA alternative for Huawei\'s chips',
+    category: 'open',
+    org: 'deepseek',
+    importance: 1,
+    tags: ['China', 'open weights', 'infrastructure', 'export controls'],
+    details:
+      'DeepSeek open-sources TileLang alongside Huawei, a programming language originally developed at Peking University that lets developers write high-performance code for Huawei\'s Ascend chips without dropping to low-level C, plus supporting libraries for computation and for moving data between chips. The partners demonstrate the stack on a cluster of 128 Ascend 950 chips, positioning it as a home-grown alternative to Nvidia\'s CUDA platform as China\'s AI industry works around US chip export controls.',
+    sources: [
+      { label: 'Bloomberg: DeepSeek Unveils Huawei AI Chip Tools That May Replace Nvidia\'s', url: 'https://www.bloomberg.com/news/articles/2026-09-30/deepseek-unveils-huawei-ai-chip-tools-that-may-replace-nvidia-s', kind: 'press' },
+      { label: 'The Decoder: China\'s AI industry closes ranks as DeepSeek ships open-source software for Huawei\'s Ascend chips', url: 'https://the-decoder.com/chinas-ai-industry-closes-ranks-as-deepseek-ships-open-source-software-for-huaweis-ascend-chips/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'claude-frontier-academy-2026',
+    date: '2026-10-02',
+    title: 'Claude Frontier Academy',
+    short: 'Anthropic pledges $100M to train 10,000 engineers',
+    category: 'industry',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['products', 'agents'],
+    details:
+      'Anthropic launches Claude Frontier Academy, a $100 million commitment to train 10,000 "Frontier Deployed Engineers" to install and run Claude inside large enterprises by the end of 2027. Trainees sit a graded simulated-deployment assessment, then enter a residency modelled on medical teaching, learning from instructors and working through casework before certification; the first engineers are expected to be certified in early 2027. The first cohorts draw from Accenture, Bain, Capgemini, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk.',
+    facts: [{ label: 'Commitment', value: '$100M to train 10,000 engineers by end of 2027' }],
+    sources: [
+      { label: 'Anthropic: Claude Frontier Academy', url: 'https://www.anthropic.com/news/claude-frontier-academy', kind: 'official' },
+      { label: 'CNBC: Anthropic to invest $100 million to train AI engineer talent', url: 'https://www.cnbc.com/2026/10/02/anthropic-to-invest-100-million-to-train-ai-engineer-talent.html', kind: 'press' },
+    ],
+  },
 ];
