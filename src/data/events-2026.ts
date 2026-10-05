@@ -905,4 +905,20 @@ export const events2026: TimelineEvent[] = [
       { label: 'CNBC: Anthropic to invest $100 million to train AI engineer talent', url: 'https://www.cnbc.com/2026/10/02/anthropic-to-invest-100-million-to-train-ai-engineer-talent.html', kind: 'press' },
     ],
   },
+  {
+    id: 'muse-spark-math-papers-2026',
+    date: '2026-10-02',
+    title: 'Muse Spark cracks 5 math problems',
+    short: 'Chat-only model co-authors answers to open questions',
+    category: 'research',
+    org: 'meta',
+    importance: 2,
+    tags: ['math', 'reasoning'],
+    details:
+      'Meta publishes six research papers co-authored by mathematicians and its Muse Spark 1.1 and 1.2 models running in Thinking Mode through the ordinary Meta.ai chat interface, with no custom research scaffold. Five of the six answer previously open questions, spanning a sharp threshold for high-dimensional ellipsoid fitting, finite-time blow-up in the biharmonic nonlinear Schrodinger equation, a disproof that semiabelian groups must be monomial, exactness conditions for a cycle-based optimisation relaxation, and a disproof of a conjecture on solvable evolution algebras. Meta describes the contributions as bounded rather than autonomous, with mathematicians guiding the exploration and a separate team reviewing each result.',
+    facts: [{ label: 'Papers', value: '6 total, 5 solving open problems' }],
+    sources: [
+      { label: 'Meta AI Research: Solving Open Research Problems Together', url: 'https://research.meta.ai/blog/solving-open-research-problems-together', kind: 'official' },
+    ],
+  },
 ];
