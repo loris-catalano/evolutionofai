@@ -15,4 +15,4 @@ export const EVENTS: TimelineEvent[] = [
   ...events2026,
 ].sort((a, b) => a.date.localeCompare(b.date));
 
-export const LAST_UPDATED = '2026-10-06';
+export const LAST_UPDATED = '2026-10-08';

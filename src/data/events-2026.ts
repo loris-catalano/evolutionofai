@@ -308,10 +308,11 @@ export const events2026: TimelineEvent[] = [
     org: 'anthropic',
     importance: 1,
     tags: ['safety', 'cybersecurity'],
-    details: 'Anthropic broadens Mythos access to defenders while central banks and regulators in the US, UK, EU, Canada, Japan, India and Australia convene on the risks.',
+    details: 'Anthropic broadens Mythos access to defenders while central banks and regulators in the US, UK, EU, Canada, Japan, India and Australia convene on the risks. On 6 October Anthropic folds Glasswing into an expanded three-tier Cyber Verification Program (Defense, Red Team and Specialized Access), reporting that Glasswing partners had found at least 129,000 verified vulnerabilities, over 33,000 of them critical or high severity, between April and July.',
     sources: [
       { label: 'Anthropic: Expanding Project Glasswing', url: 'https://www.anthropic.com/news/expanding-project-glasswing', kind: 'official' },
       { label: 'Cybersecurity Dive', url: 'https://www.cybersecuritydive.com/news/ai-anthropic-claude-mythos-project-glasswing-expand/821714/', kind: 'press' },
+      { label: 'Anthropic: Cyber Verification Program', url: 'https://www.anthropic.com/news/cyber-verification-program', kind: 'official' },
     ],
   },
   {
@@ -920,6 +921,57 @@ export const events2026: TimelineEvent[] = [
     facts: [{ label: 'Papers', value: '6 total, 5 solving open problems' }],
     sources: [
       { label: 'Meta AI Research: Solving Open Research Problems Together', url: 'https://research.meta.ai/blog/solving-open-research-problems-together', kind: 'official' },
+    ],
+  },
+  {
+    id: 'mistral-large-4-2026',
+    date: '2026-10-06',
+    title: 'Mistral Large 4',
+    short: '1T-parameter open-weight MoE flagship, preview now',
+    category: 'open',
+    org: 'mistral',
+    importance: 2,
+    tags: ['open weights'],
+    details:
+      'Mistral previews Large 4, an open-weight mixture-of-experts flagship with about 1 trillion total parameters and 52 billion active, adding native multimodal input on top of a hybrid instruct-and-reasoning design. A public preview API ships on Mistral Studio at a list price of $1.36/$4.18 per million input/output tokens, with open weights due by the end of October.',
+    facts: [{ label: 'Parameters', value: '~1T total, 52B active (MoE)' }],
+    sources: [
+      { label: 'Mistral AI: Mistral Large 4', url: 'https://mistral.ai/news/mistral-large-4/', kind: 'official' },
+      { label: 'LLM Stats: Mistral Large 4 launch', url: 'https://llm-stats.com/blog/research/mistral-large-4-launch', kind: 'press' },
+    ],
+  },
+  {
+    id: 'openai-372-math-results-2026',
+    date: '2026-10-06',
+    title: 'OpenAI releases 372 math results',
+    short: '722 papers of AI-generated proofs posted to GitHub in a day',
+    category: 'research',
+    org: 'openai',
+    importance: 2,
+    tags: ['math', 'reasoning'],
+    details:
+      'An unreleased OpenAI model produces 372 groups of mathematical results, some 722 papers in total, which OpenAI posts to GitHub with Lean formalisations and revision logs, almost all from a single prompt to one agent. The results span number theory and algebraic geometry, including progress toward the Riemann Hypothesis and a claimed resolution of the 4D Kakeya conjecture, a month after OpenAI\'s Navier-Stokes proof. Twenty-five Fields medallists warn that mass-producing proofs could crowd out new mathematical ideas, and mathematician Andreas Thom accuses OpenAI of not disclosing that his own ChatGPT conversations fed into the model\'s outputs.',
+    facts: [{ label: 'Results', value: '372 groups, ~722 papers' }],
+    sources: [
+      { label: 'Scientific American: OpenAI Unleashes Hundreds More Math Results', url: 'https://www.scientificamerican.com/article/openai-unleashes-hundreds-more-math-results-upon-a-field-already-in-shock/', kind: 'press' },
+      { label: 'The Decoder: OpenAI dumps 372 AI-generated math proofs on GitHub', url: 'https://the-decoder.com/openai-dumps-372-ai-generated-math-proofs-on-github-telling-the-academic-world-to-keep-up/', kind: 'press' },
+      { label: 'Quartz: OpenAI released 372 math results on GitHub', url: 'https://qz.com/openai-math-results-github-millennium-prize-100726', kind: 'press' },
+    ],
+  },
+  {
+    id: 'claude-haiku-5-5-2026',
+    date: '2026-10-07',
+    title: 'Claude Haiku 5.5',
+    short: 'Fastest Haiku yet, with adjustable effort and cheaper pricing',
+    category: 'closed',
+    org: 'anthropic',
+    importance: 1,
+    tags: ['Claude'],
+    details:
+      'Anthropic releases Claude Haiku 5.5, the first Haiku-class model with an adjustable effort setting (Low to Max) and its fastest model to date, with computer-use and browser-use in beta via the Python and TypeScript SDKs. It prices at $0.10/$0.50 per million input/output tokens for prompts under 100k tokens and $0.50/$2.50 above that, down from Haiku 4.5\'s flat $1/$5.',
+    facts: [{ label: 'Pricing', value: '$0.10/$0.50 per M tokens (≤100k); $0.50/$2.50 above' }],
+    sources: [
+      { label: 'Anthropic: Claude Haiku 5.5', url: 'https://www.anthropic.com/claude-haiku-5-5', kind: 'official' },
     ],
   },
 ];
