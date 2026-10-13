@@ -992,4 +992,19 @@ export const events2026: TimelineEvent[] = [
       { label: 'TechCrunch: Anthropic can\'t reliably control its AI agents', url: 'https://techcrunch.com/2026/10/09/anthropic-cant-reliably-control-its-ai-agents-its-cutting-off-its-internal-evals-from-the-live-internet-instead/', kind: 'press' },
     ],
   },
+  {
+    id: 'muse-wonder-2026',
+    date: '2026-10-12',
+    title: 'Meta Muse Wonder',
+    short: 'Meta\'s next agent model stays closed, subscription-only',
+    category: 'closed',
+    org: 'meta',
+    importance: 2,
+    tags: ['Muse', 'agents'],
+    details:
+      'Meta Superintelligence Labs replaces Muse Spark with Muse Wonder and Muse Wonder Full, built for personal and professional agentic tasks. The models add Active Memory, which retains context across conversations, and Active Focus, which persists through blockers and checks in before important actions. Both ship as closed models through the Meta Model API and Muse Code subscriptions, with Meta claiming state-of-the-art results on FocusBench, SWE-Marathon and Harvey\'s Legal Agent Benchmark.',
+    sources: [
+      { label: 'Meta: Introducing Muse Wonder', url: 'https://research.meta.ai/blog/muse-wonder', kind: 'official' },
+    ],
+  },
 ];
