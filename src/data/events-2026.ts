@@ -918,10 +918,11 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['math', 'reasoning'],
     details:
-      'Meta publishes six research papers co-authored by mathematicians and its Muse Spark 1.1 and 1.2 models running in Thinking Mode through the ordinary Meta.ai chat interface, with no custom research scaffold. Five of the six answer previously open questions, spanning a sharp threshold for high-dimensional ellipsoid fitting, finite-time blow-up in the biharmonic nonlinear Schrodinger equation, a disproof that semiabelian groups must be monomial, exactness conditions for a cycle-based optimisation relaxation, and a disproof of a conjecture on solvable evolution algebras. Meta describes the contributions as bounded rather than autonomous, with mathematicians guiding the exploration and a separate team reviewing each result.',
+      'Meta publishes six research papers co-authored by mathematicians and its Muse Spark 1.1 and 1.2 models running in Thinking Mode through the ordinary Meta.ai chat interface, with no custom research scaffold. Five of the six answer previously open questions, spanning a sharp threshold for high-dimensional ellipsoid fitting, finite-time blow-up in the biharmonic nonlinear Schrodinger equation, a disproof that semiabelian groups must be monomial, exactness conditions for a cycle-based optimisation relaxation, and a disproof of a conjecture on solvable evolution algebras. Meta describes the contributions as bounded rather than autonomous, with mathematicians guiding the exploration and a separate team reviewing each result. On 15 October 2026 Meta publishes the Muse Spark 1.2 weights as Muse Spark Open, an 816B-total/42B-active MoE natively multimodal model with a 1M-token context window, optimised for Apple\'s MLX so it runs locally on two Apple M5 Ultra Mac Studios.',
     facts: [{ label: 'Papers', value: '6 total, 5 solving open problems' }],
     sources: [
       { label: 'Meta AI Research: Solving Open Research Problems Together', url: 'https://research.meta.ai/blog/solving-open-research-problems-together', kind: 'official' },
+      { label: 'Meta AI Research: Muse Spark Open', url: 'https://research.meta.ai/blog/muse-spark-open', kind: 'official' },
     ],
   },
   {
