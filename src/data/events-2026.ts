@@ -1041,4 +1041,19 @@ export const events2026: TimelineEvent[] = [
       { label: 'Anthropic: Designing more efficient quantum circuits', url: 'https://www.anthropic.com/research/designing-efficient-quantum-circuits', kind: 'official' },
     ],
   },
+  {
+    id: 'anthropic-public-benefit-fund-2026',
+    date: '2026-10-18',
+    title: 'Anthropic Public Benefit Fund',
+    short: 'Commits 5% of equity, pushing public-good pledges to ~20%',
+    category: 'policy',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['regulation'],
+    details:
+      "Anthropic commits 5% of its shares, subject to stockholder approval, to a new wholly-owned entity, the Anthropic Public Benefit Fund, with a further 2% added at the board's discretion for every 50% rise in the company's value above a set baseline. Combined with the co-founders' existing pledge of 80% of their own holdings and an employee equity-donation matching programme, Anthropic says roughly 20% of its shares are now dedicated to public-good causes.",
+    sources: [
+      { label: 'Anthropic: Public Benefit Fund', url: 'https://www.anthropic.com/news/public-benefit-fund', kind: 'official' },
+    ],
+  },
 ];
