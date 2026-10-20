@@ -632,7 +632,7 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['open weights', 'China', 'coding'],
     details:
-      'A 552B multimodal MoE built for coding agents, trained from scratch on 45T tokens, activating 8B parameters on input and 16B on output. Its KV cache is about a quarter of V4-Flash\'s, and independent tests put it ahead of V4-Pro, whose API traffic is rerouted to it from September 14 until V4.1 Pro ships.',
+      'A 552B multimodal MoE built for coding agents, trained from scratch on 45T tokens, activating 8B parameters on input and 16B on output. Its KV cache is about a quarter of V4-Flash\'s, and independent tests put it ahead of V4-Pro, whose API traffic is rerouted to it from September 14 until V4.1 Pro ships. DeepSeek ships a refreshed snapshot, V4.1-Flash-1017, under the MIT licence on 17 October, with improved reasoning, coding, agentic and visual benchmarks.',
     facts: [
       { label: 'Parameters', value: '552B total, 8B/16B active' },
       { label: 'Context', value: '1M tokens' },
@@ -640,6 +640,7 @@ export const events2026: TimelineEvent[] = [
     sources: [
       { label: 'Baseten', url: 'https://www.baseten.co/blog/deepseek-v41-flash-more-efficient-prefill-for-coding-agents/', kind: 'press' },
       { label: 'Hugging Face', url: 'https://huggingface.co/deepseek-ai', kind: 'code' },
+      { label: 'Hugging Face: DeepSeek-V4.1-Flash-1017', url: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017', kind: 'code' },
     ],
   },
   {
@@ -1035,10 +1036,11 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['Claude', 'math'],
     details:
-      'Anthropic publishes research in which Claude designs quantum circuits for eight computational primitives spanning chemistry, optimisation, quantum simulation, number theory and numerical computing, working mostly autonomously against an automated correctness and efficiency checker. For elliptic-curve point addition, Claude\'s design uses 12% more qubits than the smallest known circuit but 17 times fewer gates; for decoding in decoded quantum interferometry, it cuts the gate count roughly 12-fold versus a prior Google construction. Across the eight tasks, Claude\'s circuits use fewer qubits and gates than the best published designs, in several cases by an order of magnitude or more.',
+      'Anthropic publishes research in which Claude designs quantum circuits for eight computational primitives spanning chemistry, optimisation, quantum simulation, number theory and numerical computing, working mostly autonomously against an automated correctness and efficiency checker. For elliptic-curve point addition, Claude\'s design uses 12% more qubits than the smallest known circuit but 17 times fewer gates; for decoding in decoded quantum interferometry, it cuts the gate count roughly 12-fold versus a prior Google construction. Across the eight tasks, Claude\'s circuits use fewer qubits and gates than the best published designs, in several cases by an order of magnitude or more. The same day, Anthropic publishes a second finding in which Claude traces the long-unexplained NIST elliptic-curve seeds to outputs of the lrand48 generator seeded with Unix timestamps from 1997-98, easing concerns of a deliberate backdoor; the $36,864 bounty for the discovery is donated to the Internet Security Research Group.',
     facts: [{ label: 'Elliptic-curve point addition', value: '17x fewer gates, 12% more qubits than prior best' }],
     sources: [
       { label: 'Anthropic: Designing more efficient quantum circuits', url: 'https://www.anthropic.com/research/designing-efficient-quantum-circuits', kind: 'official' },
+      { label: 'Anthropic: The origins of the NIST elliptic curve seeds', url: 'https://www.anthropic.com/research/ecdsa-curve-origins', kind: 'official' },
     ],
   },
   {
