@@ -1058,4 +1058,20 @@ export const events2026: TimelineEvent[] = [
       { label: 'Anthropic: Public Benefit Fund', url: 'https://www.anthropic.com/news/public-benefit-fund', kind: 'official' },
     ],
   },
+  {
+    id: 'claude-scorpion-binders-2026',
+    date: '2026-10-20',
+    title: 'Claude designs scorpion binders',
+    short: 'Claude autonomously designs 17 validated scorpion-toxin binders',
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'agents', 'biology'],
+    details:
+      "An internal Anthropic model, working mostly autonomously over 64 hours from a single prompt and four follow-ups, designs protein minibinders against five scorpion neurotoxins from Mexico, Brazil, North Africa and the Middle East. It generates 318,484 candidate designs, co-folds more than 553,000 design-toxin pairs, and selects 211 for lab testing; 17 bind their target toxin, including two, Cn2-B1 and Cn2-B2, with single-digit nanomolar affinity. Anthropic says no de novo-designed binders against scorpion neurotoxins have previously been described, but notes the work tests binding only and does not amount to a validated antivenom.",
+    facts: [{ label: 'Validated binders', value: '17 of 211 designs tested' }],
+    sources: [
+      { label: 'Anthropic: Designing de novo binders against scorpion neurotoxins', url: 'https://www.anthropic.com/research/claude-scorpion-toxin-binder-design', kind: 'official' },
+    ],
+  },
 ];
