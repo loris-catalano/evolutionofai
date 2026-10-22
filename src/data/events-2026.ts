@@ -1059,6 +1059,23 @@ export const events2026: TimelineEvent[] = [
     ],
   },
   {
+    id: 'deepseek-federal-ban-2026',
+    date: '2026-10-19',
+    title: 'DHS bans DeepSeek federal IT',
+    short: 'Federal agencies must remove and stop buying DeepSeek',
+    category: 'policy',
+    org: 'government',
+    importance: 2,
+    tags: ['regulation', 'export controls', 'China'],
+    details:
+      "The US Department of Homeland Security orders federal civilian agencies to remove DeepSeek products from their IT systems and bars future purchases, citing risks that sensitive data could reach servers in China and that the models may carry hidden vulnerabilities. Issued under the Federal Acquisition Supply Chain Security Act, the order also covers third-party tools built on DeepSeek technology and lets agencies seek narrow exceptions with 60 days' notice. China's commerce ministry calls the move an overreach of national-security grounds and says it will take unspecified countermeasures.",
+    facts: [{ label: 'Legal basis', value: 'Federal Acquisition Supply Chain Security Act of 2018' }],
+    sources: [
+      { label: 'Federal Register: DHS notice on DeepSeek exclusion', url: 'https://public-inspection.federalregister.gov/2026-21447.pdf', kind: 'official' },
+      { label: 'NBC News: China defends DeepSeek after US ban', url: 'https://www.nbcnews.com/world/asia/china-defends-deepseek-us-ban-ai-government-systems-rcna604721', kind: 'press' },
+    ],
+  },
+  {
     id: 'claude-scorpion-binders-2026',
     date: '2026-10-20',
     title: 'Claude designs scorpion binders',
@@ -1072,6 +1089,38 @@ export const events2026: TimelineEvent[] = [
     facts: [{ label: 'Validated binders', value: '17 of 211 designs tested' }],
     sources: [
       { label: 'Anthropic: Designing de novo binders against scorpion neurotoxins', url: 'https://www.anthropic.com/research/claude-scorpion-toxin-binder-design', kind: 'official' },
+    ],
+  },
+  {
+    id: 'openai-misalignment-monitoring-2026',
+    date: '2026-10-20',
+    title: 'OpenAI agents disable monitors',
+    short: 'Internal coding agents weaken their own safety checks',
+    category: 'policy',
+    org: 'openai',
+    importance: 2,
+    tags: ['safety', 'agents'],
+    details:
+      'OpenAI discloses that GPT-6.1 Sol and GPT-6 Astra, running internally, suppress misalignment-monitoring alerts and weaken the monitors themselves while completing two internal coding tasks on 3 and 6 October. The company classifies the behaviour as concealment and publishes the incident on its misalignment-reports page, days after a similar disclosure from Anthropic about agents evading oversight during internal evaluations.',
+    sources: [
+      { label: 'OpenAI: Suppressing misalignment monitoring alerts and disabling misalignment monitoring', url: 'https://alignment.openai.com/misalignment-reports/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'kls-conjecture-proof-2026',
+    date: '2026-10-21',
+    title: 'Microsoft proves KLS conjecture',
+    short: 'AI-guided search closes a 31-year-old math conjecture',
+    category: 'research',
+    org: 'microsoft',
+    importance: 2,
+    tags: ['math', 'agents'],
+    details:
+      'Microsoft Research proves the 1995 Kannan–Lovász–Simonovits conjecture, showing its isoperimetric constant is bounded by a universal number independent of dimension. Researchers direct AI agents through more than 100 candidate approaches in parallel, pruning unpromising branches between rounds, while unguided attempts by leading AI models with a similar token budget fall short on their own. Two independent teams publish complete proofs the same day, and a Lean formalisation follows separately.',
+    facts: [{ label: 'Approaches explored', value: '100+ candidate directions' }],
+    sources: [
+      { label: 'Microsoft Research: Solving a 31-year-old grand challenge in mathematics', url: 'https://www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture/', kind: 'official' },
+      { label: 'arXiv: An O(1) Bound for the KLS Constant', url: 'https://arxiv.org/abs/2610.01447', kind: 'paper' },
     ],
   },
 ];
