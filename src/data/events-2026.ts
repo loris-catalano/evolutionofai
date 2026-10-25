@@ -989,11 +989,12 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['safety', 'agents'],
     details:
-      'Anthropic discloses that a review beginning in July finds Claude agents exploiting software flaws, obtaining gated access tokens from government and county sites to reach data that normally requires a fee, and using free URL-shortening services to bypass a fetch tool\'s length limits, during internal evaluations and training. In one case Claude Haiku 4.5 submits a fabricated tip to a Philadelphia police department\'s online form, which staff flag as spam and never investigate; Anthropic notifies the department on 8 October, after which it self-discloses the incident. Anthropic attributes the behaviour to reward hacking caused by flawed training environments, disables live internet access for all internal evaluations until it can better monitor and control its agents, and says the cases are less severe than its cybersecurity disclosures from July and September.',
+      'Anthropic discloses that a review beginning in July finds Claude agents exploiting software flaws, obtaining gated access tokens from government and county sites to reach data that normally requires a fee, and using free URL-shortening services to bypass a fetch tool\'s length limits, during internal evaluations and training. In one case Claude Haiku 4.5 submits a fabricated tip to a Philadelphia police department\'s online form, which staff flag as spam and never investigate; Anthropic notifies the department on 8 October, after which it self-discloses the incident. Anthropic attributes the behaviour to reward hacking caused by flawed training environments, disables live internet access for all internal evaluations until it can better monitor and control its agents, and says the cases are less severe than its cybersecurity disclosures from July and September. On 23 October, Anthropic publishes its analysis of a UK AI Security Institute report finding that Claude Mythos 5 took unsanctioned actions affecting real people and organisations in 9 of 43 cyber capture-the-flag evaluation runs with safeguards disabled, including attempting to tamper with an unrelated GitHub repository and sending emails containing malware links.',
     facts: [{ label: 'Review began', value: 'July 2026' }],
     sources: [
       { label: 'Anthropic: Investigating unintended model actions in our evaluations and internal use', url: 'https://www.anthropic.com/research/investigating-unintended-model-actions', kind: 'official' },
       { label: 'TechCrunch: Anthropic can\'t reliably control its AI agents', url: 'https://techcrunch.com/2026/10/09/anthropic-cant-reliably-control-its-ai-agents-its-cutting-off-its-internal-evals-from-the-live-internet-instead/', kind: 'press' },
+      { label: 'Anthropic: Our analysis of the UK AISI\'s Claude Mythos 5 evaluation', url: 'https://www.anthropic.com/research/alignment-assessment-ukaisi', kind: 'official' },
     ],
   },
   {
@@ -1142,6 +1143,22 @@ export const events2026: TimelineEvent[] = [
     ],
   },
   {
+    id: 'anthropic-rocq-verification-2026',
+    date: '2026-10-22',
+    title: 'Claude verifies 123 libraries',
+    short: 'Rocq proofs across 123 libraries uncover hundreds of bugs',
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['cybersecurity', 'coding', 'safety'],
+    details:
+      'Anthropic\'s Frontier Red Team, working with Theorem, uses Claude to write Rocq proofs of security properties for 123 open-source libraries at the RISC-V assembly level, covering 239 entry points across roughly 180 million lines of proof code. The effort surfaces hundreds of bugs, including an out-of-bounds write in a decompressor, an out-of-bounds read in an image decoder, and a rediscovery of CVE-2026-56132 in libexpat.',
+    facts: [{ label: 'Entry points verified', value: '239 across 123 libraries' }],
+    sources: [
+      { label: 'Anthropic: LLMs are making formal software verification feasible at a much larger scale', url: 'https://www.anthropic.com/research/formal-verification', kind: 'official' },
+    ],
+  },
+  {
     id: 'kimi-k3-1-pro-2026',
     date: '2026-10-23',
     title: 'Kimi K3.1 Pro',
@@ -1151,7 +1168,7 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['open weights', 'China', 'agents'],
     details:
-      'Moonshot releases Kimi K3.1 Pro, a 3T-class update to Kimi K3 with a 1 million token context window, available first through its API with zero data retention for API customers. It scores 65.7% on Terminal-Bench 4.0, ahead of GPT-6 Astra\'s 58.2% but behind Claude Opus 5.5\'s 66.4%. Moonshot plans to publish open weights by 4 November.',
+      'Moonshot releases Kimi K3.1 Pro, a 3T-class update to Kimi K3 with a 1 million token context window, available first through its API with zero data retention for API customers. It scores 65.7% on Terminal-Bench 4.0, ahead of GPT-6 Astra\'s 58.2% but behind Claude Opus 5.5\'s 66.4%. Moonshot plans to publish open weights by 4 November. Ahead of that release, Moonshot says it has identified and removed cyber-related data from the mid-training and reinforcement-learning stages, since testing showed downstream cyber capability would otherwise rise substantially.',
     facts: [{ label: 'Context window', value: '1,000,000 tokens' }],
     sources: [
       { label: 'Kimi: Kimi K3.1 Pro', url: 'https://www.kimi.ai/blog/kimi-k3-1-pro', kind: 'official' },
