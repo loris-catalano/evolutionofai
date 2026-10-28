@@ -1174,4 +1174,19 @@ export const events2026: TimelineEvent[] = [
       { label: 'Kimi: Kimi K3.1 Pro', url: 'https://www.kimi.ai/blog/kimi-k3-1-pro', kind: 'official' },
     ],
   },
+  {
+    id: 'genie-4-2026',
+    date: '2026-10-27',
+    title: 'Genie 4',
+    short: 'Real-time world model becomes the first to add native audio',
+    category: 'research',
+    org: 'google',
+    importance: 2,
+    tags: ['world model', 'video generation'],
+    details:
+      'Google DeepMind releases Genie 4, a research preview of its real-time interactive world model, to trusted testers. It is the first such model to generate audio natively alongside video, producing ambient sound, music and interactive dialogue as users steer a running simulation with natural-language prompts, while Gemini models help keep scenes and multi-step events coherent. Google plans wider access through Google AI Ultra\'s Project Genie and early-access partners of the Gemini API and Google AI Studio.',
+    sources: [
+      { label: 'Google DeepMind: Genie 4, a new generation of world simulation', url: 'https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/', kind: 'official' },
+    ],
+  },
 ];
