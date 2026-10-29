@@ -1189,4 +1189,36 @@ export const events2026: TimelineEvent[] = [
       { label: 'Google DeepMind: Genie 4, a new generation of world simulation', url: 'https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/', kind: 'official' },
     ],
   },
+  {
+    id: 'claude-exploit-chains-2026',
+    date: '2026-10-27',
+    title: 'Claude builds exploit chains',
+    short: 'Unreleased model finds 5 RCE chains in Chrome, Windows, Linux',
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'cybersecurity', 'safety'],
+    details:
+      "Anthropic's Frontier Red Team uses an unreleased internal research model to hunt for vulnerabilities in widely used software, publishing five exploit chains that reach remote code execution or other critical impact across Chrome, Safari, Android, Windows and Linux. Each flaw is reported to the vendor under coordinated disclosure before publication: Chrome receives 62 patched CVEs by version 156, and Microsoft and the Linux kernel each fix a critical remote vulnerability (CVE-2026-33096 and CVE-2026-98432). The post also covers local privilege-escalation bugs the model finds in OpenBSD and FreeBSD.",
+    facts: [{ label: 'Exploit chains published', value: '5, covering Chrome, Safari, Android, Windows, Linux' }],
+    sources: [
+      { label: 'Anthropic: Discovering vulnerabilities with Claude', url: 'https://www.anthropic.com/research/discovering-vulnerabilities-with-claude', kind: 'official' },
+    ],
+  },
+  {
+    id: 'gemini-4-carbon-2026',
+    date: '2026-10-28',
+    title: 'Gemini 4 Carbon',
+    short: "Google's cybersecurity-focused flagship tops the Intelligence Index",
+    category: 'closed',
+    org: 'google',
+    importance: 2,
+    tags: ['Gemini', 'cybersecurity'],
+    details:
+      "Google releases Gemini 4 Carbon, a flagship model built for cybersecurity defence, first to a subset of cyber defenders ahead of wider access. It ranks #1 on the Artificial Analysis Intelligence Index v5 with a score of 59, scores 88.2% on SEC-bench Pro for vulnerability-finding and 54.8% on ExploitGym for exploitation, and cuts Gray Swan's indirect prompt-injection attack success rate to 0.0%. Introductory pricing is $2/$10 per million input/output tokens, rising to $4/$20 after the introductory period.",
+    facts: [{ label: 'Price (intro → standard)', value: '$2/$10 → $4/$20 per M tokens' }],
+    sources: [
+      { label: 'Google: Introducing Gemini 4 Carbon', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/', kind: 'official' },
+    ],
+  },
 ];
