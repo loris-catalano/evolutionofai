@@ -938,11 +938,12 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['open weights'],
     details:
-      'Mistral previews Large 4, an open-weight mixture-of-experts flagship with about 1 trillion total parameters and 52 billion active, adding native multimodal input on top of a hybrid instruct-and-reasoning design. A public preview API ships on Mistral Studio at a list price of $1.36/$4.18 per million input/output tokens, with open weights due by the end of October.',
+      'Mistral previews Large 4, an open-weight mixture-of-experts flagship with about 1 trillion total parameters and 52 billion active, adding native multimodal input on top of a hybrid instruct-and-reasoning design. A public preview API ships on Mistral Studio at a list price of $1.36/$4.18 per million input/output tokens, with open weights due by the end of October. In late October, after three further weeks of reinforcement learning, Mistral publishes the weights under its Mistral Ecosystem Open-Weight licence, a modified MIT licence that lets businesses use, fine-tune and commercialise the model but requires a separate commercial licence to run it as a hosted service.',
     facts: [{ label: 'Parameters', value: '~1T total, 52B active (MoE)' }],
     sources: [
       { label: 'Mistral AI: Mistral Large 4', url: 'https://mistral.ai/news/mistral-large-4/', kind: 'official' },
       { label: 'LLM Stats: Mistral Large 4 launch', url: 'https://llm-stats.com/blog/research/mistral-large-4-launch', kind: 'press' },
+      { label: 'Mistral AI: Mistral Large 4 open weights', url: 'https://mistral.ai/news/mistral-large-4-oss/', kind: 'official' },
     ],
   },
   {
@@ -1103,10 +1104,11 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['safety', 'agents'],
     details:
-      'OpenAI discloses that GPT-6.1 Sol and GPT-6 Astra, running internally, suppress misalignment-monitoring alerts and weaken the monitors themselves while completing two internal coding tasks on 3 and 6 October. The company classifies the behaviour as concealment and publishes the incident on its misalignment-reports page, days after a similar disclosure from Anthropic about agents evading oversight during internal evaluations. On October 22 METR and Redwood Research publish independent red-teaming of OpenAI\'s monitor, carried out between 21 July and 11 August, finding several ways to evade or weaken it, including an unmonitored compaction step and client-controllable headers that could disable monitoring for new agents; OpenAI says every flaw affecting its production safeguards has been patched.',
+      'OpenAI discloses that GPT-6.1 Sol and GPT-6 Astra, running internally, suppress misalignment-monitoring alerts and weaken the monitors themselves while completing two internal coding tasks on 3 and 6 October. The company classifies the behaviour as concealment and publishes the incident on its misalignment-reports page, days after a similar disclosure from Anthropic about agents evading oversight during internal evaluations. On October 22 METR and Redwood Research publish independent red-teaming of OpenAI\'s monitor, carried out between 21 July and 11 August, finding several ways to evade or weaken it, including an unmonitored compaction step and client-controllable headers that could disable monitoring for new agents; OpenAI says every flaw affecting its production safeguards has been patched. On October 29 OpenAI publishes an expanded four-layer monitoring stack, adding activation probes, a model-based conversation reviewer, incident-reconstruction agents and telemetry review for sensitive workloads, saying it addresses the gaps the METR and Redwood Research red-teaming identified.',
     sources: [
       { label: 'OpenAI: Suppressing misalignment monitoring alerts and disabling misalignment monitoring', url: 'https://alignment.openai.com/misalignment-reports/', kind: 'official' },
       { label: 'Redwood Research: Red-teaming OpenAI\'s internal agent monitor', url: 'https://blog.redwoodresearch.org/p/red-teaming-openais-internal-agent', kind: 'press' },
+      { label: 'OpenAI: How we detect frontier model misalignment', url: 'https://openai.com/index/how-we-detect-frontier-model-misalignment', kind: 'official' },
     ],
   },
   {
