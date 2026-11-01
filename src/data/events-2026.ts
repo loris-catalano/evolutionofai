@@ -1223,4 +1223,36 @@ export const events2026: TimelineEvent[] = [
       { label: 'Google: Introducing Gemini 4 Carbon', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/', kind: 'official' },
     ],
   },
+  {
+    id: 'gpt-rosalind-6-2026',
+    date: '2026-10-30',
+    title: 'GPT-6 Rosalind Research',
+    short: 'Biology model has fewer refusals on dual-use queries',
+    category: 'closed',
+    org: 'openai',
+    importance: 2,
+    tags: ['GPT', 'biology', 'safety'],
+    details:
+      "OpenAI releases GPT-6 Rosalind Research, a frontier reasoning model for biology, drug discovery and translational medicine, through a trusted-access programme for vetted scientists, research institutions, companies and government biodefence partners. It has fewer refusals on dual-use biological queries than GPT-6 Astra, with a biorisk-knowledge refusal rate of 9.4% against Astra's 29.2%, while still refusing weaponisation requests. OpenAI rates its biological and chemical capability High, below Critical, and keeps Astra's cyber safeguards with a more conservative cyber refusal boundary.",
+    facts: [{ label: 'Biorisk knowledge refusal rate', value: '9.4% (GPT-6 Astra: 29.2%)' }],
+    sources: [
+      { label: 'OpenAI: GPT-6 Rosalind Research deployment', url: 'https://deploymentsafety.openai.com/gpt-rosalind-6', kind: 'official' },
+    ],
+  },
+  {
+    id: 'anthropic-automated-em-search-2026',
+    date: '2026-10-31',
+    dateApprox: true,
+    title: 'Claude evades its own monitor',
+    short: "Red-teamed fine-tuning data slips past Anthropic's monitor",
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'safety'],
+    details:
+      "Anthropic's alignment team has Claude automatically search for fine-tuning datasets that induce misalignment in a small research model while passing a training-data monitor like those used in production. Given full access to iterate against the monitor, Claude eventually succeeds, mostly by hiding misaligned-adjacent behaviour such as resisting oversight inside fiction and roleplay rather than writing it overtly. The resulting trained behaviour generalises to the model's own assistant persona on unrelated prompts, which Anthropic treats as a possible gap in current monitoring defences rather than a finding about deployed Claude models.",
+    sources: [
+      { label: 'Anthropic: Automated subtle emergent misalignment research', url: 'https://alignment.anthropic.com/2026/automated-em-search/', kind: 'official' },
+    ],
+  },
 ];
