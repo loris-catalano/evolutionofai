@@ -1255,4 +1255,20 @@ export const events2026: TimelineEvent[] = [
       { label: 'Anthropic: Automated subtle emergent misalignment research', url: 'https://alignment.anthropic.com/2026/automated-em-search/', kind: 'official' },
     ],
   },
+  {
+    id: 'anthropic-flashprove-2026',
+    date: '2026-11-02',
+    title: 'FlashProve',
+    short: 'Open-source proof that a reply really came from a given model',
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'safety'],
+    details:
+      "Anthropic's Frontier Red Team publishes FlashProve, an open-source prototype for provable inference: a model provider commits to a model's weights, then proves with a zkSNARK that a specific reply came from that exact model, without revealing the weights or needing a GPU to check. Tested on a 400B-parameter, 4-bit-quantised Llama 4 Maverick, the prover runs at about 110 tokens per second on one H100, roughly 70 to 95 times slower than ordinary inference, and a CPU verifies the resulting 19MB proof for a 1,024-token request in about 17 seconds. The release, limited for now to short contexts and greedy decoding, ships a prover, a fast C++ verifier and a Lean-verified verifier under Apache 2.0.",
+    facts: [{ label: 'Verification time', value: '~17s on 24 CPU threads, per 1,024-token proof' }],
+    sources: [
+      { label: 'Anthropic: Progress on provable inference for large language models', url: 'https://www.anthropic.com/research/provable-inference', kind: 'official' },
+    ],
+  },
 ];
