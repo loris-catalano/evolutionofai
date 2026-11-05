@@ -1170,10 +1170,11 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['open weights', 'China', 'agents'],
     details:
-      'Moonshot releases Kimi K3.1 Pro, a 3T-class update to Kimi K3 with a 1 million token context window, available first through its API with zero data retention for API customers. It scores 65.7% on Terminal-Bench 4.0, ahead of GPT-6 Astra\'s 58.2% but behind Claude Opus 5.5\'s 66.4%. Moonshot plans to publish open weights by 4 November. Ahead of that release, Moonshot says it has identified and removed cyber-related data from the mid-training and reinforcement-learning stages, since testing showed downstream cyber capability would otherwise rise substantially.',
+      'Moonshot releases Kimi K3.1 Pro, a 3T-class update to Kimi K3 with a 1 million token context window, available first through its API with zero data retention for API customers. It scores 65.7% on Terminal-Bench 4.0, ahead of GPT-6 Astra\'s 58.2% but behind Claude Opus 5.5\'s 66.4%. Moonshot plans to publish open weights by 4 November. Ahead of that release, Moonshot says it has identified and removed cyber-related data from the mid-training and reinforcement-learning stages, since testing showed downstream cyber capability would otherwise rise substantially. Moonshot publishes the weights on Hugging Face on schedule, with the repository listing 2.8 trillion total and 104 billion activated parameters.',
     facts: [{ label: 'Context window', value: '1,000,000 tokens' }],
     sources: [
       { label: 'Kimi: Kimi K3.1 Pro', url: 'https://www.kimi.ai/blog/kimi-k3-1-pro', kind: 'official' },
+      { label: 'Hugging Face: moonshotai/Kimi-K3.1-Pro', url: 'https://huggingface.co/moonshotai/Kimi-K3.1-Pro', kind: 'official' },
     ],
   },
   {
