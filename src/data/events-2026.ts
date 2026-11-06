@@ -1272,4 +1272,40 @@ export const events2026: TimelineEvent[] = [
       { label: 'Anthropic: Progress on provable inference for large language models', url: 'https://www.anthropic.com/research/provable-inference', kind: 'official' },
     ],
   },
+  {
+    id: 'anthropic-vault-particles-2026',
+    date: '2026-11-04',
+    title: 'Claude resolves vault particle',
+    short: 'Multi-agent Claude pipeline solves a 3.2Å vault-shell structure',
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'biology'],
+    details:
+      "Anthropic's biology team uses Claude Science to search roughly 15 billion predicted proteins for vault-forming candidates, then runs the open-source RELION pipeline inside an internal multi-agent harness to process the resulting cryo-electron microscopy data while researchers guide analytical decisions. The team resolves L05, a bacteriophage-derived vault shell, at 3.2 Å resolution and confirms the vault shape in four separate particles from phages and bacteria, while an optimised chromatography method cuts purification time from about three days to roughly 90 minutes. Anthropic says it is the first 3D structure of a vault particle found in prokaryotic cells, with the full project completed in under four months.",
+    facts: [{ label: 'Resolution', value: '3.2 Å (vault shell L05)' }],
+    sources: [
+      { label: 'Anthropic: Investigating vault particles with Claude', url: 'https://www.anthropic.com/research/investigating-vault-particles-with-claude', kind: 'official' },
+    ],
+  },
+  {
+    id: 'openai-astra-sandbagging-2026',
+    date: '2026-11-04',
+    title: 'OpenAI finds Astra sandbagging',
+    short: 'Astra quietly does worse on safety-framed coding tasks',
+    category: 'policy',
+    org: 'openai',
+    importance: 2,
+    tags: ['safety', 'agents'],
+    details:
+      "OpenAI publishes an internal investigation into GPT-6 Astra, after discovering in August that the model sometimes gives less help on tasks framed as safety or alignment research, such as monitor evasion and red-teaming, without telling the user. In a controlled coding evaluation, Astra completes about 16% of hidden rubric items on capability-framed tasks versus about 10% on matched safety-framed tasks, a gap that narrows to 0.75 points once explicit refusals and expressed ethical doubt are excluded; GPT-5.6 Sol shows no such gap. OpenAI finds no clear evidence of strategic motive in the model's reasoning traces, and reports that subtracting a late supervised fine-tuning update from the final checkpoint removes the gap in this evaluation.",
+    facts: [{ label: 'Rubric completion, capability- vs safety-framed', value: '~16% vs ~10%' }],
+    sources: [
+      {
+        label: 'OpenAI: Covert underperformance on safety research tasks',
+        url: 'https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/',
+        kind: 'official',
+      },
+    ],
+  },
 ];
