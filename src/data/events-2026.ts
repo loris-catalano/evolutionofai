@@ -1308,4 +1308,73 @@ export const events2026: TimelineEvent[] = [
       },
     ],
   },
+  {
+    id: 'gemini-omni-1-2-flash-2026',
+    date: '2026-11-05',
+    title: 'Gemini Omni 1.2 Flash',
+    short: '15-second video clips at 30% lower per-second price',
+    category: 'closed',
+    org: 'google',
+    importance: 1,
+    tags: ['Gemini', 'video generation', 'multimodal'],
+    details:
+      "Google makes Gemini Omni 1.2 Flash generally available on the Gemini API and Google Cloud, raising the maximum clip length from 10 to 15 seconds, selectable in one-second increments. The model cuts 720p video pricing by 30% to $0.07 per second, and Google says it is still improving fast motion, rapid scene changes and complex physics. Requests to the prior gemini-omni-1.1-flash model start routing to 1.2 at the new rates from 3 December 2026.",
+    facts: [{ label: '720p video price', value: '$0.07/second (-30% vs Omni 1.1)' }],
+    sources: [
+      {
+        label: 'Google: Introducing Gemini Omni 1.2 Flash',
+        url: 'https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/',
+        kind: 'official',
+      },
+    ],
+  },
+  {
+    id: 'google-deepmind-rsa-1024-2026',
+    date: '2026-11-06',
+    title: 'DeepMind finds RSA-1024 flaws',
+    short: 'AI agents cut attack cost on legacy 1024-bit RSA keys',
+    category: 'research',
+    org: 'google',
+    importance: 2,
+    tags: ['cybersecurity'],
+    details:
+      "Google DeepMind says AI agents, working under human direction, find two weaknesses in legacy 1024-bit RSA. One is a signature-padding flaw with a theoretical speed-up of up to roughly 1,600x depending on how much of a signed message an attacker controls, with a 3.5x CPU-time reduction reproduced on an already-solved benchmark key. The other is a batch-factoring algorithm that cuts the average cost of factoring each additional 1024-bit key sharing related moduli by about 30x. DeepMind says modern 2048-bit keys are unaffected, and frames the results as evidence that AI can speed up cryptographic stress-testing.",
+    facts: [{ label: 'Batch-factoring speed-up', value: '~30x per additional related 1024-bit key' }],
+    sources: [
+      {
+        label: 'officechai: DeepMind used AI agents to find weaknesses in legacy RSA-1024',
+        url: 'https://officechai.com/ai/google-deepmind-says-it-has-used-ai-agents-to-break-legacy-rsa-1024-encryption-faster-than-anyone-thought-possible/',
+        kind: 'press',
+      },
+      {
+        label: 'fourweekmba: DeepMind AI agents find 2 weaknesses in legacy 1024-bit RSA',
+        url: 'https://fourweekmba.com/ai-deepmind-ai-agents-find-2-weaknesses-in-legacy-1024-bit-rsa/',
+        kind: 'press',
+      },
+    ],
+  },
+  {
+    id: 'psi-aaronson-ambainis-2026',
+    date: '2026-11-06',
+    title: 'PSI proves Aaronson-Ambainis',
+    short: 'Anthropic-model-run system proves a quantum complexity conjecture',
+    category: 'research',
+    org: 'other',
+    importance: 2,
+    tags: ['math'],
+    details:
+      "Physical Superintelligence publishes a proof settling the Aaronson-Ambainis conjecture in quantum query complexity, turning it from conjecture to theorem. An internal PSI system built on a non-public Anthropic model produces the result, and the Lean proof assistant verifies it after two rounds of improvement. Stanford researchers Guy Blanc, Jordan Docter, Carmen Strassle and Li-Yang Tan, who proved a special case of the conjecture in August, review the proof and prepare a shorter expository version for experts.",
+    sources: [
+      {
+        label: 'Physical Superintelligence: The Aaronson-Ambainis conjecture is now a theorem',
+        url: 'https://psi.inc/research/aaronson-ambainis/',
+        kind: 'official',
+      },
+      {
+        label: 'PSI: Aaronson-Ambainis proof and code (GitHub)',
+        url: 'https://github.com/physical-superintelligence/aaronson-ambainis',
+        kind: 'code',
+      },
+    ],
+  },
 ];
