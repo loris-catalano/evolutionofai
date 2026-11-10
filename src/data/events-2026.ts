@@ -593,7 +593,7 @@ export const events2026: TimelineEvent[] = [
     importance: 3,
     tags: ['math', 'agents', 'reasoning'],
     details:
-      'Up to 10,000 agents running an internal model "significantly more capable than GPT-6 Astra" work for 88 hours to show that smooth 3D solutions can blow up in finite time, and a separate model formalises the proof in Lean. The result builds on work by Diego Córdoba and Luis Martínez-Zoroa, and a related Euler-equation result from NYU\'s Tristan Buckmaster and Anthropic\'s Levent Alpöge, announced hours earlier, sparks a priority dispute. Four days before, Anthropic had shown Claude formalising Fermat\'s Last Theorem in Lean in 11 days.',
+      'Up to 10,000 agents running an internal model "significantly more capable than GPT-6 Astra" work for 88 hours to show that smooth 3D solutions can blow up in finite time, and a separate model formalises the proof in Lean. The result builds on work by Diego Córdoba and Luis Martínez-Zoroa, and a related Euler-equation result from NYU\'s Tristan Buckmaster and Anthropic\'s Levent Alpöge, announced hours earlier, sparks a priority dispute. Four days before, Anthropic had shown Claude formalising Fermat\'s Last Theorem in Lean in 11 days. On 9 November, alongside the Fable 5.2 launch, Anthropic says a 1,000-agent Fable 5.2 team reformalises the same Fermat proof in 30 hours, using about a third of the original run\'s action tokens and producing a proof seven times shorter.',
     facts: [
       { label: 'Agents', value: 'up to 10,000' },
       { label: 'Run time', value: '88 hours' },
@@ -604,6 +604,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'Nature', url: 'https://www.nature.com/articles/d41586-026-02842-5', kind: 'press' },
       { label: 'Anthropic: Formalizing Fermat\'s Last Theorem', url: 'https://www.anthropic.com/research/formalizing-fermats-last-theorem', kind: 'official' },
       { label: 'X: @OpenAI', url: 'https://x.com/OpenAI/status/2097374640582668336', kind: 'x' },
+      { label: 'Anthropic: Claude Fable and Mythos 5.2', url: 'https://www.anthropic.com/claude-fable-and-mythos-5-2', kind: 'official' },
     ],
   },
   {
@@ -1376,5 +1377,39 @@ export const events2026: TimelineEvent[] = [
         kind: 'code',
       },
     ],
+  },
+  {
+    id: 'claude-fable-5-2-2026',
+    date: '2026-11-09',
+    title: 'Claude Fable 5.2 and Mythos 5.2',
+    short: 'Same model, two tiers, now 20% cheaper and up to 30% faster',
+    category: 'closed',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'safety'],
+    details:
+      'Fable 5.2 and Mythos 5.2 are the same underlying model: Fable keeps cybersecurity and biology safeguards for general availability, while Mythos drops some of them for organisations vetted through Anthropic\'s Cyber Verification and Life Sciences Verification programs. Both price at $8/$40 per million input/output tokens, around 20% below Fable 5.1, and run up to 30% faster, with an optional fast mode at $16/$80. Claude Enterprise\'s Claude Security product runs on Mythos 5.2 without separate verification.',
+    facts: [
+      { label: 'Price', value: '$8 / $40 per M tokens (−20% vs 5.1)' },
+      { label: 'Speed', value: 'up to 30% faster than 5.1' },
+    ],
+    sources: [
+      { label: 'Anthropic: Claude Fable and Mythos 5.2', url: 'https://www.anthropic.com/claude-fable-and-mythos-5-2', kind: 'official' },
+      { label: 'llm-stats: Claude Fable 5.2 launch', url: 'https://llm-stats.com/blog/research/claude-fable-5-2-launch', kind: 'press' },
+    ],
+  },
+  {
+    id: 'meta-muse-ember-2026',
+    date: '2026-11-09',
+    title: 'Muse Ember',
+    short: "Meta's smallest model, priced at $0.10/$0.50 per M tokens",
+    category: 'closed',
+    org: 'meta',
+    importance: 1,
+    tags: ['Muse', 'agents'],
+    details:
+      'Meta Superintelligence Labs releases Muse Ember, its smallest and cheapest model, built for agentic subtasks such as tool calls, coding steps, routing and document extraction. It prices at $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 200K tokens, has a 1M-token context window, and natively takes text, image, audio and video input. Meta reports it beating Claude Haiku 5.5 and GPT-6 Luna on several of its own benchmarks, including a 37.8% AutomationBench-AA score versus 13.9% for Haiku and 20.2% for Luna.',
+    facts: [{ label: 'Price', value: '$0.10 / $0.50 per M tokens (≤200K prompt)' }],
+    sources: [{ label: 'Meta AI Research: Muse Ember', url: 'https://research.meta.ai/blog/muse-ember', kind: 'official' }],
   },
 ];
