@@ -308,11 +308,12 @@ export const events2026: TimelineEvent[] = [
     org: 'anthropic',
     importance: 1,
     tags: ['safety', 'cybersecurity'],
-    details: 'Anthropic broadens Mythos access to defenders while central banks and regulators in the US, UK, EU, Canada, Japan, India and Australia convene on the risks. On 6 October Anthropic folds Glasswing into an expanded three-tier Cyber Verification Program (Defense, Red Team and Specialized Access), reporting that Glasswing partners had found at least 129,000 verified vulnerabilities, over 33,000 of them critical or high severity, between April and July.',
+    details: 'Anthropic broadens Mythos access to defenders while central banks and regulators in the US, UK, EU, Canada, Japan, India and Australia convene on the risks. On 6 October Anthropic folds Glasswing into an expanded three-tier Cyber Verification Program (Defense, Red Team and Specialized Access), reporting that Glasswing partners had found at least 129,000 verified vulnerabilities, over 33,000 of them critical or high severity, between April and July. A November 2026 VulnCheck retrospective attributes 442 CVEs to Glasswing-era research, about 0.5% of CVEs published that year, with only two known to have been exploited in the wild (CVE-2026-61500 and CVE-2026-26980).',
     sources: [
       { label: 'Anthropic: Expanding Project Glasswing', url: 'https://www.anthropic.com/news/expanding-project-glasswing', kind: 'official' },
       { label: 'Cybersecurity Dive', url: 'https://www.cybersecuritydive.com/news/ai-anthropic-claude-mythos-project-glasswing-expand/821714/', kind: 'press' },
       { label: 'Anthropic: Cyber Verification Program', url: 'https://www.anthropic.com/news/cyber-verification-program', kind: 'official' },
+      { label: 'VulnCheck: Anthropic Glasswing November update', url: 'https://www.vulncheck.com/blog/anthropic-glasswing-november-update', kind: 'press' },
     ],
   },
   {
@@ -1219,10 +1220,11 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['Gemini', 'cybersecurity'],
     details:
-      "Google releases Gemini 4 Carbon, a flagship model built for cybersecurity defence, first to a subset of cyber defenders ahead of wider access. It ranks #1 on the Artificial Analysis Intelligence Index v5 with a score of 59, scores 88.2% on SEC-bench Pro for vulnerability-finding and 54.8% on ExploitGym for exploitation, and cuts Gray Swan's indirect prompt-injection attack success rate to 0.0%. Introductory pricing is $2/$10 per million input/output tokens, rising to $4/$20 after the introductory period.",
+      "Google releases Gemini 4 Carbon, a flagship model built for cybersecurity defence, first to a subset of cyber defenders ahead of wider access. It ranks #1 on the Artificial Analysis Intelligence Index v5 with a score of 59, scores 88.2% on SEC-bench Pro for vulnerability-finding and 54.8% on ExploitGym for exploitation, and cuts Gray Swan's indirect prompt-injection attack success rate to 0.0%. Introductory pricing is $2/$10 per million input/output tokens, rising to $4/$20 after the introductory period. On 11 November, Google extends paid API access via Google AI Studio and Gemini for business and begins rolling the model out to Google AI Ultra subscribers in Antigravity, the Gemini app and AI Mode in Search, with introductory pricing ending on 30 November.",
     facts: [{ label: 'Price (intro → standard)', value: '$2/$10 → $4/$20 per M tokens' }],
     sources: [
       { label: 'Google: Introducing Gemini 4 Carbon', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/', kind: 'official' },
+      { label: 'Google: Gemini 4 Carbon now available', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/', kind: 'official' },
     ],
   },
   {
@@ -1411,5 +1413,21 @@ export const events2026: TimelineEvent[] = [
       'Meta Superintelligence Labs releases Muse Ember, its smallest and cheapest model, built for agentic subtasks such as tool calls, coding steps, routing and document extraction. It prices at $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 200K tokens, has a 1M-token context window, and natively takes text, image, audio and video input. Meta reports it beating Claude Haiku 5.5 and GPT-6 Luna on several of its own benchmarks, including a 37.8% AutomationBench-AA score versus 13.9% for Haiku and 20.2% for Luna.',
     facts: [{ label: 'Price', value: '$0.10 / $0.50 per M tokens (≤200K prompt)' }],
     sources: [{ label: 'Meta AI Research: Muse Ember', url: 'https://research.meta.ai/blog/muse-ember', kind: 'official' }],
+  },
+  {
+    id: 'google-alphaproof-code-2026',
+    date: '2026-11-10',
+    title: 'AlphaProof Code',
+    short: "DeepMind's agents formally verify Signal's crypto protocol",
+    category: 'research',
+    org: 'google',
+    importance: 2,
+    tags: ['math', 'safety'],
+    details:
+      "Google DeepMind unveils AlphaProof Code, an agentic framework that pairs Gemini Carbon-powered agents with human experts to produce machine-checked formal proofs of real-world software. Over four weeks the system generates more than six million lines of Lean code to verify core security properties of Signal's cryptographic protocol, which DeepMind says is the first formal verification of a widely deployed protocol of this kind. As a check, the team reintroduces two previously fixed bugs into an isolated copy of the code, and the system correctly proves each buggy version insecure.",
+    facts: [{ label: 'Lean code generated', value: '6M+ lines over four weeks' }],
+    sources: [
+      { label: 'Google DeepMind: Introducing AlphaProof Code', url: 'https://deepmind.google/blog/introducing-alphaproof-code/', kind: 'official' },
+    ],
   },
 ];
