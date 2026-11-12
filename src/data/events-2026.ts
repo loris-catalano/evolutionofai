@@ -1430,4 +1430,19 @@ export const events2026: TimelineEvent[] = [
       { label: 'Google DeepMind: Introducing AlphaProof Code', url: 'https://deepmind.google/blog/introducing-alphaproof-code/', kind: 'official' },
     ],
   },
+  {
+    id: 'google-alphagenome-2-2026',
+    date: '2026-11-11',
+    title: 'AlphaGenome 2',
+    short: 'DNA model nearly doubles detection of disease-linked variants',
+    category: 'research',
+    org: 'google',
+    importance: 2,
+    tags: ['biology', 'health'],
+    details:
+      'Google DeepMind releases AlphaGenome 2, a DNA sequence model that takes one cell type or tissue at a time and predicts how genetic variants alter gene expression, chromatin accessibility and DNA methylation in human cells. Trained on over 107 million single-cell profiles across 68 tissues, it identifies nearly twice as many expression-altering variants as the original AlphaGenome, and on a 28-cell-type immune dataset it finds causal variants in 30% of cases versus 16% before. The model is available for non-commercial research through the AlphaGenome API, with a private preview for commercial research, and is not approved for clinical or diagnostic use.',
+    sources: [
+      { label: 'Google DeepMind: AlphaGenome 2', url: 'https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/', kind: 'official' },
+    ],
+  },
 ];
