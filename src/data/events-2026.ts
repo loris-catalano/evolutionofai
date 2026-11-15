@@ -1445,4 +1445,25 @@ export const events2026: TimelineEvent[] = [
       { label: 'Google DeepMind: AlphaGenome 2', url: 'https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/', kind: 'official' },
     ],
   },
+  {
+    id: 'qwen4-max-preview-2026',
+    date: '2026-11-11',
+    title: 'Qwen4-Max-Preview',
+    short: "A two-week preview of Alibaba's next flagship model",
+    category: 'closed',
+    org: 'alibaba',
+    importance: 1,
+    tags: ['China', 'long context'],
+    details:
+      "Alibaba's Qwen team opens a time-limited preview of Qwen4-Max, the first model in the Qwen4 family, running from 11 to 25 November through its Token Plan subscription with no pay-as-you-go API access. It offers a 1M-token context window and a 393,216-token combined output cap across text, image and video input, but Alibaba publishes no benchmarks, model card, parameter count or pricing before the preview model is retired.",
+    facts: [
+      { label: 'Context window', value: '1M tokens' },
+      { label: 'Output cap', value: '393,216 tokens' },
+    ],
+    sources: [
+      { label: 'Qwen4-Max-Preview docs', url: 'https://docs.qwencloud.com/developer-guides/getting-started/latest-model', kind: 'official' },
+      { label: 'X: @Alibaba_Qwen', url: 'https://x.com/Alibaba_Qwen/status/2120335993643684315', kind: 'x' },
+      { label: 'AlphaSignal: Alibaba launches Qwen4-Max', url: 'https://alphasignal.ai/news/alibaba-launches-qwen4-max-with-agent-first-coding-and-1m-token-support', kind: 'press' },
+    ],
+  },
 ];
