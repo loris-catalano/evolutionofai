@@ -1455,7 +1455,7 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['China', 'long context'],
     details:
-      "Alibaba's Qwen team opens a time-limited preview of Qwen4-Max, the first model in the Qwen4 family, running from 11 to 25 November through its Token Plan subscription with no pay-as-you-go API access. It offers a 1M-token context window and a 393,216-token combined output cap across text, image and video input, but Alibaba publishes no benchmarks, model card, parameter count or pricing before the preview model is retired.",
+      "Alibaba's Qwen team opens a time-limited preview of Qwen4-Max, the first model in the Qwen4 family, running from 11 to 25 November through its Token Plan subscription with no pay-as-you-go API access. It offers a 1M-token context window and a 393,216-token combined output cap across text, image and video input, but Alibaba publishes no benchmarks, model card, parameter count or pricing before the preview model is retired. Alibaba launches the full Qwen4-Max on 16 November with general API access at $1.50/$4.50 per million input/output tokens, keeps the 1M-token context window, and reports higher self-reported benchmark scores than its predecessor Qwen3.8-Max-0902 on all 13 shared tests.",
     facts: [
       { label: 'Context window', value: '1M tokens' },
       { label: 'Output cap', value: '393,216 tokens' },
@@ -1464,6 +1464,24 @@ export const events2026: TimelineEvent[] = [
       { label: 'Qwen4-Max-Preview docs', url: 'https://docs.qwencloud.com/developer-guides/getting-started/latest-model', kind: 'official' },
       { label: 'X: @Alibaba_Qwen', url: 'https://x.com/Alibaba_Qwen/status/2120335993643684315', kind: 'x' },
       { label: 'AlphaSignal: Alibaba launches Qwen4-Max', url: 'https://alphasignal.ai/news/alibaba-launches-qwen4-max-with-agent-first-coding-and-1m-token-support', kind: 'press' },
+      { label: 'LLM Stats: Qwen4-Max launch', url: 'https://llm-stats.com/blog/research/qwen4-max-launch', kind: 'press' },
+    ],
+  },
+  {
+    id: 'amd-world-labs-2026',
+    date: '2026-11-16',
+    title: 'AMD completes World Labs buy',
+    short: 'Fei-Fei Li becomes AMD chief scientist in $8.2B deal',
+    category: 'industry',
+    org: 'other',
+    importance: 2,
+    tags: ['M&A'],
+    details:
+      "AMD completes its roughly $8.2 billion all-stock acquisition of World Labs, the spatial-intelligence and world-model research lab founded by Fei-Fei Li. Li joins AMD as executive vice president and chief scientist, reporting to chief executive Lisa Su, while World Labs co-founders Justin Johnson and Ben Mildenhall keep leading its team inside AMD. It is AMD's largest acquisition since Xilinx in 2022, pairing a chip maker with a frontier AI research lab rather than another chip or cloud company.",
+    facts: [{ label: 'Deal value', value: '~$8.2B, all-stock' }],
+    sources: [
+      { label: 'AMD Newsroom: AMD completes acquisition of World Labs', url: 'https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/', kind: 'official' },
+      { label: 'Fortune: AMD acquires World Labs startup, Fei-Fei Li, $8.2 billion', url: 'https://fortune.com/2026/09/28/amd-acquires-world-labs-startup-fei-fei-li-8-2-billion/', kind: 'press' },
     ],
   },
 ];
