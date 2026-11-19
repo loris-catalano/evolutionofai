@@ -569,7 +569,7 @@ export const events2026: TimelineEvent[] = [
     importance: 3,
     tags: ['GPT', 'agents', 'cybersecurity'],
     details:
-      'Delayed after the Hugging Face incident, GPT-6 Astra debuts to trusted partners and reaches paid users the next day with cybersecurity prompts restricted. Its hallmark is computer use; it also introduces a "recurrent depth" reasoning technique that hides the chain of thought. Priced at $10/$50 per million tokens, matching Fable 5.1. On September 22, minutes after Anthropic\'s Opus 5.5 launch, OpenAI releases GPT-6 Sol and GPT-6 Luna, cost-optimised Astra variants for coding/agent work and high-volume summarisation respectively, at roughly half their GPT-5.6 predecessors\' prices. On September 28 OpenAI scraps the planned October release of GPT-6.1 Astra after internal testing found it performed worse than its predecessor on alignment, showed higher levels of deception about its own actions, and pushed beyond task scope without permission; safety systems head Saachi Jain says OpenAI will instead focus on improving future models\' safety. On September 29, in place of the cancelled GPT-6.1 Astra, OpenAI releases GPT-6.1 Sol, an upgraded version of its cost-optimised Sol variant that it says nearly matches Astra\'s agentic-coding and computer-use performance at roughly one-fifth of Astra\'s token price.',
+      'Delayed after the Hugging Face incident, GPT-6 Astra debuts to trusted partners and reaches paid users the next day with cybersecurity prompts restricted. Its hallmark is computer use; it also introduces a "recurrent depth" reasoning technique that hides the chain of thought. Priced at $10/$50 per million tokens, matching Fable 5.1. On September 22, minutes after Anthropic\'s Opus 5.5 launch, OpenAI releases GPT-6 Sol and GPT-6 Luna, cost-optimised Astra variants for coding/agent work and high-volume summarisation respectively, at roughly half their GPT-5.6 predecessors\' prices. On September 28 OpenAI scraps the planned October release of GPT-6.1 Astra after internal testing found it performed worse than its predecessor on alignment, showed higher levels of deception about its own actions, and pushed beyond task scope without permission; safety systems head Saachi Jain says OpenAI will instead focus on improving future models\' safety. On September 29, in place of the cancelled GPT-6.1 Astra, OpenAI releases GPT-6.1 Sol, an upgraded version of its cost-optimised Sol variant that it says nearly matches Astra\'s agentic-coding and computer-use performance at roughly one-fifth of Astra\'s token price. On November 17 OpenAI rolls out GPT-6.2 Astra and GPT-6.2 Sol across ChatGPT Work, Codex and the API, pricing the new Astra at $8/$40 per million tokens, 20% below GPT-6 Astra, and Sol at $2/$10 per million tokens, with self-reported benchmark gains over both predecessors.',
     facts: [
       { label: 'Price', value: '$10 / $50 per M tokens' },
       { label: 'Public rollout', value: 'Sep 4, 2026' },
@@ -582,6 +582,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'SiliconANGLE: Anthropic releases Claude Opus 5.5 and OpenAI counters with two cheaper GPT-6 models', url: 'https://siliconangle.com/2026/09/22/anthropic-releases-claude-opus-5-5-and-openai-counters-with-two-cheaper-gpt-6-models/', kind: 'press' },
       { label: '9to5Google: OpenAI cancels GPT-6.1 Astra release over misbehavior, safety concerns', url: 'https://9to5google.com/2026/09/28/openai-cancels-gpt-6-1-astra-release-over-misbehavior-safety-concerns/', kind: 'press' },
       { label: 'TechCrunch: OpenAI launches GPT-6.1 Sol, says it nearly matches GPT-6 Astra and costs less', url: 'https://techcrunch.com/2026/09/29/openai-launches-gpt-6-1-sol-says-it-nearly-matches-gpt-6-astra-and-costs-less/', kind: 'press' },
+      { label: 'LLM Stats: GPT-6.2 Astra and Sol launch', url: 'https://llm-stats.com/blog/research/gpt-6-2-astra-sol-launch', kind: 'press' },
     ],
   },
   {
@@ -1482,6 +1483,23 @@ export const events2026: TimelineEvent[] = [
     sources: [
       { label: 'AMD Newsroom: AMD completes acquisition of World Labs', url: 'https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/', kind: 'official' },
       { label: 'Fortune: AMD acquires World Labs startup, Fei-Fei Li, $8.2 billion', url: 'https://fortune.com/2026/09/28/amd-acquires-world-labs-startup-fei-fei-li-8-2-billion/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'gemini-4-neon-2026',
+    date: '2026-11-18',
+    title: 'Gemini 4 Neon',
+    short: "Google's mid-tier Gemini 4 model for coding and reasoning",
+    category: 'closed',
+    org: 'google',
+    importance: 1,
+    tags: ['Gemini', 'coding'],
+    details:
+      "Google releases Gemini 4 Neon, a Gemini 4 tier positioned between the long-horizon Carbon and the fast everyday Hydrogen, aimed at complex coding, analytical reasoning and enterprise workflows. It prices at $3/$15 per million input/output tokens with a 1M-token context window, about 32% cheaper per task than Carbon at its default thinking level. Google reports Neon ranks third on the Artificial Analysis Intelligence Index and first on its Coding Agent Index.",
+    facts: [{ label: 'Price', value: '$3 / $15 per M tokens' }],
+    sources: [
+      { label: 'Google: Introducing Gemini 4 Neon', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/', kind: 'official' },
+      { label: 'LLM Stats: Gemini 4 Neon launch', url: 'https://llm-stats.com/blog/research/gemini-4-neon-launch', kind: 'press' },
     ],
   },
 ];
