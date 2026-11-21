@@ -1486,6 +1486,21 @@ export const events2026: TimelineEvent[] = [
     ],
   },
   {
+    id: 'anthropic-black-hole-physics-2026',
+    date: '2026-11-17',
+    title: 'Claude resolves black hole physics',
+    short: 'Agentic Claude settles a 2003 calculation and sets a new bound',
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'math'],
+    details:
+      "Anthropic says groups of Claude Fable 5.2 copies, running in the background for about six weeks on problems the model generated itself, produce two physics results. One completes a three-loop Hawking-Page transition calculation in N=4 super Yang-Mills theory left unfinished since 2003, finding the gas-to-black-hole transition abrupt at weak coupling, matching the result Hawking and Page derived from general relativity. The other derives an exact bound on the lightest black hole's mass in a 3D gravity modular-bootstrap method, tightening prior bounds of c/6 and c/8.5 to M₁ ≤ c/Λ with Λ ≈ 9.1266, formally checked in Lean. Anthropic presents both as preprints, not yet reviewed by outside experts.",
+    sources: [
+      { label: 'Anthropic: Claude and the physics of black holes', url: 'https://www.anthropic.com/research/claude-black-hole-physics', kind: 'official' },
+    ],
+  },
+  {
     id: 'gemini-4-neon-2026',
     date: '2026-11-18',
     title: 'Gemini 4 Neon',
@@ -1500,6 +1515,22 @@ export const events2026: TimelineEvent[] = [
     sources: [
       { label: 'Google: Introducing Gemini 4 Neon', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/', kind: 'official' },
       { label: 'LLM Stats: Gemini 4 Neon launch', url: 'https://llm-stats.com/blog/research/gemini-4-neon-launch', kind: 'press' },
+    ],
+  },
+  {
+    id: 'microsoft-aion-1-0-instruct-2026',
+    date: '2026-11-18',
+    title: 'Aion 1.0 Instruct',
+    short: "Microsoft's 2.3B-parameter on-device model, MIT-licensed",
+    category: 'open',
+    org: 'microsoft',
+    importance: 1,
+    tags: ['open weights'],
+    details:
+      "Microsoft's Windows Applied Sciences Group releases Aion 1.0 Instruct, a 2.3-billion-parameter small language model with a 32,768-token context window, under the MIT licence. Aimed at on-device tasks such as summarisation, rewriting and chat, it reports an MMLU score of 55.15 and a GSM8K score of 74.91, and Microsoft says a further-optimised version will become the default small language model built into Windows by the end of January 2027.",
+    sources: [
+      { label: 'Hugging Face: microsoft/Aion-1.0-Instruct-2.3B', url: 'https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B', kind: 'official' },
+      { label: 'GitHub: microsoft/Aion-Instruct-Preview-Sample', url: 'https://github.com/microsoft/Aion-Instruct-Preview-Sample', kind: 'code' },
     ],
   },
 ];
