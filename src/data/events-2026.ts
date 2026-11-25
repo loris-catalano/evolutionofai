@@ -1533,4 +1533,19 @@ export const events2026: TimelineEvent[] = [
       { label: 'GitHub: microsoft/Aion-Instruct-Preview-Sample', url: 'https://github.com/microsoft/Aion-Instruct-Preview-Sample', kind: 'code' },
     ],
   },
+  {
+    id: 'openai-gpt-6-protein-design-2026',
+    date: '2026-11-24',
+    title: 'GPT-6 Protein Design',
+    short: 'Reasoning alone: 35 of 322 AI-designed binders worked in lab',
+    category: 'research',
+    org: 'openai',
+    importance: 2,
+    tags: ['GPT', 'biology', 'reasoning'],
+    details:
+      'OpenAI reports that GPT-6 models design protein shapes and sequences using general-purpose reasoning and code, without calling specialised biology models. In wet-lab tests with research partner Onava, 35 of 322 AI-designed minibinders (10.9%) bind their intended targets across five proteins, and sequence redesigns for MDM2 bind in 75 of 88 cases (85%). The models still lag specialised tools on full structure prediction from sequence, scoring a mean TM-score of 0.26 against 0.93 for ESMFold2.',
+    sources: [
+      { label: 'OpenAI: GPT-6 models demonstrate intrinsic protein design capabilities', url: 'https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/', kind: 'official' },
+    ],
+  },
 ];
