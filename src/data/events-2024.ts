@@ -132,9 +132,10 @@ export const events2024: TimelineEvent[] = [
     importance: 2,
     tags: ['regulation'],
     details:
-      'The Act classifies systems by risk and adds specific obligations for general-purpose models, phased in through 2027. Providers of the largest models must document training data and report serious incidents.',
+      'The Act classifies systems by risk and adds specific obligations for general-purpose models, phased in through 2027. Providers of the largest models must document training data and report serious incidents. A Digital Omnibus amendment, Regulation (EU) 2026/1744, adds a ban on AI systems that generate non-consensual intimate imagery and child sexual abuse material, which takes effect on 2 December 2026.',
     sources: [
       { label: 'European Commission', url: 'https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai', kind: 'official' },
+      { label: 'EEAS: Council gives final green light to simplify and streamline rules', url: 'https://www.eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en', kind: 'official' },
     ],
   },
   {
