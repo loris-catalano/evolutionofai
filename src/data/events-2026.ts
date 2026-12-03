@@ -211,8 +211,12 @@ export const events2026: TimelineEvent[] = [
     org: 'zai',
     importance: 1,
     tags: ['open weights', 'China', 'coding'],
-    details: 'GLM-5.1 targets long-running agentic coding; GLM-5.2 (June 17) adds a 1M context and GLM-5.3 follows on August 14.',
-    sources: [{ label: 'Kingy: open-weight shortlist', url: 'https://kingy.ai/news/best-open-weight-ai-models-in-2026-glm-5-2-vs-deepseek-v4-vs-kimi-k2-6-vs-qwen-vs-mistral/', kind: 'press' }],
+    details:
+      'GLM-5.1 targets long-running agentic coding; GLM-5.2 (June 17) adds a 1M context and GLM-5.3 follows on August 14. GLM-5.4, released December 2, introduces a layer-reuse Loop Transformer architecture in a 750-billion-parameter model.',
+    sources: [
+      { label: 'Kingy: open-weight shortlist', url: 'https://kingy.ai/news/best-open-weight-ai-models-in-2026-glm-5-2-vs-deepseek-v4-vs-kimi-k2-6-vs-qwen-vs-mistral/', kind: 'press' },
+      { label: 'Opper: Zhipu GLM-5.4', url: 'https://opper.ai/zhipu/glm-5-4', kind: 'press' },
+    ],
   },
   {
     id: 'muse-spark-2026',
@@ -1550,6 +1554,26 @@ export const events2026: TimelineEvent[] = [
       'OpenAI reports that GPT-6 models design protein shapes and sequences using general-purpose reasoning and code, without calling specialised biology models. In wet-lab tests with research partner Onava, 35 of 322 AI-designed minibinders (10.9%) bind their intended targets across five proteins, and sequence redesigns for MDM2 bind in 75 of 88 cases (85%). The models still lag specialised tools on full structure prediction from sequence, scoring a mean TM-score of 0.26 against 0.93 for ESMFold2.',
     sources: [
       { label: 'OpenAI: GPT-6 models demonstrate intrinsic protein design capabilities', url: 'https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'amazon-ergo-2026',
+    date: '2026-12-01',
+    title: 'Amazon Ergo',
+    short: "Amazon's first open-weights frontier model, a 1.1T MoE",
+    category: 'open',
+    org: 'amazon',
+    importance: 1,
+    tags: ['open weights'],
+    details:
+      "Amazon's Frontier Model Research group releases Ergo, its first open-weights model, during AWS re:Invent. The mixture-of-experts model totals 1.1 trillion parameters with 55 billion active per token and a 1M-token context window, with weights published on Hugging Face in MXFP4, MXFP8 and BF16 precisions under a free but non-OSI licence. On Amazon Bedrock it prices at $1.00/$3.00 per million input/output tokens globally, with a separate written agreement required for model-as-a-service businesses earning over $20 million a year.",
+    facts: [
+      { label: 'Parameters', value: '1.1T total, 55B active (MoE)' },
+      { label: 'Price', value: '$1.00 / $3.00 per M tokens (Bedrock global)' },
+    ],
+    sources: [
+      { label: 'Amazon: Introducing Amazon Ergo', url: 'https://aboutamazon.com/amazon-ergo', kind: 'official' },
+      { label: 'LLM Stats: Amazon Ergo 1.0 launch', url: 'https://llm-stats.com/blog/research/amazon-ergo-1-0-launch', kind: 'press' },
     ],
   },
 ];
