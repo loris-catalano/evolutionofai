@@ -1464,7 +1464,7 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['China', 'long context'],
     details:
-      "Alibaba's Qwen team opens a time-limited preview of Qwen4-Max, the first model in the Qwen4 family, running from 11 to 25 November through its Token Plan subscription with no pay-as-you-go API access. It offers a 1M-token context window and a 393,216-token combined output cap across text, image and video input, but Alibaba publishes no benchmarks, model card, parameter count or pricing before the preview model is retired. Alibaba launches the full Qwen4-Max on 16 November with general API access at $1.50/$4.50 per million input/output tokens, keeps the 1M-token context window, and reports higher self-reported benchmark scores than its predecessor Qwen3.8-Max-0902 on all 13 shared tests.",
+      "Alibaba's Qwen team opens a time-limited preview of Qwen4-Max, the first model in the Qwen4 family, running from 11 to 25 November through its Token Plan subscription with no pay-as-you-go API access. It offers a 1M-token context window and a 393,216-token combined output cap across text, image and video input, but Alibaba publishes no benchmarks, model card, parameter count or pricing before the preview model is retired. Alibaba launches the full Qwen4-Max on 16 November with general API access at $1.50/$4.50 per million input/output tokens, keeps the 1M-token context window, and reports higher self-reported benchmark scores than its predecessor Qwen3.8-Max-0902 on all 13 shared tests. In early December, Alibaba open-sources Qwen4-35B-A3B, a 35-billion-parameter mixture-of-experts model with 3 billion active parameters, under Apache 2.0 with a native 1M-token context window.",
     facts: [
       { label: 'Context window', value: '1M tokens' },
       { label: 'Output cap', value: '393,216 tokens' },
@@ -1474,6 +1474,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'X: @Alibaba_Qwen', url: 'https://x.com/Alibaba_Qwen/status/2120335993643684315', kind: 'x' },
       { label: 'AlphaSignal: Alibaba launches Qwen4-Max', url: 'https://alphasignal.ai/news/alibaba-launches-qwen4-max-with-agent-first-coding-and-1m-token-support', kind: 'press' },
       { label: 'LLM Stats: Qwen4-Max launch', url: 'https://llm-stats.com/blog/research/qwen4-max-launch', kind: 'press' },
+      { label: 'Qwen4-35B-A3B model card', url: 'https://huggingface.co/Qwen/Qwen4-35B-A3B', kind: 'official' },
     ],
   },
   {
