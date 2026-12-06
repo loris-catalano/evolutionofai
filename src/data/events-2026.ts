@@ -1577,4 +1577,21 @@ export const events2026: TimelineEvent[] = [
       { label: 'LLM Stats: Amazon Ergo 1.0 launch', url: 'https://llm-stats.com/blog/research/amazon-ergo-1-0-launch', kind: 'press' },
     ],
   },
+  {
+    id: 'openai-anthropic-crypto-weakness-2026',
+    date: '2026-12-05',
+    title: 'OpenAI & Anthropic crypto flaws',
+    short: 'Unreleased models find cracks in internet cryptography',
+    category: 'policy',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['safety', 'cybersecurity'],
+    details:
+      "OpenAI and Anthropic say researchers testing their unreleased models separately find weaknesses in some of the cryptography that protects the internet, which they describe as flaws in the underlying mathematics rather than implementation bugs. Neither company names the affected schemes or quantifies the severity, and both say the issues are not an immediate public threat and do not affect NIST's post-quantum standards; they report the findings to the US government, which cites them in a 2 December statement also backed by Amazon, Apple, Cloudflare, Google, Meta, Microsoft and Oracle urging faster migration to post-quantum cryptography. OpenAI and Anthropic commit to moving their own systems to post-quantum cryptography in the first half of 2027, brought forward from a previous target of several years out.",
+    facts: [{ label: 'PQC migration target', value: 'H1 2027 (from "several years out")' }],
+    sources: [
+      { label: 'Anthropic: Joint statement on cryptography', url: 'https://www.anthropic.com/news/joint-statement-cryptography', kind: 'official' },
+      { label: 'OpenAI: Joint statement on post-quantum cryptography', url: 'https://openai.com/index/joint-statement-post-quantum-cryptography/', kind: 'official' },
+    ],
+  },
 ];
