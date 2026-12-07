@@ -1587,11 +1587,31 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['safety', 'cybersecurity'],
     details:
-      "OpenAI and Anthropic say researchers testing their unreleased models separately find weaknesses in some of the cryptography that protects the internet, which they describe as flaws in the underlying mathematics rather than implementation bugs. Neither company names the affected schemes or quantifies the severity, and both say the issues are not an immediate public threat and do not affect NIST's post-quantum standards; they report the findings to the US government, which cites them in a 2 December statement also backed by Amazon, Apple, Cloudflare, Google, Meta, Microsoft and Oracle urging faster migration to post-quantum cryptography. OpenAI and Anthropic commit to moving their own systems to post-quantum cryptography in the first half of 2027, brought forward from a previous target of several years out.",
+      "OpenAI and Anthropic say researchers testing their unreleased models separately find weaknesses in some of the cryptography that protects the internet, which they describe as flaws in the underlying mathematics rather than implementation bugs. Neither company names the affected schemes or quantifies the severity, and both say the issues are not an immediate public threat and do not affect NIST's post-quantum standards; they report the findings to the US government, which cites them in a 2 December statement also backed by Amazon, Apple, Cloudflare, Google, Meta, Microsoft and Oracle urging faster migration to post-quantum cryptography. OpenAI and Anthropic commit to moving their own systems to post-quantum cryptography in the first half of 2027, brought forward from a previous target of several years out. The NSA is reportedly weighing clearance requirements and advance-notice rules for AI-powered cryptography work at commercial labs, and has separately vetted frontier models in secret, rejecting or pulling back several.",
     facts: [{ label: 'PQC migration target', value: 'H1 2027 (from "several years out")' }],
     sources: [
       { label: 'Anthropic: Joint statement on cryptography', url: 'https://www.anthropic.com/news/joint-statement-cryptography', kind: 'official' },
       { label: 'OpenAI: Joint statement on post-quantum cryptography', url: 'https://openai.com/index/joint-statement-post-quantum-cryptography/', kind: 'official' },
+      { label: 'Reuters: NSA weighing restrictions on AI-powered cryptography work', url: 'https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'qwen4-35b-a3b-2026',
+    date: '2026-12-04',
+    title: 'Qwen4-35B-A3B',
+    short: 'First open-weights Qwen4 model, a small MoE with 1M context',
+    category: 'open',
+    org: 'alibaba',
+    importance: 1,
+    tags: ['open weights'],
+    details:
+      "Alibaba's Qwen team releases Qwen4-35B-A3B, the first open-weights model in its Qwen4 family, with weights published on Hugging Face under an Apache 2.0 licence. The mixture-of-experts model totals 35 billion parameters with about 3 billion active per token and a native 1,048,576-token context window, alongside an FP8 checkpoint. It is priced on third-party inference platforms at roughly $0.06/$0.36 per million input/output tokens, though its high-reasoning default mode tends to generate many output tokens.",
+    facts: [
+      { label: 'Parameters', value: '35B total, ~3B active (MoE)' },
+      { label: 'Context window', value: '1,048,576 tokens (native)' },
+    ],
+    sources: [
+      { label: 'Hugging Face: Qwen/Qwen4-35B-A3B', url: 'https://huggingface.co/Qwen/Qwen4-35B-A3B', kind: 'official' },
     ],
   },
 ];
