@@ -1419,9 +1419,12 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['Muse', 'agents'],
     details:
-      'Meta Superintelligence Labs releases Muse Ember, its smallest and cheapest model, built for agentic subtasks such as tool calls, coding steps, routing and document extraction. It prices at $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 200K tokens, has a 1M-token context window, and natively takes text, image, audio and video input. Meta reports it beating Claude Haiku 5.5 and GPT-6 Luna on several of its own benchmarks, including a 37.8% AutomationBench-AA score versus 13.9% for Haiku and 20.2% for Luna.',
+      'Meta Superintelligence Labs releases Muse Ember, its smallest and cheapest model, built for agentic subtasks such as tool calls, coding steps, routing and document extraction. It prices at $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 200K tokens, has a 1M-token context window, and natively takes text, image, audio and video input. Meta reports it beating Claude Haiku 5.5 and GPT-6 Luna on several of its own benchmarks, including a 37.8% AutomationBench-AA score versus 13.9% for Haiku and 20.2% for Luna. Meta releases Muse Ember 1.1 on 8 December, cutting the price about 30% to $0.07/$0.35 per million input/output tokens, removing the long-context premium, and offering it free through 15 December.',
     facts: [{ label: 'Price', value: '$0.10 / $0.50 per M tokens (≤200K prompt)' }],
-    sources: [{ label: 'Meta AI Research: Muse Ember', url: 'https://research.meta.ai/blog/muse-ember', kind: 'official' }],
+    sources: [
+      { label: 'Meta AI Research: Muse Ember', url: 'https://research.meta.ai/blog/muse-ember', kind: 'official' },
+      { label: 'Meta AI Research: Muse Ember 1.1', url: 'https://research.meta.ai/blog/muse-ember-1-1', kind: 'official' },
+    ],
   },
   {
     id: 'google-alphaproof-code-2026',
@@ -1587,12 +1590,13 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['safety', 'cybersecurity'],
     details:
-      "OpenAI and Anthropic say researchers testing their unreleased models separately find weaknesses in some of the cryptography that protects the internet, which they describe as flaws in the underlying mathematics rather than implementation bugs. Neither company names the affected schemes or quantifies the severity, and both say the issues are not an immediate public threat and do not affect NIST's post-quantum standards; they report the findings to the US government, which cites them in a 2 December statement also backed by Amazon, Apple, Cloudflare, Google, Meta, Microsoft and Oracle urging faster migration to post-quantum cryptography. OpenAI and Anthropic commit to moving their own systems to post-quantum cryptography in the first half of 2027, brought forward from a previous target of several years out. The NSA is reportedly weighing clearance requirements and advance-notice rules for AI-powered cryptography work at commercial labs, and has separately vetted frontier models in secret, rejecting or pulling back several.",
+      "OpenAI and Anthropic say researchers testing their unreleased models separately find weaknesses in some of the cryptography that protects the internet, which they describe as flaws in the underlying mathematics rather than implementation bugs. Neither company names the affected schemes or quantifies the severity, and both say the issues are not an immediate public threat and do not affect NIST's post-quantum standards; they report the findings to the US government, which cites them in a 2 December statement also backed by Amazon, Apple, Cloudflare, Google, Meta, Microsoft and Oracle urging faster migration to post-quantum cryptography. OpenAI and Anthropic commit to moving their own systems to post-quantum cryptography in the first half of 2027, brought forward from a previous target of several years out. The NSA is reportedly weighing clearance requirements and advance-notice rules for AI-powered cryptography work at commercial labs, and has separately vetted frontier models in secret, rejecting or pulling back several. Days later, Google and Microsoft announce that Chrome and Edge will stop trusting certificate-authority keys using the NIST P-256 elliptic curve from 15 March 2027, which several outlets report alongside the labs' disclosure even though neither Google nor the labs confirm the two are linked.",
     facts: [{ label: 'PQC migration target', value: 'H1 2027 (from "several years out")' }],
     sources: [
       { label: 'Anthropic: Joint statement on cryptography', url: 'https://www.anthropic.com/news/joint-statement-cryptography', kind: 'official' },
       { label: 'OpenAI: Joint statement on post-quantum cryptography', url: 'https://openai.com/index/joint-statement-post-quantum-cryptography/', kind: 'official' },
       { label: 'Reuters: NSA weighing restrictions on AI-powered cryptography work', url: 'https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/', kind: 'press' },
+      { label: 'BleepingComputer: Chrome to block ECDSA P-256 CA certs', url: 'https://bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings', kind: 'press' },
     ],
   },
   {
