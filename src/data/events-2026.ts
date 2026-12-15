@@ -642,7 +642,7 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['open weights', 'China', 'coding'],
     details:
-      'A 552B multimodal MoE built for coding agents, trained from scratch on 45T tokens, activating 8B parameters on input and 16B on output. Its KV cache is about a quarter of V4-Flash\'s, and independent tests put it ahead of V4-Pro, whose API traffic is rerouted to it from September 14 until V4.1 Pro ships. DeepSeek ships a refreshed snapshot, V4.1-Flash-1017, under the MIT licence on 17 October, with improved reasoning, coding, agentic and visual benchmarks.',
+      'A 552B multimodal MoE built for coding agents, trained from scratch on 45T tokens, activating 8B parameters on input and 16B on output. Its KV cache is about a quarter of V4-Flash\'s, and independent tests put it ahead of V4-Pro, whose API traffic is rerouted to it from September 14 until V4.1 Pro ships. DeepSeek ships a refreshed snapshot, V4.1-Flash-1017, under the MIT licence on 17 October, with improved reasoning, coding, agentic and visual benchmarks. A further snapshot, V4.1-Flash-1214, follows on 14 December, growing to 763B total parameters while keeping the 1M-token context and MIT licence, and adding parallel tool calling to cut round trips.',
     facts: [
       { label: 'Parameters', value: '552B total, 8B/16B active' },
       { label: 'Context', value: '1M tokens' },
@@ -651,6 +651,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'Baseten', url: 'https://www.baseten.co/blog/deepseek-v41-flash-more-efficient-prefill-for-coding-agents/', kind: 'press' },
       { label: 'Hugging Face', url: 'https://huggingface.co/deepseek-ai', kind: 'code' },
       { label: 'Hugging Face: DeepSeek-V4.1-Flash-1017', url: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017', kind: 'code' },
+      { label: 'Hugging Face: DeepSeek-V4.1-Flash-1214', url: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214', kind: 'code' },
     ],
   },
   {
