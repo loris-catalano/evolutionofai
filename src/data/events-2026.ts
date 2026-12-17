@@ -557,11 +557,12 @@ export const events2026: TimelineEvent[] = [
     org: 'google',
     importance: 2,
     tags: ['Gemini', 'cybersecurity'],
-    details: 'Priced at $0.75/$3.75 until year end. The closed Cyber variant reports >70% on internal vulnerability-detection benchmarks across 20 languages. Google follows on September 15 with Gemini 3.8 Live and 3.8 Live Extended Thinking, conversational models for real-time voice agents that top Artificial Analysis\' Speech-to-Speech Quality Index at 82.6%.',
+    details: 'Priced at $0.75/$3.75 until year end. The closed Cyber variant reports >70% on internal vulnerability-detection benchmarks across 20 languages. Google follows on September 15 with Gemini 3.8 Live and 3.8 Live Extended Thinking, conversational models for real-time voice agents that top Artificial Analysis\' Speech-to-Speech Quality Index at 82.6%. On December 16 Google launches Gemini Live Duplex 1, its first full-duplex voice model, able to listen and talk at once, which tops the same index; it ships alongside Gemini Live 1, a 70-plus language production voice agent.',
     sources: [
       { label: 'The Register', url: 'https://www.theregister.com/ai-and-ml/2026/09/02/with-gemini-38-flash-google-reminds-everyone-its-still-in-the-race/5294049', kind: 'press' },
       { label: '9to5Google', url: 'https://9to5google.com/2026/09/02/gemini-3-8-flash-launch/', kind: 'press' },
       { label: 'Google: Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/', kind: 'official' },
+      { label: 'Google: Gemini Live Duplex 1', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/', kind: 'official' },
     ],
   },
   {
@@ -1619,6 +1620,25 @@ export const events2026: TimelineEvent[] = [
     ],
     sources: [
       { label: 'Hugging Face: Qwen/Qwen4-35B-A3B', url: 'https://huggingface.co/Qwen/Qwen4-35B-A3B', kind: 'official' },
+    ],
+  },
+  {
+    id: 'gemini-titanium-2026',
+    date: '2026-12-16',
+    title: 'Gemini Titanium',
+    short: 'Restricted model finds 100+ zero-days in 48 hours',
+    category: 'closed',
+    org: 'google',
+    importance: 2,
+    tags: ['Gemini', 'cybersecurity', 'agents'],
+    details:
+      "Google launches Gemini Titanium, a frontier cyber-defence model restricted to vetted critical-infrastructure operators, allied governments and authorised security researchers through a new Fairwind Beacon access tier. In 48 hours of testing, five researchers report over 100 zero-day vulnerabilities on critical systems, including 140 previously unknown Chrome bugs, and Wiz chains a new bypass to full access in 15 minutes after 370 hours of prior agent runs found nothing critical. It prices at $6/$30 per million tokens and cuts the prompt-injection attack success rate to 0.3%, down from 2.3% for the prior Neon model.",
+    facts: [
+      { label: 'Price', value: '$6 / $30 per M tokens' },
+      { label: 'Zero-days found', value: '100+ in 48 hours of testing' },
+    ],
+    sources: [
+      { label: 'Google: Gemini Titanium, a frontier cyber-defense model', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/', kind: 'official' },
     ],
   },
 ];
