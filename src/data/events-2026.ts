@@ -1641,4 +1641,36 @@ export const events2026: TimelineEvent[] = [
       { label: 'Google: Gemini Titanium, a frontier cyber-defense model', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/', kind: 'official' },
     ],
   },
+  {
+    id: 'mistral-5-2026',
+    date: '2026-12-17',
+    title: 'Mistral 5 Nano and Flash',
+    short: 'Open-weight MoE duo built with Nvidia, in preview',
+    category: 'open',
+    org: 'mistral',
+    importance: 1,
+    tags: ['open weights', 'Europe', 'coding'],
+    details:
+      "Mistral previews Nano and Flash, two open-weight mixture-of-experts models developed with Nvidia. Flash totals 422 billion parameters with 24 billion active and Nano totals 95 billion with 7 billion active; both publish under Mistral's modified-MIT Ecosystem Open-Weight 5 licence, free to use unless hosted commercially at scale. Flash solves 77% of Mistral's internal coding-PR benchmark against 60% for Large 4, and Nano ties the top open-weight score on Artificial Analysis's Cyber Index at a fraction of the size of larger rivals.",
+    facts: [{ label: 'Parameters', value: 'Flash: 422B total/24B active; Nano: 95B total/7B active (MoE)' }],
+    sources: [
+      { label: 'Mistral AI: Mistral 5 Nano and Flash', url: 'https://mistral.ai/news/mistral-5/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'claude-conjectures-2026',
+    date: '2026-12-17',
+    title: 'Claude Conjectures',
+    short: 'Anthropic opens a catalogue of AI-found biology leads',
+    category: 'research',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['biology', 'health'],
+    details:
+      'Anthropic publishes Claude Conjectures, an open catalogue of several hundred candidate biological discoveries that Claude agents surfaced by mining public genomics data and that human scientists then refined into testable claims. Alongside it, Anthropic commits up to $100 million to fund researchers who test the conjectures experimentally, with each accepted project receiving an initial $120,000 in cash plus $100,000 in Claude credits.',
+    facts: [{ label: 'Funding', value: 'Up to $100M total; $120K cash + $100K Claude credits per project' }],
+    sources: [
+      { label: 'Anthropic: Claude Conjectures', url: 'https://www.anthropic.com/conjectures', kind: 'official' },
+    ],
+  },
 ];
