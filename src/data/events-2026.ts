@@ -1673,4 +1673,35 @@ export const events2026: TimelineEvent[] = [
       { label: 'Anthropic: Claude Conjectures', url: 'https://www.anthropic.com/conjectures', kind: 'official' },
     ],
   },
+  {
+    id: 'gemini-helium-2026',
+    date: '2026-12-18',
+    title: 'Gemini Helium',
+    short: 'Efficiency-tier Gemini cuts output tokens 40%',
+    category: 'closed',
+    org: 'google',
+    importance: 1,
+    tags: ['Gemini', 'coding', 'agents'],
+    details:
+      'Google releases Gemini Helium, a fast, efficiency-focused model that succeeds Hydrogen across the Gemini API, AI Studio, the Gemini app and Search AI Mode. It matches Hydrogen\u2019s default-thinking intelligence score while using over 40% fewer output tokens, reaches 55 on the Artificial Analysis Intelligence Index at its highest thinking level (up from 50), and prices at $1.50/$7.50 per million input/output tokens with a 1M-token context window.',
+    facts: [{ label: 'Price', value: '$1.50 / $7.50 per M tokens' }, { label: 'Context', value: '1M tokens' }],
+    sources: [
+      { label: 'Google: Introducing Gemini Helium', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'gpt-live-1-2-2026',
+    date: '2026-12-18',
+    title: 'GPT-Live-1.2',
+    short: 'ChatGPT voice model adds simultaneous live video',
+    category: 'closed',
+    org: 'openai',
+    importance: 1,
+    tags: ['GPT', 'agents'],
+    details:
+      'OpenAI ships GPT-Live-1.2, extending its full-duplex voice architecture to live video so ChatGPT can listen, speak and see at once, including screen sharing on iOS and Android. It becomes the default voice model for Plus, Pro, Business and Enterprise users, with a lighter GPT-Live-1.2 Quip serving Free and Go tiers, and is also available to developers through the OpenAI API. Thinking Machines ships a similar real-time voice, video and screen-share model, Inkling Interaction, as a limited free preview the same week.',
+    sources: [
+      { label: 'OpenAI: Introducing GPT-Live-1.2', url: 'https://openai.com/index/introducing-gpt-live-1-2/', kind: 'official' },
+    ],
+  },
 ];
