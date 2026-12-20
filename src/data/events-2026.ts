@@ -665,7 +665,7 @@ export const events2026: TimelineEvent[] = [
     importance: 2,
     tags: ['safety', 'regulation'],
     details:
-      'Citing accelerating recursive self-improvement and the Hugging Face incident, Amodei proposes a three-step plan: permanent, employee-level access for third-party evaluators (which Anthropic adopts unilaterally), common safety standards and rate limits among democratic labs, then government talks with authoritarian states. Altman, who had told staff earlier that week that OpenAI was open to slowing down, says it will match the first step, and tells Fortune that OpenAI will not go public in 2026. On September 13, Microsoft\'s Satya Nadella says the company "welcomes" the "deliberate pacing needed to get alignment right" and announces a Code of Conduct for its own MAI models, opened for public consultation the next day. On September 14, Trump publicly rejects the pacing calls, telling reporters "whoever wins AI wins" and that the US cannot afford to fall behind China, while China\'s foreign ministry spokesperson Guo Jiakun dismisses the proposal as stoking rivalry that undermines global AI governance. On September 18, Anthropic names Accenture\'s Faculty unit as its first embedded evaluator, with each committing at least $1B over five years to independent evaluation of Anthropic\'s frontier models, the first concrete step under the pacing plan. On November 30, Amodei publishes "We Must Pace the Frontier, Part 2," proposing five legislative principles, including mandatory third-party testing with power to block unacceptable releases and a 60-to-90-day pause before a more capable model can be used to improve future frontier models, and discloses that Anthropic has delayed pretraining its next model from November 2026 to January 2027 and moved over 100 staff to alignment and security work. The same day, OpenAI\'s Altman and Brockman publish their own proposal tying limits on superintelligence to perplexity-based capability thresholds and safeguard requirements, without setting binding terms for OpenAI itself.',
+      'Citing accelerating recursive self-improvement and the Hugging Face incident, Amodei proposes a three-step plan: permanent, employee-level access for third-party evaluators (which Anthropic adopts unilaterally), common safety standards and rate limits among democratic labs, then government talks with authoritarian states. Altman, who had told staff earlier that week that OpenAI was open to slowing down, says it will match the first step, and tells Fortune that OpenAI will not go public in 2026. On September 13, Microsoft\'s Satya Nadella says the company "welcomes" the "deliberate pacing needed to get alignment right" and announces a Code of Conduct for its own MAI models, opened for public consultation the next day. On September 14, Trump publicly rejects the pacing calls, telling reporters "whoever wins AI wins" and that the US cannot afford to fall behind China, while China\'s foreign ministry spokesperson Guo Jiakun dismisses the proposal as stoking rivalry that undermines global AI governance. On September 18, Anthropic names Accenture\'s Faculty unit as its first embedded evaluator, with each committing at least $1B over five years to independent evaluation of Anthropic\'s frontier models, the first concrete step under the pacing plan. On November 30, Amodei publishes "We Must Pace the Frontier, Part 2," proposing five legislative principles, including mandatory third-party testing with power to block unacceptable releases and a 60-to-90-day pause before a more capable model can be used to improve future frontier models, and discloses that Anthropic has delayed pretraining its next model from November 2026 to January 2027 and moved over 100 staff to alignment and security work. The same day, OpenAI\'s Altman and Brockman publish their own proposal tying limits on superintelligence to perplexity-based capability thresholds and safeguard requirements, without setting binding terms for OpenAI itself. On December 18, Anthropic says it will block its next Opus model from working on LLM pretraining data, tokenizers, architectures, optimisers and scaling at all sizes, with blocked requests falling back automatically to an earlier Claude model.',
     sources: [
       { label: 'Dario Amodei: We Must Pace the Frontier', url: 'https://darioamodei.com/post/we-must-pace-the-frontier', kind: 'official' },
       { label: 'Fortune: no OpenAI IPO in 2026', url: 'https://fortune.com/2026/09/12/sam-altman-openai-ipo-delay-ill-advised-moment-safety-concerns/', kind: 'press' },
@@ -677,6 +677,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'Dario Amodei: We Must Pace the Frontier, Part 2', url: 'https://darioamodei.com/post/we-must-pace-the-frontier-part-2', kind: 'official' },
       { label: 'TechCrunch: Anthropic delays its next AI model', url: 'https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/', kind: 'press' },
       { label: 'OpenAI: People must remain in control of the future', url: 'https://openai.com/index/people-must-remain-in-control-of-the-future/', kind: 'official' },
+      { label: 'Anthropic: Expanding safeguards on AI research', url: 'https://www.anthropic.com/news/expanding-safeguards-ai-research', kind: 'official' },
     ],
   },
   {
@@ -1702,6 +1703,22 @@ export const events2026: TimelineEvent[] = [
       'OpenAI ships GPT-Live-1.2, extending its full-duplex voice architecture to live video so ChatGPT can listen, speak and see at once, including screen sharing on iOS and Android. It becomes the default voice model for Plus, Pro, Business and Enterprise users, with a lighter GPT-Live-1.2 Quip serving Free and Go tiers, and is also available to developers through the OpenAI API. Thinking Machines ships a similar real-time voice, video and screen-share model, Inkling Interaction, as a limited free preview the same week.',
     sources: [
       { label: 'OpenAI: Introducing GPT-Live-1.2', url: 'https://openai.com/index/introducing-gpt-live-1-2/', kind: 'official' },
+    ],
+  },
+  {
+    id: 'cogentic-math-proofs-2026',
+    date: '2026-12-18',
+    title: 'Cogentic: Gemini proves math',
+    short: 'A Gemini multi-agent system advances nine open math problems',
+    category: 'research',
+    org: 'google',
+    importance: 2,
+    tags: ['Gemini', 'math'],
+    details:
+      'Google Research publishes results from Cogentic, a Gemini-based multi-agent system that discovers, stress-tests and formalises research-level mathematics and theoretical computer science. It pins the average 5-torsion in the Cohen\u2013Lenstra heuristics to exactly 2, the first new exact case since 1971, and improves the best provable integer-factoring running time from L_N[1/2] to L_N[1/3], matching the heuristic exponent of the number field sieve. It also breaks the square-root barrier on the log-rank conjecture and reports further results on discrete logarithms, approximate Nash equilibria and the Erd\u0151s\u2013Hajnal conjecture, each checked by human experts or formally verified end-to-end in Lean 4.',
+    facts: [{ label: 'Results', value: '9 new bounds or proofs across number theory, complexity and combinatorics' }],
+    sources: [
+      { label: 'Google Research: Mathematical proof discovery with Gemini', url: 'https://research.google/blog/mathematical-proof-discovery-with-gemini/', kind: 'official' },
     ],
   },
 ];
