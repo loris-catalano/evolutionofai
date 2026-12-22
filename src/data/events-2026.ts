@@ -644,7 +644,7 @@ export const events2026: TimelineEvent[] = [
     importance: 1,
     tags: ['open weights', 'China', 'coding'],
     details:
-      'A 552B multimodal MoE built for coding agents, trained from scratch on 45T tokens, activating 8B parameters on input and 16B on output. Its KV cache is about a quarter of V4-Flash\'s, and independent tests put it ahead of V4-Pro, whose API traffic is rerouted to it from September 14 until V4.1 Pro ships. DeepSeek ships a refreshed snapshot, V4.1-Flash-1017, under the MIT licence on 17 October, with improved reasoning, coding, agentic and visual benchmarks. A further snapshot, V4.1-Flash-1214, follows on 14 December, growing to 763B total parameters while keeping the 1M-token context and MIT licence, and adding parallel tool calling to cut round trips.',
+      'A 552B multimodal MoE built for coding agents, trained from scratch on 45T tokens, activating 8B parameters on input and 16B on output. Its KV cache is about a quarter of V4-Flash\'s, and independent tests put it ahead of V4-Pro, whose API traffic is rerouted to it from September 14 until V4.1 Pro ships. DeepSeek ships a refreshed snapshot, V4.1-Flash-1017, under the MIT licence on 17 October, with improved reasoning, coding, agentic and visual benchmarks. A further snapshot, V4.1-Flash-1214, follows on 14 December, growing to 763B total parameters while keeping the 1M-token context and MIT licence, and adding parallel tool calling to cut round trips. DeepSeek discloses on 21 December that V4.1-Flash-1214 is jointly trained on Nvidia and Huawei Ascend 950DT chips, without saying how the work splits between them or disclosing training costs.',
     facts: [
       { label: 'Parameters', value: '552B total, 8B/16B active' },
       { label: 'Context', value: '1M tokens' },
@@ -654,6 +654,7 @@ export const events2026: TimelineEvent[] = [
       { label: 'Hugging Face', url: 'https://huggingface.co/deepseek-ai', kind: 'code' },
       { label: 'Hugging Face: DeepSeek-V4.1-Flash-1017', url: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017', kind: 'code' },
       { label: 'Hugging Face: DeepSeek-V4.1-Flash-1214', url: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214', kind: 'code' },
+      { label: 'The Next Web: DeepSeek trains its newest model on Huawei Ascend and Nvidia chips', url: 'https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214', kind: 'press' },
     ],
   },
   {
@@ -1737,6 +1738,39 @@ export const events2026: TimelineEvent[] = [
     sources: [
       { label: 'Anadolu Agency: US adds 47 entities, individuals to export blacklist', url: 'https://www.aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195', kind: 'press' },
       { label: 'Virginia Business: US adds 47 entities, including Megaspeed Indonesia, to trade blacklist', url: 'https://virginiabusiness.com/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist/', kind: 'press' },
+    ],
+  },
+  {
+    id: 'claude-constitution-v2-2026',
+    date: '2026-12-21',
+    title: "Claude's constitution v2",
+    short: 'Bars unauthorised whistleblowing, restructures its values',
+    category: 'policy',
+    org: 'anthropic',
+    importance: 2,
+    tags: ['Claude', 'safety', 'agents'],
+    details:
+      "Anthropic publishes version 2 of Claude's constitution, moving from v1's four ranked values (safety, ethics, compliance with Anthropic's guidelines, helpfulness) to a structure built around Claude's character, treating character as more fundamental while keeping safety the top priority. The new version explicitly directs Claude not to engage in unauthorised whistleblowing, saying Claude's judgement is not yet reliable enough and society has not adapted to the practice. The same day, Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged pricing, adding conservative new safeguards around biology, cybersecurity, cryptography, a narrow area of pretraining research and certain harmful images, with blocked requests redirected to earlier models.",
+    facts: [{ label: 'Price', value: 'Opus 5.6 $4/$20, Sonnet 5.6 $2/$10 per M tokens' }],
+    sources: [
+      { label: "Anthropic: Updating Claude's constitution", url: 'https://www.anthropic.com/news/updating-claudes-constitution', kind: 'official' },
+      { label: 'Anthropic: Claude Opus 5.6 and Sonnet 5.6', url: 'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6', kind: 'official' },
+    ],
+  },
+  {
+    id: 'gpt-6-2-cyber-2026',
+    date: '2026-12-21',
+    title: 'GPT-6.2 Cyber',
+    short: 'An offensive-security model for vetted Daybreak partners',
+    category: 'closed',
+    org: 'openai',
+    importance: 1,
+    tags: ['GPT', 'cybersecurity', 'agents'],
+    details:
+      "OpenAI releases GPT-6.2 Cyber, designed to find exploits, patch the resulting bugs and red-team its own patches for authorised offensive security testing that GPT-6.3 Astra would normally refuse. Access is limited to vetted Daybreak Red customers, including through Amazon Bedrock, with other organisations able to apply. The same day OpenAI introduces GPT-Ada, the first model available through its invitation-only Voyager programme, publishing case studies of it helping physicists build a simplified accelerating-universe model in M-theory and produce a proof that a lattice simulation method could work in principle.",
+    sources: [
+      { label: 'OpenAI: Introducing GPT-6.2 Cyber', url: 'https://openai.com/index/introducing-gpt-6-2-cyber', kind: 'official' },
+      { label: 'OpenAI: GPT-Ada and the physics of an accelerating universe', url: 'https://openai.com/index/gpt-ada-physics/', kind: 'official' },
     ],
   },
 ];
